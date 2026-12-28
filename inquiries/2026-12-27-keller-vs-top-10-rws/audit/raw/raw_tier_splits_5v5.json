@@ -1,0 +1,4996 @@
+{
+ "Kucherov_8476453": {
+  "contract_version": "dig.v1",
+  "capability_id": "dig.player.opponent_tier_splits",
+  "request_id": "mcp-747f77b4cde84eb3a41cb5f19c10e4a7",
+  "entities": [
+   {
+    "canonical_id": "player:8476453",
+    "kind": "player",
+    "ref": "8476453",
+    "display": "Nikita Kucherov",
+    "position": "RW",
+    "position_group": "skater",
+    "current_team": "TBL",
+    "historical_teams": [],
+    "operations": [
+     "profile"
+    ],
+    "coverage": {
+     "identity": "complete",
+     "statistics": "available"
+    },
+    "source": "seed+db"
+   }
+  ],
+  "arguments": {
+   "player_id": 8476453,
+   "team": null,
+   "season": [
+    "20252026",
+    "20262027"
+   ],
+   "game_type": "regular",
+   "strength": "5v5",
+   "basis": "current_standings",
+   "exclude_empty_net": true
+  },
+  "result": {
+   "player_id": 8476453,
+   "player_name": "Nikita Kucherov",
+   "team": null,
+   "team_id": null,
+   "seasons_requested": [
+    "20252026",
+    "20262027"
+   ],
+   "game_type": "regular",
+   "strength": "5v5",
+   "basis": "current_standings",
+   "exclude_empty_net": true,
+   "completed_only": true,
+   "qualification": "observation",
+   "combined": {
+    "season": "combined",
+    "basis": "current_standings",
+    "strength": "5v5",
+    "exclude_empty_net": true,
+    "completed_only": true,
+    "tiers": {
+     "sub_500": {
+      "available": true,
+      "reason": null,
+      "gp": 23,
+      "goals": 9,
+      "primary_assists": 11,
+      "secondary_assists": 7,
+      "assists": 18,
+      "points": 27,
+      "g_per_gp": 0.391,
+      "p_per_gp": 1.174,
+      "share_of_points_pct": 30
+     },
+     "500_plus": {
+      "available": true,
+      "reason": null,
+      "gp": 85,
+      "goals": 23,
+      "primary_assists": 23,
+      "secondary_assists": 17,
+      "assists": 40,
+      "points": 63,
+      "g_per_gp": 0.271,
+      "p_per_gp": 0.741,
+      "share_of_points_pct": 70
+     },
+     "bottom_8": {
+      "available": true,
+      "reason": null,
+      "gp": 28,
+      "goals": 10,
+      "primary_assists": 12,
+      "secondary_assists": 5,
+      "assists": 17,
+      "points": 27,
+      "g_per_gp": 0.357,
+      "p_per_gp": 0.964,
+      "share_of_points_pct": 30
+     },
+     "middle_16": {
+      "available": true,
+      "reason": null,
+      "gp": 50,
+      "goals": 11,
+      "primary_assists": 15,
+      "secondary_assists": 17,
+      "assists": 32,
+      "points": 43,
+      "g_per_gp": 0.22,
+      "p_per_gp": 0.86,
+      "share_of_points_pct": 47.8
+     },
+     "top_8": {
+      "available": true,
+      "reason": null,
+      "gp": 30,
+      "goals": 11,
+      "primary_assists": 7,
+      "secondary_assists": 2,
+      "assists": 9,
+      "points": 20,
+      "g_per_gp": 0.367,
+      "p_per_gp": 0.667,
+      "share_of_points_pct": 22.2
+     }
+    },
+    "unclassified": {
+     "available": false,
+     "reason": "zero_gp",
+     "gp": null,
+     "goals": null,
+     "primary_assists": null,
+     "secondary_assists": null,
+     "assists": null,
+     "points": null,
+     "g_per_gp": null,
+     "p_per_gp": null,
+     "share_of_points_pct": null
+    },
+    "opponent_strength": {
+     "player_point_weighted_win_pct": 0.488,
+     "player_point_weighted_points_pct": 0.551,
+     "team_schedule_weighted_win_pct": 0.501,
+     "team_schedule_weighted_points_pct": 0.562,
+     "points_with_opponent_strength": 90,
+     "dressed_games_with_opponent_strength": 108,
+     "notes": "Combined values aggregate each season's classified games. Player values are point-weighted. Team values are schedule-weighted over dressed games."
+    },
+    "coverage": {
+     "games_played": 108,
+     "games_with_boxscore": 1923,
+     "games_with_events": 108,
+     "missing_event_games": 0,
+     "unknown_strength_events": 0,
+     "basis": "current_standings",
+     "strength": "5v5",
+     "exclude_empty_net": true,
+     "completed_only": true,
+     "live_games_separated": 5,
+     "coverage_status": "complete"
+    },
+    "live": {
+     "separated": true,
+     "included_in_completed_splits": false,
+     "count": 5
+    },
+    "qualification": "observation"
+   },
+   "seasons": {
+    "20252026": {
+     "season": "20252026",
+     "basis": "current_standings",
+     "standings_source": "standings_snapshots",
+     "strength": "5v5",
+     "exclude_empty_net": true,
+     "game_type": "regular",
+     "completed_only": true,
+     "tiers": {
+      "sub_500": {
+       "available": true,
+       "reason": null,
+       "gp": 14,
+       "goals": 7,
+       "primary_assists": 10,
+       "secondary_assists": 4,
+       "assists": 14,
+       "points": 21,
+       "g_per_gp": 0.5,
+       "p_per_gp": 1.5,
+       "share_of_points_pct": 30.4
+      },
+      "500_plus": {
+       "available": true,
+       "reason": null,
+       "gp": 63,
+       "goals": 18,
+       "primary_assists": 15,
+       "secondary_assists": 15,
+       "assists": 30,
+       "points": 48,
+       "g_per_gp": 0.286,
+       "p_per_gp": 0.762,
+       "share_of_points_pct": 69.6
+      },
+      "bottom_8": {
+       "available": true,
+       "reason": null,
+       "gp": 20,
+       "goals": 8,
+       "primary_assists": 11,
+       "secondary_assists": 4,
+       "assists": 15,
+       "points": 23,
+       "g_per_gp": 0.4,
+       "p_per_gp": 1.15,
+       "share_of_points_pct": 33.3
+      },
+      "middle_16": {
+       "available": true,
+       "reason": null,
+       "gp": 36,
+       "goals": 8,
+       "primary_assists": 10,
+       "secondary_assists": 13,
+       "assists": 23,
+       "points": 31,
+       "g_per_gp": 0.222,
+       "p_per_gp": 0.861,
+       "share_of_points_pct": 44.9
+      },
+      "top_8": {
+       "available": true,
+       "reason": null,
+       "gp": 21,
+       "goals": 9,
+       "primary_assists": 4,
+       "secondary_assists": 2,
+       "assists": 6,
+       "points": 15,
+       "g_per_gp": 0.429,
+       "p_per_gp": 0.714,
+       "share_of_points_pct": 21.7
+      }
+     },
+     "unclassified": {
+      "available": false,
+      "reason": "zero_gp",
+      "gp": null,
+      "goals": null,
+      "primary_assists": null,
+      "secondary_assists": null,
+      "assists": null,
+      "points": null,
+      "g_per_gp": null,
+      "p_per_gp": null,
+      "share_of_points_pct": null
+     },
+     "opponent_strength": {
+      "player_point_weighted_win_pct": 0.487,
+      "player_point_weighted_points_pct": 0.549,
+      "team_schedule_weighted_win_pct": 0.504,
+      "team_schedule_weighted_points_pct": 0.565,
+      "points_with_opponent_strength": 69,
+      "dressed_games_with_opponent_strength": 77,
+      "notes": "Player values are point-weighted opponent win% (W/GP) and points% (PTS/(2*GP)) across the player's points in the selected strength state. Team values are the schedule-weighted average opponent win% and points% over the same games the player dressed in."
+     },
+     "coverage": {
+      "games_played": 77,
+      "games_with_boxscore": 1312,
+      "games_with_events": 77,
+      "missing_event_games": 0,
+      "unknown_strength_events": 0,
+      "basis": "current_standings",
+      "strength": "5v5",
+      "exclude_empty_net": true,
+      "completed_only": true,
+      "live_games_separated": 0,
+      "coverage_status": "complete"
+     },
+     "live": {
+      "separated": true,
+      "included_in_completed_splits": false,
+      "count": 0
+     },
+     "qualification": "observation"
+    },
+    "20262027": {
+     "season": "20262027",
+     "basis": "current_standings",
+     "standings_source": "standings_snapshots",
+     "strength": "5v5",
+     "exclude_empty_net": true,
+     "game_type": "regular",
+     "completed_only": true,
+     "tiers": {
+      "sub_500": {
+       "available": true,
+       "reason": null,
+       "gp": 9,
+       "goals": 2,
+       "primary_assists": 1,
+       "secondary_assists": 3,
+       "assists": 4,
+       "points": 6,
+       "g_per_gp": 0.222,
+       "p_per_gp": 0.667,
+       "share_of_points_pct": 28.6
+      },
+      "500_plus": {
+       "available": true,
+       "reason": null,
+       "gp": 22,
+       "goals": 5,
+       "primary_assists": 8,
+       "secondary_assists": 2,
+       "assists": 10,
+       "points": 15,
+       "g_per_gp": 0.227,
+       "p_per_gp": 0.682,
+       "share_of_points_pct": 71.4
+      },
+      "bottom_8": {
+       "available": true,
+       "reason": null,
+       "gp": 8,
+       "goals": 2,
+       "primary_assists": 1,
+       "secondary_assists": 1,
+       "assists": 2,
+       "points": 4,
+       "g_per_gp": 0.25,
+       "p_per_gp": 0.5,
+       "share_of_points_pct": 19
+      },
+      "middle_16": {
+       "available": true,
+       "reason": null,
+       "gp": 14,
+       "goals": 3,
+       "primary_assists": 5,
+       "secondary_assists": 4,
+       "assists": 9,
+       "points": 12,
+       "g_per_gp": 0.214,
+       "p_per_gp": 0.857,
+       "share_of_points_pct": 57.1
+      },
+      "top_8": {
+       "available": true,
+       "reason": null,
+       "gp": 9,
+       "goals": 2,
+       "primary_assists": 3,
+       "secondary_assists": 0,
+       "assists": 3,
+       "points": 5,
+       "g_per_gp": 0.222,
+       "p_per_gp": 0.556,
+       "share_of_points_pct": 23.8
+      }
+     },
+     "unclassified": {
+      "available": false,
+      "reason": "zero_gp",
+      "gp": null,
+      "goals": null,
+      "primary_assists": null,
+      "secondary_assists": null,
+      "assists": null,
+      "points": null,
+      "g_per_gp": null,
+      "p_per_gp": null,
+      "share_of_points_pct": null
+     },
+     "opponent_strength": {
+      "player_point_weighted_win_pct": 0.49,
+      "player_point_weighted_points_pct": 0.556,
+      "team_schedule_weighted_win_pct": 0.494,
+      "team_schedule_weighted_points_pct": 0.556,
+      "points_with_opponent_strength": 21,
+      "dressed_games_with_opponent_strength": 31,
+      "notes": "Player values are point-weighted opponent win% (W/GP) and points% (PTS/(2*GP)) across the player's points in the selected strength state. Team values are the schedule-weighted average opponent win% and points% over the same games the player dressed in."
+     },
+     "coverage": {
+      "games_played": 31,
+      "games_with_boxscore": 611,
+      "games_with_events": 31,
+      "missing_event_games": 0,
+      "unknown_strength_events": 0,
+      "basis": "current_standings",
+      "strength": "5v5",
+      "exclude_empty_net": true,
+      "completed_only": true,
+      "live_games_separated": 5,
+      "coverage_status": "complete"
+     },
+     "live": {
+      "separated": true,
+      "included_in_completed_splits": false,
+      "count": 5
+     },
+     "qualification": "observation"
+    }
+   },
+   "notes": {
+    "shootout": "Shootout goals stay on the official score and are excluded from statistical totals.",
+    "missing": "Missing, untracked, and 0-GP values stay null. They are not synthetic zeros.",
+    "zero_gp": "A club with 0 games played entering a contest has undefined points percentage and undefined standings rank. Those games stay in unclassified_zero_gp and are excluded from the five opponent tiers. Missing is not zero.",
+    "strength": "even_strength is 5v5 + 4v4 + 3v3. Empty-net states are opponent_empty_net and 6v5_own_pull. exclude_empty_net defaults to true for 5v5 and even_strength.",
+    "descriptive": "Descriptive completed-game observations only. Not a forecast or a causal claim."
+   }
+  },
+  "coverage": {
+   "games_played": 108,
+   "games_with_boxscore": 1923,
+   "games_with_events": 108,
+   "missing_event_games": 0,
+   "unknown_strength_events": 0,
+   "basis": "current_standings",
+   "strength": "5v5",
+   "exclude_empty_net": true,
+   "completed_only": true,
+   "live_games_separated": 5,
+   "coverage_status": "complete",
+   "status": "complete"
+  },
+  "freshness": {
+   "as_of": null,
+   "source": "normalized_games+standings_snapshots+game_events+boxscore_snapshots",
+   "stale": null,
+   "known": false,
+   "partial": false,
+   "request_at": null,
+   "computed_at": null,
+   "source_as_of": null,
+   "cache_hit": null,
+   "sources": [
+    {
+     "table": "normalized_games+standings_snapshots+game_events+boxscore_snapshots",
+     "as_of": null,
+     "known": false
+    }
+   ]
+  },
+  "computation_version": "player-opponent-tier-splits-v1",
+  "methodology": {
+   "ref": "player-opponent-tier-splits-v1",
+   "notes": "Descriptive player goals, assists, and points by opponent tier and selected strength. Opponent win% is W/GP. Opponent points% is PTS/(2*GP). Shootout goals are excluded from statistical totals. Missing and 0-GP stay null. Not xG, a forecast, or a causal claim."
+  },
+  "evidence": [],
+  "warnings": [
+   "Descriptive completed-game observations only. Not a forecast or a causal claim.",
+   "A club with 0 games played entering a contest has undefined points percentage and undefined standings rank. Those games stay in unclassified_zero_gp and are excluded from the five opponent tiers. Missing is not zero."
+  ],
+  "omissions": []
+ },
+ "Pastrnak_8477956": {
+  "contract_version": "dig.v1",
+  "capability_id": "dig.player.opponent_tier_splits",
+  "request_id": "mcp-d41b80b6ca6343c2b48f741522e6e492",
+  "entities": [
+   {
+    "canonical_id": "player:8477956",
+    "kind": "player",
+    "ref": "8477956",
+    "display": "David Pastrnak",
+    "position": "RW",
+    "position_group": "skater",
+    "current_team": "BOS",
+    "historical_teams": [],
+    "operations": [
+     "profile"
+    ],
+    "coverage": {
+     "identity": "complete",
+     "statistics": "available"
+    },
+    "source": "seed+db"
+   }
+  ],
+  "arguments": {
+   "player_id": 8477956,
+   "team": null,
+   "season": [
+    "20252026",
+    "20262027"
+   ],
+   "game_type": "regular",
+   "strength": "5v5",
+   "basis": "current_standings",
+   "exclude_empty_net": true
+  },
+  "result": {
+   "player_id": 8477956,
+   "player_name": "David Pastrnak",
+   "team": null,
+   "team_id": null,
+   "seasons_requested": [
+    "20252026",
+    "20262027"
+   ],
+   "game_type": "regular",
+   "strength": "5v5",
+   "basis": "current_standings",
+   "exclude_empty_net": true,
+   "completed_only": true,
+   "qualification": "observation",
+   "combined": {
+    "season": "combined",
+    "basis": "current_standings",
+    "strength": "5v5",
+    "exclude_empty_net": true,
+    "completed_only": true,
+    "tiers": {
+     "sub_500": {
+      "available": true,
+      "reason": null,
+      "gp": 23,
+      "goals": 7,
+      "primary_assists": 13,
+      "secondary_assists": 2,
+      "assists": 15,
+      "points": 22,
+      "g_per_gp": 0.304,
+      "p_per_gp": 0.957,
+      "share_of_points_pct": 29.3
+     },
+     "500_plus": {
+      "available": true,
+      "reason": null,
+      "gp": 86,
+      "goals": 17,
+      "primary_assists": 30,
+      "secondary_assists": 6,
+      "assists": 36,
+      "points": 53,
+      "g_per_gp": 0.198,
+      "p_per_gp": 0.616,
+      "share_of_points_pct": 70.7
+     },
+     "bottom_8": {
+      "available": true,
+      "reason": null,
+      "gp": 27,
+      "goals": 8,
+      "primary_assists": 16,
+      "secondary_assists": 3,
+      "assists": 19,
+      "points": 27,
+      "g_per_gp": 0.296,
+      "p_per_gp": 1,
+      "share_of_points_pct": 36
+     },
+     "middle_16": {
+      "available": true,
+      "reason": null,
+      "gp": 53,
+      "goals": 12,
+      "primary_assists": 16,
+      "secondary_assists": 4,
+      "assists": 20,
+      "points": 32,
+      "g_per_gp": 0.226,
+      "p_per_gp": 0.604,
+      "share_of_points_pct": 42.7
+     },
+     "top_8": {
+      "available": true,
+      "reason": null,
+      "gp": 29,
+      "goals": 4,
+      "primary_assists": 11,
+      "secondary_assists": 1,
+      "assists": 12,
+      "points": 16,
+      "g_per_gp": 0.138,
+      "p_per_gp": 0.552,
+      "share_of_points_pct": 21.3
+     }
+    },
+    "unclassified": {
+     "available": false,
+     "reason": "zero_gp",
+     "gp": null,
+     "goals": null,
+     "primary_assists": null,
+     "secondary_assists": null,
+     "assists": null,
+     "points": null,
+     "g_per_gp": null,
+     "p_per_gp": null,
+     "share_of_points_pct": null
+    },
+    "opponent_strength": {
+     "player_point_weighted_win_pct": 0.494,
+     "player_point_weighted_points_pct": 0.552,
+     "team_schedule_weighted_win_pct": 0.506,
+     "team_schedule_weighted_points_pct": 0.567,
+     "points_with_opponent_strength": 75,
+     "dressed_games_with_opponent_strength": 109,
+     "notes": "Combined values aggregate each season's classified games. Player values are point-weighted. Team values are schedule-weighted over dressed games."
+    },
+    "coverage": {
+     "games_played": 109,
+     "games_with_boxscore": 1923,
+     "games_with_events": 109,
+     "missing_event_games": 0,
+     "unknown_strength_events": 0,
+     "basis": "current_standings",
+     "strength": "5v5",
+     "exclude_empty_net": true,
+     "completed_only": true,
+     "live_games_separated": 5,
+     "coverage_status": "complete"
+    },
+    "live": {
+     "separated": true,
+     "included_in_completed_splits": false,
+     "count": 5
+    },
+    "qualification": "observation"
+   },
+   "seasons": {
+    "20252026": {
+     "season": "20252026",
+     "basis": "current_standings",
+     "standings_source": "standings_snapshots",
+     "strength": "5v5",
+     "exclude_empty_net": true,
+     "game_type": "regular",
+     "completed_only": true,
+     "tiers": {
+      "sub_500": {
+       "available": true,
+       "reason": null,
+       "gp": 13,
+       "goals": 4,
+       "primary_assists": 10,
+       "secondary_assists": 1,
+       "assists": 11,
+       "points": 15,
+       "g_per_gp": 0.308,
+       "p_per_gp": 1.154,
+       "share_of_points_pct": 27.8
+      },
+      "500_plus": {
+       "available": true,
+       "reason": null,
+       "gp": 64,
+       "goals": 12,
+       "primary_assists": 22,
+       "secondary_assists": 5,
+       "assists": 27,
+       "points": 39,
+       "g_per_gp": 0.188,
+       "p_per_gp": 0.609,
+       "share_of_points_pct": 72.2
+      },
+      "bottom_8": {
+       "available": true,
+       "reason": null,
+       "gp": 18,
+       "goals": 5,
+       "primary_assists": 13,
+       "secondary_assists": 2,
+       "assists": 15,
+       "points": 20,
+       "g_per_gp": 0.278,
+       "p_per_gp": 1.111,
+       "share_of_points_pct": 37
+      },
+      "middle_16": {
+       "available": true,
+       "reason": null,
+       "gp": 38,
+       "goals": 8,
+       "primary_assists": 10,
+       "secondary_assists": 3,
+       "assists": 13,
+       "points": 21,
+       "g_per_gp": 0.211,
+       "p_per_gp": 0.553,
+       "share_of_points_pct": 38.9
+      },
+      "top_8": {
+       "available": true,
+       "reason": null,
+       "gp": 21,
+       "goals": 3,
+       "primary_assists": 9,
+       "secondary_assists": 1,
+       "assists": 10,
+       "points": 13,
+       "g_per_gp": 0.143,
+       "p_per_gp": 0.619,
+       "share_of_points_pct": 24.1
+      }
+     },
+     "unclassified": {
+      "available": false,
+      "reason": "zero_gp",
+      "gp": null,
+      "goals": null,
+      "primary_assists": null,
+      "secondary_assists": null,
+      "assists": null,
+      "points": null,
+      "g_per_gp": null,
+      "p_per_gp": null,
+      "share_of_points_pct": null
+     },
+     "opponent_strength": {
+      "player_point_weighted_win_pct": 0.495,
+      "player_point_weighted_points_pct": 0.553,
+      "team_schedule_weighted_win_pct": 0.509,
+      "team_schedule_weighted_points_pct": 0.57,
+      "points_with_opponent_strength": 54,
+      "dressed_games_with_opponent_strength": 77,
+      "notes": "Player values are point-weighted opponent win% (W/GP) and points% (PTS/(2*GP)) across the player's points in the selected strength state. Team values are the schedule-weighted average opponent win% and points% over the same games the player dressed in."
+     },
+     "coverage": {
+      "games_played": 77,
+      "games_with_boxscore": 1312,
+      "games_with_events": 77,
+      "missing_event_games": 0,
+      "unknown_strength_events": 0,
+      "basis": "current_standings",
+      "strength": "5v5",
+      "exclude_empty_net": true,
+      "completed_only": true,
+      "live_games_separated": 0,
+      "coverage_status": "complete"
+     },
+     "live": {
+      "separated": true,
+      "included_in_completed_splits": false,
+      "count": 0
+     },
+     "qualification": "observation"
+    },
+    "20262027": {
+     "season": "20262027",
+     "basis": "current_standings",
+     "standings_source": "standings_snapshots",
+     "strength": "5v5",
+     "exclude_empty_net": true,
+     "game_type": "regular",
+     "completed_only": true,
+     "tiers": {
+      "sub_500": {
+       "available": true,
+       "reason": null,
+       "gp": 10,
+       "goals": 3,
+       "primary_assists": 3,
+       "secondary_assists": 1,
+       "assists": 4,
+       "points": 7,
+       "g_per_gp": 0.3,
+       "p_per_gp": 0.7,
+       "share_of_points_pct": 33.3
+      },
+      "500_plus": {
+       "available": true,
+       "reason": null,
+       "gp": 22,
+       "goals": 5,
+       "primary_assists": 8,
+       "secondary_assists": 1,
+       "assists": 9,
+       "points": 14,
+       "g_per_gp": 0.227,
+       "p_per_gp": 0.636,
+       "share_of_points_pct": 66.7
+      },
+      "bottom_8": {
+       "available": true,
+       "reason": null,
+       "gp": 9,
+       "goals": 3,
+       "primary_assists": 3,
+       "secondary_assists": 1,
+       "assists": 4,
+       "points": 7,
+       "g_per_gp": 0.333,
+       "p_per_gp": 0.778,
+       "share_of_points_pct": 33.3
+      },
+      "middle_16": {
+       "available": true,
+       "reason": null,
+       "gp": 15,
+       "goals": 4,
+       "primary_assists": 6,
+       "secondary_assists": 1,
+       "assists": 7,
+       "points": 11,
+       "g_per_gp": 0.267,
+       "p_per_gp": 0.733,
+       "share_of_points_pct": 52.4
+      },
+      "top_8": {
+       "available": true,
+       "reason": null,
+       "gp": 8,
+       "goals": 1,
+       "primary_assists": 2,
+       "secondary_assists": 0,
+       "assists": 2,
+       "points": 3,
+       "g_per_gp": 0.125,
+       "p_per_gp": 0.375,
+       "share_of_points_pct": 14.3
+      }
+     },
+     "unclassified": {
+      "available": false,
+      "reason": "zero_gp",
+      "gp": null,
+      "goals": null,
+      "primary_assists": null,
+      "secondary_assists": null,
+      "assists": null,
+      "points": null,
+      "g_per_gp": null,
+      "p_per_gp": null,
+      "share_of_points_pct": null
+     },
+     "opponent_strength": {
+      "player_point_weighted_win_pct": 0.491,
+      "player_point_weighted_points_pct": 0.549,
+      "team_schedule_weighted_win_pct": 0.499,
+      "team_schedule_weighted_points_pct": 0.56,
+      "points_with_opponent_strength": 21,
+      "dressed_games_with_opponent_strength": 32,
+      "notes": "Player values are point-weighted opponent win% (W/GP) and points% (PTS/(2*GP)) across the player's points in the selected strength state. Team values are the schedule-weighted average opponent win% and points% over the same games the player dressed in."
+     },
+     "coverage": {
+      "games_played": 32,
+      "games_with_boxscore": 611,
+      "games_with_events": 32,
+      "missing_event_games": 0,
+      "unknown_strength_events": 0,
+      "basis": "current_standings",
+      "strength": "5v5",
+      "exclude_empty_net": true,
+      "completed_only": true,
+      "live_games_separated": 5,
+      "coverage_status": "complete"
+     },
+     "live": {
+      "separated": true,
+      "included_in_completed_splits": false,
+      "count": 5
+     },
+     "qualification": "observation"
+    }
+   },
+   "notes": {
+    "shootout": "Shootout goals stay on the official score and are excluded from statistical totals.",
+    "missing": "Missing, untracked, and 0-GP values stay null. They are not synthetic zeros.",
+    "zero_gp": "A club with 0 games played entering a contest has undefined points percentage and undefined standings rank. Those games stay in unclassified_zero_gp and are excluded from the five opponent tiers. Missing is not zero.",
+    "strength": "even_strength is 5v5 + 4v4 + 3v3. Empty-net states are opponent_empty_net and 6v5_own_pull. exclude_empty_net defaults to true for 5v5 and even_strength.",
+    "descriptive": "Descriptive completed-game observations only. Not a forecast or a causal claim."
+   }
+  },
+  "coverage": {
+   "games_played": 109,
+   "games_with_boxscore": 1923,
+   "games_with_events": 109,
+   "missing_event_games": 0,
+   "unknown_strength_events": 0,
+   "basis": "current_standings",
+   "strength": "5v5",
+   "exclude_empty_net": true,
+   "completed_only": true,
+   "live_games_separated": 5,
+   "coverage_status": "complete",
+   "status": "complete"
+  },
+  "freshness": {
+   "as_of": null,
+   "source": "normalized_games+standings_snapshots+game_events+boxscore_snapshots",
+   "stale": null,
+   "known": false,
+   "partial": false,
+   "request_at": null,
+   "computed_at": null,
+   "source_as_of": null,
+   "cache_hit": null,
+   "sources": [
+    {
+     "table": "normalized_games+standings_snapshots+game_events+boxscore_snapshots",
+     "as_of": null,
+     "known": false
+    }
+   ]
+  },
+  "computation_version": "player-opponent-tier-splits-v1",
+  "methodology": {
+   "ref": "player-opponent-tier-splits-v1",
+   "notes": "Descriptive player goals, assists, and points by opponent tier and selected strength. Opponent win% is W/GP. Opponent points% is PTS/(2*GP). Shootout goals are excluded from statistical totals. Missing and 0-GP stay null. Not xG, a forecast, or a causal claim."
+  },
+  "evidence": [],
+  "warnings": [
+   "Descriptive completed-game observations only. Not a forecast or a causal claim.",
+   "A club with 0 games played entering a contest has undefined points percentage and undefined standings rank. Those games stay in unclassified_zero_gp and are excluded from the five opponent tiers. Missing is not zero."
+  ],
+  "omissions": []
+ },
+ "Keller_8479343": {
+  "contract_version": "dig.v1",
+  "capability_id": "dig.player.opponent_tier_splits",
+  "request_id": "mcp-51de2bd16bda481ab62243605f9396b1",
+  "entities": [
+   {
+    "canonical_id": "player:8479343",
+    "kind": "player",
+    "ref": "8479343",
+    "display": "Clayton Keller",
+    "position": "RW",
+    "position_group": "skater",
+    "current_team": "UTA",
+    "historical_teams": [],
+    "operations": [
+     "profile"
+    ],
+    "coverage": {
+     "identity": "complete",
+     "statistics": "available"
+    },
+    "source": "seed+db"
+   }
+  ],
+  "arguments": {
+   "player_id": 8479343,
+   "team": null,
+   "season": [
+    "20252026",
+    "20262027"
+   ],
+   "game_type": "regular",
+   "strength": "5v5",
+   "basis": "current_standings",
+   "exclude_empty_net": true
+  },
+  "result": {
+   "player_id": 8479343,
+   "player_name": "Clayton Keller",
+   "team": null,
+   "team_id": null,
+   "seasons_requested": [
+    "20252026",
+    "20262027"
+   ],
+   "game_type": "regular",
+   "strength": "5v5",
+   "basis": "current_standings",
+   "exclude_empty_net": true,
+   "completed_only": true,
+   "qualification": "observation",
+   "combined": {
+    "season": "combined",
+    "basis": "current_standings",
+    "strength": "5v5",
+    "exclude_empty_net": true,
+    "completed_only": true,
+    "tiers": {
+     "sub_500": {
+      "available": true,
+      "reason": null,
+      "gp": 29,
+      "goals": 3,
+      "primary_assists": 9,
+      "secondary_assists": 2,
+      "assists": 11,
+      "points": 14,
+      "g_per_gp": 0.103,
+      "p_per_gp": 0.483,
+      "share_of_points_pct": 21.5
+     },
+     "500_plus": {
+      "available": true,
+      "reason": null,
+      "gp": 92,
+      "goals": 16,
+      "primary_assists": 23,
+      "secondary_assists": 12,
+      "assists": 35,
+      "points": 51,
+      "g_per_gp": 0.174,
+      "p_per_gp": 0.554,
+      "share_of_points_pct": 78.5
+     },
+     "bottom_8": {
+      "available": true,
+      "reason": null,
+      "gp": 33,
+      "goals": 3,
+      "primary_assists": 9,
+      "secondary_assists": 2,
+      "assists": 11,
+      "points": 14,
+      "g_per_gp": 0.091,
+      "p_per_gp": 0.424,
+      "share_of_points_pct": 21.5
+     },
+     "middle_16": {
+      "available": true,
+      "reason": null,
+      "gp": 55,
+      "goals": 13,
+      "primary_assists": 19,
+      "secondary_assists": 9,
+      "assists": 28,
+      "points": 41,
+      "g_per_gp": 0.236,
+      "p_per_gp": 0.745,
+      "share_of_points_pct": 63.1
+     },
+     "top_8": {
+      "available": true,
+      "reason": null,
+      "gp": 33,
+      "goals": 3,
+      "primary_assists": 4,
+      "secondary_assists": 3,
+      "assists": 7,
+      "points": 10,
+      "g_per_gp": 0.091,
+      "p_per_gp": 0.303,
+      "share_of_points_pct": 15.4
+     }
+    },
+    "unclassified": {
+     "available": false,
+     "reason": "zero_gp",
+     "gp": null,
+     "goals": null,
+     "primary_assists": null,
+     "secondary_assists": null,
+     "assists": null,
+     "points": null,
+     "g_per_gp": null,
+     "p_per_gp": null,
+     "share_of_points_pct": null
+    },
+    "opponent_strength": {
+     "player_point_weighted_win_pct": 0.478,
+     "player_point_weighted_points_pct": 0.543,
+     "team_schedule_weighted_win_pct": 0.497,
+     "team_schedule_weighted_points_pct": 0.56,
+     "points_with_opponent_strength": 65,
+     "dressed_games_with_opponent_strength": 121,
+     "notes": "Combined values aggregate each season's classified games. Player values are point-weighted. Team values are schedule-weighted over dressed games."
+    },
+    "coverage": {
+     "games_played": 121,
+     "games_with_boxscore": 1923,
+     "games_with_events": 121,
+     "missing_event_games": 0,
+     "unknown_strength_events": 0,
+     "basis": "current_standings",
+     "strength": "5v5",
+     "exclude_empty_net": true,
+     "completed_only": true,
+     "live_games_separated": 5,
+     "coverage_status": "complete"
+    },
+    "live": {
+     "separated": true,
+     "included_in_completed_splits": false,
+     "count": 5
+    },
+    "qualification": "observation"
+   },
+   "seasons": {
+    "20252026": {
+     "season": "20252026",
+     "basis": "current_standings",
+     "standings_source": "standings_snapshots",
+     "strength": "5v5",
+     "exclude_empty_net": true,
+     "game_type": "regular",
+     "completed_only": true,
+     "tiers": {
+      "sub_500": {
+       "available": true,
+       "reason": null,
+       "gp": 17,
+       "goals": 2,
+       "primary_assists": 6,
+       "secondary_assists": 1,
+       "assists": 7,
+       "points": 9,
+       "g_per_gp": 0.118,
+       "p_per_gp": 0.529,
+       "share_of_points_pct": 18.4
+      },
+      "500_plus": {
+       "available": true,
+       "reason": null,
+       "gp": 65,
+       "goals": 12,
+       "primary_assists": 21,
+       "secondary_assists": 7,
+       "assists": 28,
+       "points": 40,
+       "g_per_gp": 0.185,
+       "p_per_gp": 0.615,
+       "share_of_points_pct": 81.6
+      },
+      "bottom_8": {
+       "available": true,
+       "reason": null,
+       "gp": 22,
+       "goals": 2,
+       "primary_assists": 7,
+       "secondary_assists": 1,
+       "assists": 8,
+       "points": 10,
+       "g_per_gp": 0.091,
+       "p_per_gp": 0.455,
+       "share_of_points_pct": 20.4
+      },
+      "middle_16": {
+       "available": true,
+       "reason": null,
+       "gp": 39,
+       "goals": 10,
+       "primary_assists": 17,
+       "secondary_assists": 6,
+       "assists": 23,
+       "points": 33,
+       "g_per_gp": 0.256,
+       "p_per_gp": 0.846,
+       "share_of_points_pct": 67.3
+      },
+      "top_8": {
+       "available": true,
+       "reason": null,
+       "gp": 21,
+       "goals": 2,
+       "primary_assists": 3,
+       "secondary_assists": 1,
+       "assists": 4,
+       "points": 6,
+       "g_per_gp": 0.095,
+       "p_per_gp": 0.286,
+       "share_of_points_pct": 12.2
+      }
+     },
+     "unclassified": {
+      "available": false,
+      "reason": "zero_gp",
+      "gp": null,
+      "goals": null,
+      "primary_assists": null,
+      "secondary_assists": null,
+      "assists": null,
+      "points": null,
+      "g_per_gp": null,
+      "p_per_gp": null,
+      "share_of_points_pct": null
+     },
+     "opponent_strength": {
+      "player_point_weighted_win_pct": 0.476,
+      "player_point_weighted_points_pct": 0.542,
+      "team_schedule_weighted_win_pct": 0.495,
+      "team_schedule_weighted_points_pct": 0.56,
+      "points_with_opponent_strength": 49,
+      "dressed_games_with_opponent_strength": 82,
+      "notes": "Player values are point-weighted opponent win% (W/GP) and points% (PTS/(2*GP)) across the player's points in the selected strength state. Team values are the schedule-weighted average opponent win% and points% over the same games the player dressed in."
+     },
+     "coverage": {
+      "games_played": 82,
+      "games_with_boxscore": 1312,
+      "games_with_events": 82,
+      "missing_event_games": 0,
+      "unknown_strength_events": 0,
+      "basis": "current_standings",
+      "strength": "5v5",
+      "exclude_empty_net": true,
+      "completed_only": true,
+      "live_games_separated": 0,
+      "coverage_status": "complete"
+     },
+     "live": {
+      "separated": true,
+      "included_in_completed_splits": false,
+      "count": 0
+     },
+     "qualification": "observation"
+    },
+    "20262027": {
+     "season": "20262027",
+     "basis": "current_standings",
+     "standings_source": "standings_snapshots",
+     "strength": "5v5",
+     "exclude_empty_net": true,
+     "game_type": "regular",
+     "completed_only": true,
+     "tiers": {
+      "sub_500": {
+       "available": true,
+       "reason": null,
+       "gp": 12,
+       "goals": 1,
+       "primary_assists": 3,
+       "secondary_assists": 1,
+       "assists": 4,
+       "points": 5,
+       "g_per_gp": 0.083,
+       "p_per_gp": 0.417,
+       "share_of_points_pct": 31.2
+      },
+      "500_plus": {
+       "available": true,
+       "reason": null,
+       "gp": 27,
+       "goals": 4,
+       "primary_assists": 2,
+       "secondary_assists": 5,
+       "assists": 7,
+       "points": 11,
+       "g_per_gp": 0.148,
+       "p_per_gp": 0.407,
+       "share_of_points_pct": 68.8
+      },
+      "bottom_8": {
+       "available": true,
+       "reason": null,
+       "gp": 11,
+       "goals": 1,
+       "primary_assists": 2,
+       "secondary_assists": 1,
+       "assists": 3,
+       "points": 4,
+       "g_per_gp": 0.091,
+       "p_per_gp": 0.364,
+       "share_of_points_pct": 25
+      },
+      "middle_16": {
+       "available": true,
+       "reason": null,
+       "gp": 16,
+       "goals": 3,
+       "primary_assists": 2,
+       "secondary_assists": 3,
+       "assists": 5,
+       "points": 8,
+       "g_per_gp": 0.188,
+       "p_per_gp": 0.5,
+       "share_of_points_pct": 50
+      },
+      "top_8": {
+       "available": true,
+       "reason": null,
+       "gp": 12,
+       "goals": 1,
+       "primary_assists": 1,
+       "secondary_assists": 2,
+       "assists": 3,
+       "points": 4,
+       "g_per_gp": 0.083,
+       "p_per_gp": 0.333,
+       "share_of_points_pct": 25
+      }
+     },
+     "unclassified": {
+      "available": false,
+      "reason": "zero_gp",
+      "gp": null,
+      "goals": null,
+      "primary_assists": null,
+      "secondary_assists": null,
+      "assists": null,
+      "points": null,
+      "g_per_gp": null,
+      "p_per_gp": null,
+      "share_of_points_pct": null
+     },
+     "opponent_strength": {
+      "player_point_weighted_win_pct": 0.485,
+      "player_point_weighted_points_pct": 0.548,
+      "team_schedule_weighted_win_pct": 0.5,
+      "team_schedule_weighted_points_pct": 0.56,
+      "points_with_opponent_strength": 16,
+      "dressed_games_with_opponent_strength": 39,
+      "notes": "Player values are point-weighted opponent win% (W/GP) and points% (PTS/(2*GP)) across the player's points in the selected strength state. Team values are the schedule-weighted average opponent win% and points% over the same games the player dressed in."
+     },
+     "coverage": {
+      "games_played": 39,
+      "games_with_boxscore": 611,
+      "games_with_events": 39,
+      "missing_event_games": 0,
+      "unknown_strength_events": 0,
+      "basis": "current_standings",
+      "strength": "5v5",
+      "exclude_empty_net": true,
+      "completed_only": true,
+      "live_games_separated": 5,
+      "coverage_status": "complete"
+     },
+     "live": {
+      "separated": true,
+      "included_in_completed_splits": false,
+      "count": 5
+     },
+     "qualification": "observation"
+    }
+   },
+   "notes": {
+    "shootout": "Shootout goals stay on the official score and are excluded from statistical totals.",
+    "missing": "Missing, untracked, and 0-GP values stay null. They are not synthetic zeros.",
+    "zero_gp": "A club with 0 games played entering a contest has undefined points percentage and undefined standings rank. Those games stay in unclassified_zero_gp and are excluded from the five opponent tiers. Missing is not zero.",
+    "strength": "even_strength is 5v5 + 4v4 + 3v3. Empty-net states are opponent_empty_net and 6v5_own_pull. exclude_empty_net defaults to true for 5v5 and even_strength.",
+    "descriptive": "Descriptive completed-game observations only. Not a forecast or a causal claim."
+   }
+  },
+  "coverage": {
+   "games_played": 121,
+   "games_with_boxscore": 1923,
+   "games_with_events": 121,
+   "missing_event_games": 0,
+   "unknown_strength_events": 0,
+   "basis": "current_standings",
+   "strength": "5v5",
+   "exclude_empty_net": true,
+   "completed_only": true,
+   "live_games_separated": 5,
+   "coverage_status": "complete",
+   "status": "complete"
+  },
+  "freshness": {
+   "as_of": null,
+   "source": "normalized_games+standings_snapshots+game_events+boxscore_snapshots",
+   "stale": null,
+   "known": false,
+   "partial": false,
+   "request_at": null,
+   "computed_at": null,
+   "source_as_of": null,
+   "cache_hit": null,
+   "sources": [
+    {
+     "table": "normalized_games+standings_snapshots+game_events+boxscore_snapshots",
+     "as_of": null,
+     "known": false
+    }
+   ]
+  },
+  "computation_version": "player-opponent-tier-splits-v1",
+  "methodology": {
+   "ref": "player-opponent-tier-splits-v1",
+   "notes": "Descriptive player goals, assists, and points by opponent tier and selected strength. Opponent win% is W/GP. Opponent points% is PTS/(2*GP). Shootout goals are excluded from statistical totals. Missing and 0-GP stay null. Not xG, a forecast, or a causal claim."
+  },
+  "evidence": [],
+  "warnings": [
+   "Descriptive completed-game observations only. Not a forecast or a causal claim.",
+   "A club with 0 games played entering a contest has undefined points percentage and undefined standings rank. Those games stay in unclassified_zero_gp and are excluded from the five opponent tiers. Missing is not zero."
+  ],
+  "omissions": []
+ },
+ "Marner_8478483": {
+  "contract_version": "dig.v1",
+  "capability_id": "dig.player.opponent_tier_splits",
+  "request_id": "mcp-8bc23433391144208723961b97422190",
+  "entities": [
+   {
+    "canonical_id": "player:8478483",
+    "kind": "player",
+    "ref": "8478483",
+    "display": "Mitch Marner",
+    "position": "RW",
+    "position_group": "skater",
+    "current_team": "VGK",
+    "historical_teams": [],
+    "operations": [
+     "profile"
+    ],
+    "coverage": {
+     "identity": "complete",
+     "statistics": "available"
+    },
+    "source": "seed+db"
+   }
+  ],
+  "arguments": {
+   "player_id": 8478483,
+   "team": null,
+   "season": [
+    "20252026",
+    "20262027"
+   ],
+   "game_type": "regular",
+   "strength": "5v5",
+   "basis": "current_standings",
+   "exclude_empty_net": true
+  },
+  "result": {
+   "player_id": 8478483,
+   "player_name": "Mitch Marner",
+   "team": null,
+   "team_id": null,
+   "seasons_requested": [
+    "20252026",
+    "20262027"
+   ],
+   "game_type": "regular",
+   "strength": "5v5",
+   "basis": "current_standings",
+   "exclude_empty_net": true,
+   "completed_only": true,
+   "qualification": "observation",
+   "combined": {
+    "season": "combined",
+    "basis": "current_standings",
+    "strength": "5v5",
+    "exclude_empty_net": true,
+    "completed_only": true,
+    "tiers": {
+     "sub_500": {
+      "available": true,
+      "reason": null,
+      "gp": 31,
+      "goals": 6,
+      "primary_assists": 6,
+      "secondary_assists": 3,
+      "assists": 9,
+      "points": 15,
+      "g_per_gp": 0.194,
+      "p_per_gp": 0.484,
+      "share_of_points_pct": 22.4
+     },
+     "500_plus": {
+      "available": true,
+      "reason": null,
+      "gp": 87,
+      "goals": 17,
+      "primary_assists": 23,
+      "secondary_assists": 12,
+      "assists": 35,
+      "points": 52,
+      "g_per_gp": 0.195,
+      "p_per_gp": 0.598,
+      "share_of_points_pct": 77.6
+     },
+     "bottom_8": {
+      "available": true,
+      "reason": null,
+      "gp": 34,
+      "goals": 6,
+      "primary_assists": 6,
+      "secondary_assists": 4,
+      "assists": 10,
+      "points": 16,
+      "g_per_gp": 0.176,
+      "p_per_gp": 0.471,
+      "share_of_points_pct": 23.9
+     },
+     "middle_16": {
+      "available": true,
+      "reason": null,
+      "gp": 59,
+      "goals": 13,
+      "primary_assists": 14,
+      "secondary_assists": 7,
+      "assists": 21,
+      "points": 34,
+      "g_per_gp": 0.22,
+      "p_per_gp": 0.576,
+      "share_of_points_pct": 50.7
+     },
+     "top_8": {
+      "available": true,
+      "reason": null,
+      "gp": 25,
+      "goals": 4,
+      "primary_assists": 9,
+      "secondary_assists": 4,
+      "assists": 13,
+      "points": 17,
+      "g_per_gp": 0.16,
+      "p_per_gp": 0.68,
+      "share_of_points_pct": 25.4
+     }
+    },
+    "unclassified": {
+     "available": false,
+     "reason": "zero_gp",
+     "gp": null,
+     "goals": null,
+     "primary_assists": null,
+     "secondary_assists": null,
+     "assists": null,
+     "points": null,
+     "g_per_gp": null,
+     "p_per_gp": null,
+     "share_of_points_pct": null
+    },
+    "opponent_strength": {
+     "player_point_weighted_win_pct": 0.502,
+     "player_point_weighted_points_pct": 0.564,
+     "team_schedule_weighted_win_pct": 0.49,
+     "team_schedule_weighted_points_pct": 0.55,
+     "points_with_opponent_strength": 67,
+     "dressed_games_with_opponent_strength": 118,
+     "notes": "Combined values aggregate each season's classified games. Player values are point-weighted. Team values are schedule-weighted over dressed games."
+    },
+    "coverage": {
+     "games_played": 118,
+     "games_with_boxscore": 1923,
+     "games_with_events": 118,
+     "missing_event_games": 0,
+     "unknown_strength_events": 0,
+     "basis": "current_standings",
+     "strength": "5v5",
+     "exclude_empty_net": true,
+     "completed_only": true,
+     "live_games_separated": 5,
+     "coverage_status": "complete"
+    },
+    "live": {
+     "separated": true,
+     "included_in_completed_splits": false,
+     "count": 5
+    },
+    "qualification": "observation"
+   },
+   "seasons": {
+    "20252026": {
+     "season": "20252026",
+     "basis": "current_standings",
+     "standings_source": "standings_snapshots",
+     "strength": "5v5",
+     "exclude_empty_net": true,
+     "game_type": "regular",
+     "completed_only": true,
+     "tiers": {
+      "sub_500": {
+       "available": true,
+       "reason": null,
+       "gp": 18,
+       "goals": 5,
+       "primary_assists": 4,
+       "secondary_assists": 2,
+       "assists": 6,
+       "points": 11,
+       "g_per_gp": 0.278,
+       "p_per_gp": 0.611,
+       "share_of_points_pct": 22.4
+      },
+      "500_plus": {
+       "available": true,
+       "reason": null,
+       "gp": 63,
+       "goals": 13,
+       "primary_assists": 17,
+       "secondary_assists": 8,
+       "assists": 25,
+       "points": 38,
+       "g_per_gp": 0.206,
+       "p_per_gp": 0.603,
+       "share_of_points_pct": 77.6
+      },
+      "bottom_8": {
+       "available": true,
+       "reason": null,
+       "gp": 23,
+       "goals": 5,
+       "primary_assists": 4,
+       "secondary_assists": 3,
+       "assists": 7,
+       "points": 12,
+       "g_per_gp": 0.217,
+       "p_per_gp": 0.522,
+       "share_of_points_pct": 24.5
+      },
+      "middle_16": {
+       "available": true,
+       "reason": null,
+       "gp": 39,
+       "goals": 10,
+       "primary_assists": 9,
+       "secondary_assists": 4,
+       "assists": 13,
+       "points": 23,
+       "g_per_gp": 0.256,
+       "p_per_gp": 0.59,
+       "share_of_points_pct": 46.9
+      },
+      "top_8": {
+       "available": true,
+       "reason": null,
+       "gp": 19,
+       "goals": 3,
+       "primary_assists": 8,
+       "secondary_assists": 3,
+       "assists": 11,
+       "points": 14,
+       "g_per_gp": 0.158,
+       "p_per_gp": 0.737,
+       "share_of_points_pct": 28.6
+      }
+     },
+     "unclassified": {
+      "available": false,
+      "reason": "zero_gp",
+      "gp": null,
+      "goals": null,
+      "primary_assists": null,
+      "secondary_assists": null,
+      "assists": null,
+      "points": null,
+      "g_per_gp": null,
+      "p_per_gp": null,
+      "share_of_points_pct": null
+     },
+     "opponent_strength": {
+      "player_point_weighted_win_pct": 0.503,
+      "player_point_weighted_points_pct": 0.566,
+      "team_schedule_weighted_win_pct": 0.494,
+      "team_schedule_weighted_points_pct": 0.555,
+      "points_with_opponent_strength": 49,
+      "dressed_games_with_opponent_strength": 81,
+      "notes": "Player values are point-weighted opponent win% (W/GP) and points% (PTS/(2*GP)) across the player's points in the selected strength state. Team values are the schedule-weighted average opponent win% and points% over the same games the player dressed in."
+     },
+     "coverage": {
+      "games_played": 81,
+      "games_with_boxscore": 1312,
+      "games_with_events": 81,
+      "missing_event_games": 0,
+      "unknown_strength_events": 0,
+      "basis": "current_standings",
+      "strength": "5v5",
+      "exclude_empty_net": true,
+      "completed_only": true,
+      "live_games_separated": 0,
+      "coverage_status": "complete"
+     },
+     "live": {
+      "separated": true,
+      "included_in_completed_splits": false,
+      "count": 0
+     },
+     "qualification": "observation"
+    },
+    "20262027": {
+     "season": "20262027",
+     "basis": "current_standings",
+     "standings_source": "standings_snapshots",
+     "strength": "5v5",
+     "exclude_empty_net": true,
+     "game_type": "regular",
+     "completed_only": true,
+     "tiers": {
+      "sub_500": {
+       "available": true,
+       "reason": null,
+       "gp": 13,
+       "goals": 1,
+       "primary_assists": 2,
+       "secondary_assists": 1,
+       "assists": 3,
+       "points": 4,
+       "g_per_gp": 0.077,
+       "p_per_gp": 0.308,
+       "share_of_points_pct": 22.2
+      },
+      "500_plus": {
+       "available": true,
+       "reason": null,
+       "gp": 24,
+       "goals": 4,
+       "primary_assists": 6,
+       "secondary_assists": 4,
+       "assists": 10,
+       "points": 14,
+       "g_per_gp": 0.167,
+       "p_per_gp": 0.583,
+       "share_of_points_pct": 77.8
+      },
+      "bottom_8": {
+       "available": true,
+       "reason": null,
+       "gp": 11,
+       "goals": 1,
+       "primary_assists": 2,
+       "secondary_assists": 1,
+       "assists": 3,
+       "points": 4,
+       "g_per_gp": 0.091,
+       "p_per_gp": 0.364,
+       "share_of_points_pct": 22.2
+      },
+      "middle_16": {
+       "available": true,
+       "reason": null,
+       "gp": 20,
+       "goals": 3,
+       "primary_assists": 5,
+       "secondary_assists": 3,
+       "assists": 8,
+       "points": 11,
+       "g_per_gp": 0.15,
+       "p_per_gp": 0.55,
+       "share_of_points_pct": 61.1
+      },
+      "top_8": {
+       "available": true,
+       "reason": null,
+       "gp": 6,
+       "goals": 1,
+       "primary_assists": 1,
+       "secondary_assists": 1,
+       "assists": 2,
+       "points": 3,
+       "g_per_gp": 0.167,
+       "p_per_gp": 0.5,
+       "share_of_points_pct": 16.7
+      }
+     },
+     "unclassified": {
+      "available": false,
+      "reason": "zero_gp",
+      "gp": null,
+      "goals": null,
+      "primary_assists": null,
+      "secondary_assists": null,
+      "assists": null,
+      "points": null,
+      "g_per_gp": null,
+      "p_per_gp": null,
+      "share_of_points_pct": null
+     },
+     "opponent_strength": {
+      "player_point_weighted_win_pct": 0.498,
+      "player_point_weighted_points_pct": 0.558,
+      "team_schedule_weighted_win_pct": 0.481,
+      "team_schedule_weighted_points_pct": 0.538,
+      "points_with_opponent_strength": 18,
+      "dressed_games_with_opponent_strength": 37,
+      "notes": "Player values are point-weighted opponent win% (W/GP) and points% (PTS/(2*GP)) across the player's points in the selected strength state. Team values are the schedule-weighted average opponent win% and points% over the same games the player dressed in."
+     },
+     "coverage": {
+      "games_played": 37,
+      "games_with_boxscore": 611,
+      "games_with_events": 37,
+      "missing_event_games": 0,
+      "unknown_strength_events": 0,
+      "basis": "current_standings",
+      "strength": "5v5",
+      "exclude_empty_net": true,
+      "completed_only": true,
+      "live_games_separated": 5,
+      "coverage_status": "complete"
+     },
+     "live": {
+      "separated": true,
+      "included_in_completed_splits": false,
+      "count": 5
+     },
+     "qualification": "observation"
+    }
+   },
+   "notes": {
+    "shootout": "Shootout goals stay on the official score and are excluded from statistical totals.",
+    "missing": "Missing, untracked, and 0-GP values stay null. They are not synthetic zeros.",
+    "zero_gp": "A club with 0 games played entering a contest has undefined points percentage and undefined standings rank. Those games stay in unclassified_zero_gp and are excluded from the five opponent tiers. Missing is not zero.",
+    "strength": "even_strength is 5v5 + 4v4 + 3v3. Empty-net states are opponent_empty_net and 6v5_own_pull. exclude_empty_net defaults to true for 5v5 and even_strength.",
+    "descriptive": "Descriptive completed-game observations only. Not a forecast or a causal claim."
+   }
+  },
+  "coverage": {
+   "games_played": 118,
+   "games_with_boxscore": 1923,
+   "games_with_events": 118,
+   "missing_event_games": 0,
+   "unknown_strength_events": 0,
+   "basis": "current_standings",
+   "strength": "5v5",
+   "exclude_empty_net": true,
+   "completed_only": true,
+   "live_games_separated": 5,
+   "coverage_status": "complete",
+   "status": "complete"
+  },
+  "freshness": {
+   "as_of": null,
+   "source": "normalized_games+standings_snapshots+game_events+boxscore_snapshots",
+   "stale": null,
+   "known": false,
+   "partial": false,
+   "request_at": null,
+   "computed_at": null,
+   "source_as_of": null,
+   "cache_hit": null,
+   "sources": [
+    {
+     "table": "normalized_games+standings_snapshots+game_events+boxscore_snapshots",
+     "as_of": null,
+     "known": false
+    }
+   ]
+  },
+  "computation_version": "player-opponent-tier-splits-v1",
+  "methodology": {
+   "ref": "player-opponent-tier-splits-v1",
+   "notes": "Descriptive player goals, assists, and points by opponent tier and selected strength. Opponent win% is W/GP. Opponent points% is PTS/(2*GP). Shootout goals are excluded from statistical totals. Missing and 0-GP stay null. Not xG, a forecast, or a causal claim."
+  },
+  "evidence": [],
+  "warnings": [
+   "Descriptive completed-game observations only. Not a forecast or a causal claim.",
+   "A club with 0 games played entering a contest has undefined points percentage and undefined standings rank. Those games stay in unclassified_zero_gp and are excluded from the five opponent tiers. Missing is not zero."
+  ],
+  "omissions": []
+ },
+ "Rantanen_8478420": {
+  "contract_version": "dig.v1",
+  "capability_id": "dig.player.opponent_tier_splits",
+  "request_id": "mcp-b0e7fa3084ed49d9a1acc348084058d7",
+  "entities": [
+   {
+    "canonical_id": "player:8478420",
+    "kind": "player",
+    "ref": "8478420",
+    "display": "Mikko Rantanen",
+    "position": "RW",
+    "position_group": "skater",
+    "current_team": "DAL",
+    "historical_teams": [],
+    "operations": [
+     "profile"
+    ],
+    "coverage": {
+     "identity": "complete",
+     "statistics": "available"
+    },
+    "source": "seed+db"
+   }
+  ],
+  "arguments": {
+   "player_id": 8478420,
+   "team": null,
+   "season": [
+    "20252026",
+    "20262027"
+   ],
+   "game_type": "regular",
+   "strength": "5v5",
+   "basis": "current_standings",
+   "exclude_empty_net": true
+  },
+  "result": {
+   "player_id": 8478420,
+   "player_name": "Mikko Rantanen",
+   "team": null,
+   "team_id": null,
+   "seasons_requested": [
+    "20252026",
+    "20262027"
+   ],
+   "game_type": "regular",
+   "strength": "5v5",
+   "basis": "current_standings",
+   "exclude_empty_net": true,
+   "completed_only": true,
+   "qualification": "observation",
+   "combined": {
+    "season": "combined",
+    "basis": "current_standings",
+    "strength": "5v5",
+    "exclude_empty_net": true,
+    "completed_only": true,
+    "tiers": {
+     "sub_500": {
+      "available": true,
+      "reason": null,
+      "gp": 19,
+      "goals": 7,
+      "primary_assists": 3,
+      "secondary_assists": 3,
+      "assists": 6,
+      "points": 13,
+      "g_per_gp": 0.368,
+      "p_per_gp": 0.684,
+      "share_of_points_pct": 21.7
+     },
+     "500_plus": {
+      "available": true,
+      "reason": null,
+      "gp": 79,
+      "goals": 20,
+      "primary_assists": 20,
+      "secondary_assists": 7,
+      "assists": 27,
+      "points": 47,
+      "g_per_gp": 0.253,
+      "p_per_gp": 0.595,
+      "share_of_points_pct": 78.3
+     },
+     "bottom_8": {
+      "available": true,
+      "reason": null,
+      "gp": 23,
+      "goals": 9,
+      "primary_assists": 4,
+      "secondary_assists": 4,
+      "assists": 8,
+      "points": 17,
+      "g_per_gp": 0.391,
+      "p_per_gp": 0.739,
+      "share_of_points_pct": 28.3
+     },
+     "middle_16": {
+      "available": true,
+      "reason": null,
+      "gp": 54,
+      "goals": 16,
+      "primary_assists": 14,
+      "secondary_assists": 3,
+      "assists": 17,
+      "points": 33,
+      "g_per_gp": 0.296,
+      "p_per_gp": 0.611,
+      "share_of_points_pct": 55
+     },
+     "top_8": {
+      "available": true,
+      "reason": null,
+      "gp": 21,
+      "goals": 2,
+      "primary_assists": 5,
+      "secondary_assists": 3,
+      "assists": 8,
+      "points": 10,
+      "g_per_gp": 0.095,
+      "p_per_gp": 0.476,
+      "share_of_points_pct": 16.7
+     }
+    },
+    "unclassified": {
+     "available": false,
+     "reason": "zero_gp",
+     "gp": null,
+     "goals": null,
+     "primary_assists": null,
+     "secondary_assists": null,
+     "assists": null,
+     "points": null,
+     "g_per_gp": null,
+     "p_per_gp": null,
+     "share_of_points_pct": null
+    },
+    "opponent_strength": {
+     "player_point_weighted_win_pct": 0.469,
+     "player_point_weighted_points_pct": 0.535,
+     "team_schedule_weighted_win_pct": 0.493,
+     "team_schedule_weighted_points_pct": 0.555,
+     "points_with_opponent_strength": 60,
+     "dressed_games_with_opponent_strength": 98,
+     "notes": "Combined values aggregate each season's classified games. Player values are point-weighted. Team values are schedule-weighted over dressed games."
+    },
+    "coverage": {
+     "games_played": 98,
+     "games_with_boxscore": 1923,
+     "games_with_events": 98,
+     "missing_event_games": 0,
+     "unknown_strength_events": 0,
+     "basis": "current_standings",
+     "strength": "5v5",
+     "exclude_empty_net": true,
+     "completed_only": true,
+     "live_games_separated": 5,
+     "coverage_status": "complete"
+    },
+    "live": {
+     "separated": true,
+     "included_in_completed_splits": false,
+     "count": 5
+    },
+    "qualification": "observation"
+   },
+   "seasons": {
+    "20252026": {
+     "season": "20252026",
+     "basis": "current_standings",
+     "standings_source": "standings_snapshots",
+     "strength": "5v5",
+     "exclude_empty_net": true,
+     "game_type": "regular",
+     "completed_only": true,
+     "tiers": {
+      "sub_500": {
+       "available": true,
+       "reason": null,
+       "gp": 12,
+       "goals": 4,
+       "primary_assists": 2,
+       "secondary_assists": 2,
+       "assists": 4,
+       "points": 8,
+       "g_per_gp": 0.333,
+       "p_per_gp": 0.667,
+       "share_of_points_pct": 21.6
+      },
+      "500_plus": {
+       "available": true,
+       "reason": null,
+       "gp": 52,
+       "goals": 12,
+       "primary_assists": 11,
+       "secondary_assists": 6,
+       "assists": 17,
+       "points": 29,
+       "g_per_gp": 0.231,
+       "p_per_gp": 0.558,
+       "share_of_points_pct": 78.4
+      },
+      "bottom_8": {
+       "available": true,
+       "reason": null,
+       "gp": 18,
+       "goals": 7,
+       "primary_assists": 3,
+       "secondary_assists": 3,
+       "assists": 6,
+       "points": 13,
+       "g_per_gp": 0.389,
+       "p_per_gp": 0.722,
+       "share_of_points_pct": 35.1
+      },
+      "middle_16": {
+       "available": true,
+       "reason": null,
+       "gp": 32,
+       "goals": 7,
+       "primary_assists": 8,
+       "secondary_assists": 2,
+       "assists": 10,
+       "points": 17,
+       "g_per_gp": 0.219,
+       "p_per_gp": 0.531,
+       "share_of_points_pct": 45.9
+      },
+      "top_8": {
+       "available": true,
+       "reason": null,
+       "gp": 14,
+       "goals": 2,
+       "primary_assists": 2,
+       "secondary_assists": 3,
+       "assists": 5,
+       "points": 7,
+       "g_per_gp": 0.143,
+       "p_per_gp": 0.5,
+       "share_of_points_pct": 18.9
+      }
+     },
+     "unclassified": {
+      "available": false,
+      "reason": "zero_gp",
+      "gp": null,
+      "goals": null,
+      "primary_assists": null,
+      "secondary_assists": null,
+      "assists": null,
+      "points": null,
+      "g_per_gp": null,
+      "p_per_gp": null,
+      "share_of_points_pct": null
+     },
+     "opponent_strength": {
+      "player_point_weighted_win_pct": 0.474,
+      "player_point_weighted_points_pct": 0.541,
+      "team_schedule_weighted_win_pct": 0.492,
+      "team_schedule_weighted_points_pct": 0.555,
+      "points_with_opponent_strength": 37,
+      "dressed_games_with_opponent_strength": 64,
+      "notes": "Player values are point-weighted opponent win% (W/GP) and points% (PTS/(2*GP)) across the player's points in the selected strength state. Team values are the schedule-weighted average opponent win% and points% over the same games the player dressed in."
+     },
+     "coverage": {
+      "games_played": 64,
+      "games_with_boxscore": 1312,
+      "games_with_events": 64,
+      "missing_event_games": 0,
+      "unknown_strength_events": 0,
+      "basis": "current_standings",
+      "strength": "5v5",
+      "exclude_empty_net": true,
+      "completed_only": true,
+      "live_games_separated": 0,
+      "coverage_status": "complete"
+     },
+     "live": {
+      "separated": true,
+      "included_in_completed_splits": false,
+      "count": 0
+     },
+     "qualification": "observation"
+    },
+    "20262027": {
+     "season": "20262027",
+     "basis": "current_standings",
+     "standings_source": "standings_snapshots",
+     "strength": "5v5",
+     "exclude_empty_net": true,
+     "game_type": "regular",
+     "completed_only": true,
+     "tiers": {
+      "sub_500": {
+       "available": true,
+       "reason": null,
+       "gp": 7,
+       "goals": 3,
+       "primary_assists": 1,
+       "secondary_assists": 1,
+       "assists": 2,
+       "points": 5,
+       "g_per_gp": 0.429,
+       "p_per_gp": 0.714,
+       "share_of_points_pct": 21.7
+      },
+      "500_plus": {
+       "available": true,
+       "reason": null,
+       "gp": 27,
+       "goals": 8,
+       "primary_assists": 9,
+       "secondary_assists": 1,
+       "assists": 10,
+       "points": 18,
+       "g_per_gp": 0.296,
+       "p_per_gp": 0.667,
+       "share_of_points_pct": 78.3
+      },
+      "bottom_8": {
+       "available": true,
+       "reason": null,
+       "gp": 5,
+       "goals": 2,
+       "primary_assists": 1,
+       "secondary_assists": 1,
+       "assists": 2,
+       "points": 4,
+       "g_per_gp": 0.4,
+       "p_per_gp": 0.8,
+       "share_of_points_pct": 17.4
+      },
+      "middle_16": {
+       "available": true,
+       "reason": null,
+       "gp": 22,
+       "goals": 9,
+       "primary_assists": 6,
+       "secondary_assists": 1,
+       "assists": 7,
+       "points": 16,
+       "g_per_gp": 0.409,
+       "p_per_gp": 0.727,
+       "share_of_points_pct": 69.6
+      },
+      "top_8": {
+       "available": true,
+       "reason": null,
+       "gp": 7,
+       "goals": 0,
+       "primary_assists": 3,
+       "secondary_assists": 0,
+       "assists": 3,
+       "points": 3,
+       "g_per_gp": 0,
+       "p_per_gp": 0.429,
+       "share_of_points_pct": 13
+      }
+     },
+     "unclassified": {
+      "available": false,
+      "reason": "zero_gp",
+      "gp": null,
+      "goals": null,
+      "primary_assists": null,
+      "secondary_assists": null,
+      "assists": null,
+      "points": null,
+      "g_per_gp": null,
+      "p_per_gp": null,
+      "share_of_points_pct": null
+     },
+     "opponent_strength": {
+      "player_point_weighted_win_pct": 0.461,
+      "player_point_weighted_points_pct": 0.526,
+      "team_schedule_weighted_win_pct": 0.495,
+      "team_schedule_weighted_points_pct": 0.554,
+      "points_with_opponent_strength": 23,
+      "dressed_games_with_opponent_strength": 34,
+      "notes": "Player values are point-weighted opponent win% (W/GP) and points% (PTS/(2*GP)) across the player's points in the selected strength state. Team values are the schedule-weighted average opponent win% and points% over the same games the player dressed in."
+     },
+     "coverage": {
+      "games_played": 34,
+      "games_with_boxscore": 611,
+      "games_with_events": 34,
+      "missing_event_games": 0,
+      "unknown_strength_events": 0,
+      "basis": "current_standings",
+      "strength": "5v5",
+      "exclude_empty_net": true,
+      "completed_only": true,
+      "live_games_separated": 5,
+      "coverage_status": "complete"
+     },
+     "live": {
+      "separated": true,
+      "included_in_completed_splits": false,
+      "count": 5
+     },
+     "qualification": "observation"
+    }
+   },
+   "notes": {
+    "shootout": "Shootout goals stay on the official score and are excluded from statistical totals.",
+    "missing": "Missing, untracked, and 0-GP values stay null. They are not synthetic zeros.",
+    "zero_gp": "A club with 0 games played entering a contest has undefined points percentage and undefined standings rank. Those games stay in unclassified_zero_gp and are excluded from the five opponent tiers. Missing is not zero.",
+    "strength": "even_strength is 5v5 + 4v4 + 3v3. Empty-net states are opponent_empty_net and 6v5_own_pull. exclude_empty_net defaults to true for 5v5 and even_strength.",
+    "descriptive": "Descriptive completed-game observations only. Not a forecast or a causal claim."
+   }
+  },
+  "coverage": {
+   "games_played": 98,
+   "games_with_boxscore": 1923,
+   "games_with_events": 98,
+   "missing_event_games": 0,
+   "unknown_strength_events": 0,
+   "basis": "current_standings",
+   "strength": "5v5",
+   "exclude_empty_net": true,
+   "completed_only": true,
+   "live_games_separated": 5,
+   "coverage_status": "complete",
+   "status": "complete"
+  },
+  "freshness": {
+   "as_of": null,
+   "source": "normalized_games+standings_snapshots+game_events+boxscore_snapshots",
+   "stale": null,
+   "known": false,
+   "partial": false,
+   "request_at": null,
+   "computed_at": null,
+   "source_as_of": null,
+   "cache_hit": null,
+   "sources": [
+    {
+     "table": "normalized_games+standings_snapshots+game_events+boxscore_snapshots",
+     "as_of": null,
+     "known": false
+    }
+   ]
+  },
+  "computation_version": "player-opponent-tier-splits-v1",
+  "methodology": {
+   "ref": "player-opponent-tier-splits-v1",
+   "notes": "Descriptive player goals, assists, and points by opponent tier and selected strength. Opponent win% is W/GP. Opponent points% is PTS/(2*GP). Shootout goals are excluded from statistical totals. Missing and 0-GP stay null. Not xG, a forecast, or a causal claim."
+  },
+  "evidence": [],
+  "warnings": [
+   "Descriptive completed-game observations only. Not a forecast or a causal claim.",
+   "A club with 0 games played entering a contest has undefined points percentage and undefined standings rank. Those games stay in unclassified_zero_gp and are excluded from the five opponent tiers. Missing is not zero."
+  ],
+  "omissions": []
+ },
+ "Caufield_8481540": {
+  "contract_version": "dig.v1",
+  "capability_id": "dig.player.opponent_tier_splits",
+  "request_id": "mcp-64a51ebf51bf4ebcaf1b19694895c905",
+  "entities": [
+   {
+    "canonical_id": "player:8481540",
+    "kind": "player",
+    "ref": "8481540",
+    "display": "Cole Caufield",
+    "position": "RW",
+    "position_group": "skater",
+    "current_team": "MTL",
+    "historical_teams": [],
+    "operations": [
+     "profile"
+    ],
+    "coverage": {
+     "identity": "complete",
+     "statistics": "available"
+    },
+    "source": "db"
+   }
+  ],
+  "arguments": {
+   "player_id": 8481540,
+   "team": null,
+   "season": [
+    "20252026",
+    "20262027"
+   ],
+   "game_type": "regular",
+   "strength": "5v5",
+   "basis": "current_standings",
+   "exclude_empty_net": true
+  },
+  "result": {
+   "player_id": 8481540,
+   "player_name": "Cole Caufield",
+   "team": null,
+   "team_id": null,
+   "seasons_requested": [
+    "20252026",
+    "20262027"
+   ],
+   "game_type": "regular",
+   "strength": "5v5",
+   "basis": "current_standings",
+   "exclude_empty_net": true,
+   "completed_only": true,
+   "qualification": "observation",
+   "combined": {
+    "season": "combined",
+    "basis": "current_standings",
+    "strength": "5v5",
+    "exclude_empty_net": true,
+    "completed_only": true,
+    "tiers": {
+     "sub_500": {
+      "available": true,
+      "reason": null,
+      "gp": 27,
+      "goals": 7,
+      "primary_assists": 3,
+      "secondary_assists": 4,
+      "assists": 7,
+      "points": 14,
+      "g_per_gp": 0.259,
+      "p_per_gp": 0.519,
+      "share_of_points_pct": 20.9
+     },
+     "500_plus": {
+      "available": true,
+      "reason": null,
+      "gp": 93,
+      "goals": 36,
+      "primary_assists": 11,
+      "secondary_assists": 6,
+      "assists": 17,
+      "points": 53,
+      "g_per_gp": 0.387,
+      "p_per_gp": 0.57,
+      "share_of_points_pct": 79.1
+     },
+     "bottom_8": {
+      "available": true,
+      "reason": null,
+      "gp": 29,
+      "goals": 8,
+      "primary_assists": 3,
+      "secondary_assists": 4,
+      "assists": 7,
+      "points": 15,
+      "g_per_gp": 0.276,
+      "p_per_gp": 0.517,
+      "share_of_points_pct": 22.4
+     },
+     "middle_16": {
+      "available": true,
+      "reason": null,
+      "gp": 58,
+      "goals": 23,
+      "primary_assists": 7,
+      "secondary_assists": 2,
+      "assists": 9,
+      "points": 32,
+      "g_per_gp": 0.397,
+      "p_per_gp": 0.552,
+      "share_of_points_pct": 47.8
+     },
+     "top_8": {
+      "available": true,
+      "reason": null,
+      "gp": 33,
+      "goals": 12,
+      "primary_assists": 4,
+      "secondary_assists": 4,
+      "assists": 8,
+      "points": 20,
+      "g_per_gp": 0.364,
+      "p_per_gp": 0.606,
+      "share_of_points_pct": 29.9
+     }
+    },
+    "unclassified": {
+     "available": false,
+     "reason": "zero_gp",
+     "gp": null,
+     "goals": null,
+     "primary_assists": null,
+     "secondary_assists": null,
+     "assists": null,
+     "points": null,
+     "g_per_gp": null,
+     "p_per_gp": null,
+     "share_of_points_pct": null
+    },
+    "opponent_strength": {
+     "player_point_weighted_win_pct": 0.516,
+     "player_point_weighted_points_pct": 0.572,
+     "team_schedule_weighted_win_pct": 0.508,
+     "team_schedule_weighted_points_pct": 0.568,
+     "points_with_opponent_strength": 67,
+     "dressed_games_with_opponent_strength": 120,
+     "notes": "Combined values aggregate each season's classified games. Player values are point-weighted. Team values are schedule-weighted over dressed games."
+    },
+    "coverage": {
+     "games_played": 120,
+     "games_with_boxscore": 1923,
+     "games_with_events": 120,
+     "missing_event_games": 0,
+     "unknown_strength_events": 0,
+     "basis": "current_standings",
+     "strength": "5v5",
+     "exclude_empty_net": true,
+     "completed_only": true,
+     "live_games_separated": 5,
+     "coverage_status": "complete"
+    },
+    "live": {
+     "separated": true,
+     "included_in_completed_splits": false,
+     "count": 5
+    },
+    "qualification": "observation"
+   },
+   "seasons": {
+    "20252026": {
+     "season": "20252026",
+     "basis": "current_standings",
+     "standings_source": "standings_snapshots",
+     "strength": "5v5",
+     "exclude_empty_net": true,
+     "game_type": "regular",
+     "completed_only": true,
+     "tiers": {
+      "sub_500": {
+       "available": true,
+       "reason": null,
+       "gp": 15,
+       "goals": 5,
+       "primary_assists": 3,
+       "secondary_assists": 3,
+       "assists": 6,
+       "points": 11,
+       "g_per_gp": 0.333,
+       "p_per_gp": 0.733,
+       "share_of_points_pct": 22.4
+      },
+      "500_plus": {
+       "available": true,
+       "reason": null,
+       "gp": 66,
+       "goals": 28,
+       "primary_assists": 8,
+       "secondary_assists": 2,
+       "assists": 10,
+       "points": 38,
+       "g_per_gp": 0.424,
+       "p_per_gp": 0.576,
+       "share_of_points_pct": 77.6
+      },
+      "bottom_8": {
+       "available": true,
+       "reason": null,
+       "gp": 20,
+       "goals": 6,
+       "primary_assists": 3,
+       "secondary_assists": 3,
+       "assists": 6,
+       "points": 12,
+       "g_per_gp": 0.3,
+       "p_per_gp": 0.6,
+       "share_of_points_pct": 24.5
+      },
+      "middle_16": {
+       "available": true,
+       "reason": null,
+       "gp": 40,
+       "goals": 16,
+       "primary_assists": 5,
+       "secondary_assists": 1,
+       "assists": 6,
+       "points": 22,
+       "g_per_gp": 0.4,
+       "p_per_gp": 0.55,
+       "share_of_points_pct": 44.9
+      },
+      "top_8": {
+       "available": true,
+       "reason": null,
+       "gp": 21,
+       "goals": 11,
+       "primary_assists": 3,
+       "secondary_assists": 1,
+       "assists": 4,
+       "points": 15,
+       "g_per_gp": 0.524,
+       "p_per_gp": 0.714,
+       "share_of_points_pct": 30.6
+      }
+     },
+     "unclassified": {
+      "available": false,
+      "reason": "zero_gp",
+      "gp": null,
+      "goals": null,
+      "primary_assists": null,
+      "secondary_assists": null,
+      "assists": null,
+      "points": null,
+      "g_per_gp": null,
+      "p_per_gp": null,
+      "share_of_points_pct": null
+     },
+     "opponent_strength": {
+      "player_point_weighted_win_pct": 0.513,
+      "player_point_weighted_points_pct": 0.567,
+      "team_schedule_weighted_win_pct": 0.504,
+      "team_schedule_weighted_points_pct": 0.565,
+      "points_with_opponent_strength": 49,
+      "dressed_games_with_opponent_strength": 81,
+      "notes": "Player values are point-weighted opponent win% (W/GP) and points% (PTS/(2*GP)) across the player's points in the selected strength state. Team values are the schedule-weighted average opponent win% and points% over the same games the player dressed in."
+     },
+     "coverage": {
+      "games_played": 81,
+      "games_with_boxscore": 1312,
+      "games_with_events": 81,
+      "missing_event_games": 0,
+      "unknown_strength_events": 0,
+      "basis": "current_standings",
+      "strength": "5v5",
+      "exclude_empty_net": true,
+      "completed_only": true,
+      "live_games_separated": 0,
+      "coverage_status": "complete"
+     },
+     "live": {
+      "separated": true,
+      "included_in_completed_splits": false,
+      "count": 0
+     },
+     "qualification": "observation"
+    },
+    "20262027": {
+     "season": "20262027",
+     "basis": "current_standings",
+     "standings_source": "standings_snapshots",
+     "strength": "5v5",
+     "exclude_empty_net": true,
+     "game_type": "regular",
+     "completed_only": true,
+     "tiers": {
+      "sub_500": {
+       "available": true,
+       "reason": null,
+       "gp": 12,
+       "goals": 2,
+       "primary_assists": 0,
+       "secondary_assists": 1,
+       "assists": 1,
+       "points": 3,
+       "g_per_gp": 0.167,
+       "p_per_gp": 0.25,
+       "share_of_points_pct": 16.7
+      },
+      "500_plus": {
+       "available": true,
+       "reason": null,
+       "gp": 27,
+       "goals": 8,
+       "primary_assists": 3,
+       "secondary_assists": 4,
+       "assists": 7,
+       "points": 15,
+       "g_per_gp": 0.296,
+       "p_per_gp": 0.556,
+       "share_of_points_pct": 83.3
+      },
+      "bottom_8": {
+       "available": true,
+       "reason": null,
+       "gp": 9,
+       "goals": 2,
+       "primary_assists": 0,
+       "secondary_assists": 1,
+       "assists": 1,
+       "points": 3,
+       "g_per_gp": 0.222,
+       "p_per_gp": 0.333,
+       "share_of_points_pct": 16.7
+      },
+      "middle_16": {
+       "available": true,
+       "reason": null,
+       "gp": 18,
+       "goals": 7,
+       "primary_assists": 2,
+       "secondary_assists": 1,
+       "assists": 3,
+       "points": 10,
+       "g_per_gp": 0.389,
+       "p_per_gp": 0.556,
+       "share_of_points_pct": 55.6
+      },
+      "top_8": {
+       "available": true,
+       "reason": null,
+       "gp": 12,
+       "goals": 1,
+       "primary_assists": 1,
+       "secondary_assists": 3,
+       "assists": 4,
+       "points": 5,
+       "g_per_gp": 0.083,
+       "p_per_gp": 0.417,
+       "share_of_points_pct": 27.8
+      }
+     },
+     "unclassified": {
+      "available": false,
+      "reason": "zero_gp",
+      "gp": null,
+      "goals": null,
+      "primary_assists": null,
+      "secondary_assists": null,
+      "assists": null,
+      "points": null,
+      "g_per_gp": null,
+      "p_per_gp": null,
+      "share_of_points_pct": null
+     },
+     "opponent_strength": {
+      "player_point_weighted_win_pct": 0.524,
+      "player_point_weighted_points_pct": 0.584,
+      "team_schedule_weighted_win_pct": 0.516,
+      "team_schedule_weighted_points_pct": 0.574,
+      "points_with_opponent_strength": 18,
+      "dressed_games_with_opponent_strength": 39,
+      "notes": "Player values are point-weighted opponent win% (W/GP) and points% (PTS/(2*GP)) across the player's points in the selected strength state. Team values are the schedule-weighted average opponent win% and points% over the same games the player dressed in."
+     },
+     "coverage": {
+      "games_played": 39,
+      "games_with_boxscore": 611,
+      "games_with_events": 39,
+      "missing_event_games": 0,
+      "unknown_strength_events": 0,
+      "basis": "current_standings",
+      "strength": "5v5",
+      "exclude_empty_net": true,
+      "completed_only": true,
+      "live_games_separated": 5,
+      "coverage_status": "complete"
+     },
+     "live": {
+      "separated": true,
+      "included_in_completed_splits": false,
+      "count": 5
+     },
+     "qualification": "observation"
+    }
+   },
+   "notes": {
+    "shootout": "Shootout goals stay on the official score and are excluded from statistical totals.",
+    "missing": "Missing, untracked, and 0-GP values stay null. They are not synthetic zeros.",
+    "zero_gp": "A club with 0 games played entering a contest has undefined points percentage and undefined standings rank. Those games stay in unclassified_zero_gp and are excluded from the five opponent tiers. Missing is not zero.",
+    "strength": "even_strength is 5v5 + 4v4 + 3v3. Empty-net states are opponent_empty_net and 6v5_own_pull. exclude_empty_net defaults to true for 5v5 and even_strength.",
+    "descriptive": "Descriptive completed-game observations only. Not a forecast or a causal claim."
+   }
+  },
+  "coverage": {
+   "games_played": 120,
+   "games_with_boxscore": 1923,
+   "games_with_events": 120,
+   "missing_event_games": 0,
+   "unknown_strength_events": 0,
+   "basis": "current_standings",
+   "strength": "5v5",
+   "exclude_empty_net": true,
+   "completed_only": true,
+   "live_games_separated": 5,
+   "coverage_status": "complete",
+   "status": "complete"
+  },
+  "freshness": {
+   "as_of": null,
+   "source": "normalized_games+standings_snapshots+game_events+boxscore_snapshots",
+   "stale": null,
+   "known": false,
+   "partial": false,
+   "request_at": null,
+   "computed_at": null,
+   "source_as_of": null,
+   "cache_hit": null,
+   "sources": [
+    {
+     "table": "normalized_games+standings_snapshots+game_events+boxscore_snapshots",
+     "as_of": null,
+     "known": false
+    }
+   ]
+  },
+  "computation_version": "player-opponent-tier-splits-v1",
+  "methodology": {
+   "ref": "player-opponent-tier-splits-v1",
+   "notes": "Descriptive player goals, assists, and points by opponent tier and selected strength. Opponent win% is W/GP. Opponent points% is PTS/(2*GP). Shootout goals are excluded from statistical totals. Missing and 0-GP stay null. Not xG, a forecast, or a causal claim."
+  },
+  "evidence": [],
+  "warnings": [
+   "Descriptive completed-game observations only. Not a forecast or a causal claim.",
+   "A club with 0 games played entering a contest has undefined points percentage and undefined standings rank. Those games stay in unclassified_zero_gp and are excluded from the five opponent tiers. Missing is not zero."
+  ],
+  "omissions": []
+ },
+ "DeBrincat_8479337": {
+  "contract_version": "dig.v1",
+  "capability_id": "dig.player.opponent_tier_splits",
+  "request_id": "mcp-35bf4748fc5e4c46bd48b31845298342",
+  "entities": [
+   {
+    "canonical_id": "player:8479337",
+    "kind": "player",
+    "ref": "8479337",
+    "display": "Alex DeBrincat",
+    "position": "RW",
+    "position_group": "skater",
+    "current_team": "DET",
+    "historical_teams": [],
+    "operations": [
+     "profile"
+    ],
+    "coverage": {
+     "identity": "complete",
+     "statistics": "available"
+    },
+    "source": "db"
+   }
+  ],
+  "arguments": {
+   "player_id": 8479337,
+   "team": null,
+   "season": [
+    "20252026",
+    "20262027"
+   ],
+   "game_type": "regular",
+   "strength": "5v5",
+   "basis": "current_standings",
+   "exclude_empty_net": true
+  },
+  "result": {
+   "player_id": 8479337,
+   "player_name": "Alex DeBrincat",
+   "team": null,
+   "team_id": null,
+   "seasons_requested": [
+    "20252026",
+    "20262027"
+   ],
+   "game_type": "regular",
+   "strength": "5v5",
+   "basis": "current_standings",
+   "exclude_empty_net": true,
+   "completed_only": true,
+   "qualification": "observation",
+   "combined": {
+    "season": "combined",
+    "basis": "current_standings",
+    "strength": "5v5",
+    "exclude_empty_net": true,
+    "completed_only": true,
+    "tiers": {
+     "sub_500": {
+      "available": true,
+      "reason": null,
+      "gp": 25,
+      "goals": 4,
+      "primary_assists": 8,
+      "secondary_assists": 5,
+      "assists": 13,
+      "points": 17,
+      "g_per_gp": 0.16,
+      "p_per_gp": 0.68,
+      "share_of_points_pct": 27
+     },
+     "500_plus": {
+      "available": true,
+      "reason": null,
+      "gp": 95,
+      "goals": 21,
+      "primary_assists": 9,
+      "secondary_assists": 16,
+      "assists": 25,
+      "points": 46,
+      "g_per_gp": 0.221,
+      "p_per_gp": 0.484,
+      "share_of_points_pct": 73
+     },
+     "bottom_8": {
+      "available": true,
+      "reason": null,
+      "gp": 30,
+      "goals": 3,
+      "primary_assists": 9,
+      "secondary_assists": 6,
+      "assists": 15,
+      "points": 18,
+      "g_per_gp": 0.1,
+      "p_per_gp": 0.6,
+      "share_of_points_pct": 28.6
+     },
+     "middle_16": {
+      "available": true,
+      "reason": null,
+      "gp": 57,
+      "goals": 10,
+      "primary_assists": 6,
+      "secondary_assists": 7,
+      "assists": 13,
+      "points": 23,
+      "g_per_gp": 0.175,
+      "p_per_gp": 0.404,
+      "share_of_points_pct": 36.5
+     },
+     "top_8": {
+      "available": true,
+      "reason": null,
+      "gp": 33,
+      "goals": 12,
+      "primary_assists": 2,
+      "secondary_assists": 8,
+      "assists": 10,
+      "points": 22,
+      "g_per_gp": 0.364,
+      "p_per_gp": 0.667,
+      "share_of_points_pct": 34.9
+     }
+    },
+    "unclassified": {
+     "available": false,
+     "reason": "zero_gp",
+     "gp": null,
+     "goals": null,
+     "primary_assists": null,
+     "secondary_assists": null,
+     "assists": null,
+     "points": null,
+     "g_per_gp": null,
+     "p_per_gp": null,
+     "share_of_points_pct": null
+    },
+    "opponent_strength": {
+     "player_point_weighted_win_pct": 0.505,
+     "player_point_weighted_points_pct": 0.565,
+     "team_schedule_weighted_win_pct": 0.503,
+     "team_schedule_weighted_points_pct": 0.562,
+     "points_with_opponent_strength": 63,
+     "dressed_games_with_opponent_strength": 120,
+     "notes": "Combined values aggregate each season's classified games. Player values are point-weighted. Team values are schedule-weighted over dressed games."
+    },
+    "coverage": {
+     "games_played": 120,
+     "games_with_boxscore": 1923,
+     "games_with_events": 120,
+     "missing_event_games": 0,
+     "unknown_strength_events": 0,
+     "basis": "current_standings",
+     "strength": "5v5",
+     "exclude_empty_net": true,
+     "completed_only": true,
+     "live_games_separated": 5,
+     "coverage_status": "complete"
+    },
+    "live": {
+     "separated": true,
+     "included_in_completed_splits": false,
+     "count": 5
+    },
+    "qualification": "observation"
+   },
+   "seasons": {
+    "20252026": {
+     "season": "20252026",
+     "basis": "current_standings",
+     "standings_source": "standings_snapshots",
+     "strength": "5v5",
+     "exclude_empty_net": true,
+     "game_type": "regular",
+     "completed_only": true,
+     "tiers": {
+      "sub_500": {
+       "available": true,
+       "reason": null,
+       "gp": 15,
+       "goals": 3,
+       "primary_assists": 7,
+       "secondary_assists": 2,
+       "assists": 9,
+       "points": 12,
+       "g_per_gp": 0.2,
+       "p_per_gp": 0.8,
+       "share_of_points_pct": 26.7
+      },
+      "500_plus": {
+       "available": true,
+       "reason": null,
+       "gp": 67,
+       "goals": 14,
+       "primary_assists": 7,
+       "secondary_assists": 12,
+       "assists": 19,
+       "points": 33,
+       "g_per_gp": 0.209,
+       "p_per_gp": 0.493,
+       "share_of_points_pct": 73.3
+      },
+      "bottom_8": {
+       "available": true,
+       "reason": null,
+       "gp": 21,
+       "goals": 3,
+       "primary_assists": 8,
+       "secondary_assists": 3,
+       "assists": 11,
+       "points": 14,
+       "g_per_gp": 0.143,
+       "p_per_gp": 0.667,
+       "share_of_points_pct": 31.1
+      },
+      "middle_16": {
+       "available": true,
+       "reason": null,
+       "gp": 38,
+       "goals": 7,
+       "primary_assists": 4,
+       "secondary_assists": 6,
+       "assists": 10,
+       "points": 17,
+       "g_per_gp": 0.184,
+       "p_per_gp": 0.447,
+       "share_of_points_pct": 37.8
+      },
+      "top_8": {
+       "available": true,
+       "reason": null,
+       "gp": 23,
+       "goals": 7,
+       "primary_assists": 2,
+       "secondary_assists": 5,
+       "assists": 7,
+       "points": 14,
+       "g_per_gp": 0.304,
+       "p_per_gp": 0.609,
+       "share_of_points_pct": 31.1
+      }
+     },
+     "unclassified": {
+      "available": false,
+      "reason": "zero_gp",
+      "gp": null,
+      "goals": null,
+      "primary_assists": null,
+      "secondary_assists": null,
+      "assists": null,
+      "points": null,
+      "g_per_gp": null,
+      "p_per_gp": null,
+      "share_of_points_pct": null
+     },
+     "opponent_strength": {
+      "player_point_weighted_win_pct": 0.496,
+      "player_point_weighted_points_pct": 0.559,
+      "team_schedule_weighted_win_pct": 0.506,
+      "team_schedule_weighted_points_pct": 0.566,
+      "points_with_opponent_strength": 45,
+      "dressed_games_with_opponent_strength": 82,
+      "notes": "Player values are point-weighted opponent win% (W/GP) and points% (PTS/(2*GP)) across the player's points in the selected strength state. Team values are the schedule-weighted average opponent win% and points% over the same games the player dressed in."
+     },
+     "coverage": {
+      "games_played": 82,
+      "games_with_boxscore": 1312,
+      "games_with_events": 82,
+      "missing_event_games": 0,
+      "unknown_strength_events": 0,
+      "basis": "current_standings",
+      "strength": "5v5",
+      "exclude_empty_net": true,
+      "completed_only": true,
+      "live_games_separated": 0,
+      "coverage_status": "complete"
+     },
+     "live": {
+      "separated": true,
+      "included_in_completed_splits": false,
+      "count": 0
+     },
+     "qualification": "observation"
+    },
+    "20262027": {
+     "season": "20262027",
+     "basis": "current_standings",
+     "standings_source": "standings_snapshots",
+     "strength": "5v5",
+     "exclude_empty_net": true,
+     "game_type": "regular",
+     "completed_only": true,
+     "tiers": {
+      "sub_500": {
+       "available": true,
+       "reason": null,
+       "gp": 10,
+       "goals": 1,
+       "primary_assists": 1,
+       "secondary_assists": 3,
+       "assists": 4,
+       "points": 5,
+       "g_per_gp": 0.1,
+       "p_per_gp": 0.5,
+       "share_of_points_pct": 27.8
+      },
+      "500_plus": {
+       "available": true,
+       "reason": null,
+       "gp": 28,
+       "goals": 7,
+       "primary_assists": 2,
+       "secondary_assists": 4,
+       "assists": 6,
+       "points": 13,
+       "g_per_gp": 0.25,
+       "p_per_gp": 0.464,
+       "share_of_points_pct": 72.2
+      },
+      "bottom_8": {
+       "available": true,
+       "reason": null,
+       "gp": 9,
+       "goals": 0,
+       "primary_assists": 1,
+       "secondary_assists": 3,
+       "assists": 4,
+       "points": 4,
+       "g_per_gp": 0,
+       "p_per_gp": 0.444,
+       "share_of_points_pct": 22.2
+      },
+      "middle_16": {
+       "available": true,
+       "reason": null,
+       "gp": 19,
+       "goals": 3,
+       "primary_assists": 2,
+       "secondary_assists": 1,
+       "assists": 3,
+       "points": 6,
+       "g_per_gp": 0.158,
+       "p_per_gp": 0.316,
+       "share_of_points_pct": 33.3
+      },
+      "top_8": {
+       "available": true,
+       "reason": null,
+       "gp": 10,
+       "goals": 5,
+       "primary_assists": 0,
+       "secondary_assists": 3,
+       "assists": 3,
+       "points": 8,
+       "g_per_gp": 0.5,
+       "p_per_gp": 0.8,
+       "share_of_points_pct": 44.4
+      }
+     },
+     "unclassified": {
+      "available": false,
+      "reason": "zero_gp",
+      "gp": null,
+      "goals": null,
+      "primary_assists": null,
+      "secondary_assists": null,
+      "assists": null,
+      "points": null,
+      "g_per_gp": null,
+      "p_per_gp": null,
+      "share_of_points_pct": null
+     },
+     "opponent_strength": {
+      "player_point_weighted_win_pct": 0.529,
+      "player_point_weighted_points_pct": 0.579,
+      "team_schedule_weighted_win_pct": 0.495,
+      "team_schedule_weighted_points_pct": 0.552,
+      "points_with_opponent_strength": 18,
+      "dressed_games_with_opponent_strength": 38,
+      "notes": "Player values are point-weighted opponent win% (W/GP) and points% (PTS/(2*GP)) across the player's points in the selected strength state. Team values are the schedule-weighted average opponent win% and points% over the same games the player dressed in."
+     },
+     "coverage": {
+      "games_played": 38,
+      "games_with_boxscore": 611,
+      "games_with_events": 38,
+      "missing_event_games": 0,
+      "unknown_strength_events": 0,
+      "basis": "current_standings",
+      "strength": "5v5",
+      "exclude_empty_net": true,
+      "completed_only": true,
+      "live_games_separated": 5,
+      "coverage_status": "complete"
+     },
+     "live": {
+      "separated": true,
+      "included_in_completed_splits": false,
+      "count": 5
+     },
+     "qualification": "observation"
+    }
+   },
+   "notes": {
+    "shootout": "Shootout goals stay on the official score and are excluded from statistical totals.",
+    "missing": "Missing, untracked, and 0-GP values stay null. They are not synthetic zeros.",
+    "zero_gp": "A club with 0 games played entering a contest has undefined points percentage and undefined standings rank. Those games stay in unclassified_zero_gp and are excluded from the five opponent tiers. Missing is not zero.",
+    "strength": "even_strength is 5v5 + 4v4 + 3v3. Empty-net states are opponent_empty_net and 6v5_own_pull. exclude_empty_net defaults to true for 5v5 and even_strength.",
+    "descriptive": "Descriptive completed-game observations only. Not a forecast or a causal claim."
+   }
+  },
+  "coverage": {
+   "games_played": 120,
+   "games_with_boxscore": 1923,
+   "games_with_events": 120,
+   "missing_event_games": 0,
+   "unknown_strength_events": 0,
+   "basis": "current_standings",
+   "strength": "5v5",
+   "exclude_empty_net": true,
+   "completed_only": true,
+   "live_games_separated": 5,
+   "coverage_status": "complete",
+   "status": "complete"
+  },
+  "freshness": {
+   "as_of": null,
+   "source": "normalized_games+standings_snapshots+game_events+boxscore_snapshots",
+   "stale": null,
+   "known": false,
+   "partial": false,
+   "request_at": null,
+   "computed_at": null,
+   "source_as_of": null,
+   "cache_hit": null,
+   "sources": [
+    {
+     "table": "normalized_games+standings_snapshots+game_events+boxscore_snapshots",
+     "as_of": null,
+     "known": false
+    }
+   ]
+  },
+  "computation_version": "player-opponent-tier-splits-v1",
+  "methodology": {
+   "ref": "player-opponent-tier-splits-v1",
+   "notes": "Descriptive player goals, assists, and points by opponent tier and selected strength. Opponent win% is W/GP. Opponent points% is PTS/(2*GP). Shootout goals are excluded from statistical totals. Missing and 0-GP stay null. Not xG, a forecast, or a causal claim."
+  },
+  "evidence": [],
+  "warnings": [
+   "Descriptive completed-game observations only. Not a forecast or a causal claim.",
+   "A club with 0 games played entering a contest has undefined points percentage and undefined standings rank. Those games stay in unclassified_zero_gp and are excluded from the five opponent tiers. Missing is not zero."
+  ],
+  "omissions": []
+ },
+ "Nylander_8477939": {
+  "contract_version": "dig.v1",
+  "capability_id": "dig.player.opponent_tier_splits",
+  "request_id": "mcp-4ad0da5b019742b1a62e46f8d415d823",
+  "entities": [
+   {
+    "canonical_id": "player:8477939",
+    "kind": "player",
+    "ref": "8477939",
+    "display": "William Nylander",
+    "position": "RW",
+    "position_group": "skater",
+    "current_team": "TOR",
+    "historical_teams": [],
+    "operations": [
+     "profile"
+    ],
+    "coverage": {
+     "identity": "complete",
+     "statistics": "available"
+    },
+    "source": "seed+db"
+   }
+  ],
+  "arguments": {
+   "player_id": 8477939,
+   "team": null,
+   "season": [
+    "20252026",
+    "20262027"
+   ],
+   "game_type": "regular",
+   "strength": "5v5",
+   "basis": "current_standings",
+   "exclude_empty_net": true
+  },
+  "result": {
+   "player_id": 8477939,
+   "player_name": "William Nylander",
+   "team": null,
+   "team_id": null,
+   "seasons_requested": [
+    "20252026",
+    "20262027"
+   ],
+   "game_type": "regular",
+   "strength": "5v5",
+   "basis": "current_standings",
+   "exclude_empty_net": true,
+   "completed_only": true,
+   "qualification": "observation",
+   "combined": {
+    "season": "combined",
+    "basis": "current_standings",
+    "strength": "5v5",
+    "exclude_empty_net": true,
+    "completed_only": true,
+    "tiers": {
+     "sub_500": {
+      "available": true,
+      "reason": null,
+      "gp": 20,
+      "goals": 5,
+      "primary_assists": 7,
+      "secondary_assists": 3,
+      "assists": 10,
+      "points": 15,
+      "g_per_gp": 0.25,
+      "p_per_gp": 0.75,
+      "share_of_points_pct": 25.4
+     },
+     "500_plus": {
+      "available": true,
+      "reason": null,
+      "gp": 85,
+      "goals": 19,
+      "primary_assists": 14,
+      "secondary_assists": 11,
+      "assists": 25,
+      "points": 44,
+      "g_per_gp": 0.224,
+      "p_per_gp": 0.518,
+      "share_of_points_pct": 74.6
+     },
+     "bottom_8": {
+      "available": true,
+      "reason": null,
+      "gp": 20,
+      "goals": 5,
+      "primary_assists": 7,
+      "secondary_assists": 2,
+      "assists": 9,
+      "points": 14,
+      "g_per_gp": 0.25,
+      "p_per_gp": 0.7,
+      "share_of_points_pct": 23.7
+     },
+     "middle_16": {
+      "available": true,
+      "reason": null,
+      "gp": 53,
+      "goals": 11,
+      "primary_assists": 9,
+      "secondary_assists": 7,
+      "assists": 16,
+      "points": 27,
+      "g_per_gp": 0.208,
+      "p_per_gp": 0.509,
+      "share_of_points_pct": 45.8
+     },
+     "top_8": {
+      "available": true,
+      "reason": null,
+      "gp": 32,
+      "goals": 8,
+      "primary_assists": 5,
+      "secondary_assists": 5,
+      "assists": 10,
+      "points": 18,
+      "g_per_gp": 0.25,
+      "p_per_gp": 0.562,
+      "share_of_points_pct": 30.5
+     }
+    },
+    "unclassified": {
+     "available": false,
+     "reason": "zero_gp",
+     "gp": null,
+     "goals": null,
+     "primary_assists": null,
+     "secondary_assists": null,
+     "assists": null,
+     "points": null,
+     "g_per_gp": null,
+     "p_per_gp": null,
+     "share_of_points_pct": null
+    },
+    "opponent_strength": {
+     "player_point_weighted_win_pct": 0.499,
+     "player_point_weighted_points_pct": 0.563,
+     "team_schedule_weighted_win_pct": 0.514,
+     "team_schedule_weighted_points_pct": 0.574,
+     "points_with_opponent_strength": 59,
+     "dressed_games_with_opponent_strength": 105,
+     "notes": "Combined values aggregate each season's classified games. Player values are point-weighted. Team values are schedule-weighted over dressed games."
+    },
+    "coverage": {
+     "games_played": 105,
+     "games_with_boxscore": 1923,
+     "games_with_events": 105,
+     "missing_event_games": 0,
+     "unknown_strength_events": 0,
+     "basis": "current_standings",
+     "strength": "5v5",
+     "exclude_empty_net": true,
+     "completed_only": true,
+     "live_games_separated": 5,
+     "coverage_status": "complete"
+    },
+    "live": {
+     "separated": true,
+     "included_in_completed_splits": false,
+     "count": 5
+    },
+    "qualification": "observation"
+   },
+   "seasons": {
+    "20252026": {
+     "season": "20252026",
+     "basis": "current_standings",
+     "standings_source": "standings_snapshots",
+     "strength": "5v5",
+     "exclude_empty_net": true,
+     "game_type": "regular",
+     "completed_only": true,
+     "tiers": {
+      "sub_500": {
+       "available": true,
+       "reason": null,
+       "gp": 10,
+       "goals": 2,
+       "primary_assists": 5,
+       "secondary_assists": 2,
+       "assists": 7,
+       "points": 9,
+       "g_per_gp": 0.2,
+       "p_per_gp": 0.9,
+       "share_of_points_pct": 20.5
+      },
+      "500_plus": {
+       "available": true,
+       "reason": null,
+       "gp": 55,
+       "goals": 15,
+       "primary_assists": 13,
+       "secondary_assists": 7,
+       "assists": 20,
+       "points": 35,
+       "g_per_gp": 0.273,
+       "p_per_gp": 0.636,
+       "share_of_points_pct": 79.5
+      },
+      "bottom_8": {
+       "available": true,
+       "reason": null,
+       "gp": 13,
+       "goals": 3,
+       "primary_assists": 5,
+       "secondary_assists": 2,
+       "assists": 7,
+       "points": 10,
+       "g_per_gp": 0.231,
+       "p_per_gp": 0.769,
+       "share_of_points_pct": 22.7
+      },
+      "middle_16": {
+       "available": true,
+       "reason": null,
+       "gp": 33,
+       "goals": 8,
+       "primary_assists": 9,
+       "secondary_assists": 5,
+       "assists": 14,
+       "points": 22,
+       "g_per_gp": 0.242,
+       "p_per_gp": 0.667,
+       "share_of_points_pct": 50
+      },
+      "top_8": {
+       "available": true,
+       "reason": null,
+       "gp": 19,
+       "goals": 6,
+       "primary_assists": 4,
+       "secondary_assists": 2,
+       "assists": 6,
+       "points": 12,
+       "g_per_gp": 0.316,
+       "p_per_gp": 0.632,
+       "share_of_points_pct": 27.3
+      }
+     },
+     "unclassified": {
+      "available": false,
+      "reason": "zero_gp",
+      "gp": null,
+      "goals": null,
+      "primary_assists": null,
+      "secondary_assists": null,
+      "assists": null,
+      "points": null,
+      "g_per_gp": null,
+      "p_per_gp": null,
+      "share_of_points_pct": null
+     },
+     "opponent_strength": {
+      "player_point_weighted_win_pct": 0.501,
+      "player_point_weighted_points_pct": 0.565,
+      "team_schedule_weighted_win_pct": 0.51,
+      "team_schedule_weighted_points_pct": 0.57,
+      "points_with_opponent_strength": 44,
+      "dressed_games_with_opponent_strength": 65,
+      "notes": "Player values are point-weighted opponent win% (W/GP) and points% (PTS/(2*GP)) across the player's points in the selected strength state. Team values are the schedule-weighted average opponent win% and points% over the same games the player dressed in."
+     },
+     "coverage": {
+      "games_played": 65,
+      "games_with_boxscore": 1312,
+      "games_with_events": 65,
+      "missing_event_games": 0,
+      "unknown_strength_events": 0,
+      "basis": "current_standings",
+      "strength": "5v5",
+      "exclude_empty_net": true,
+      "completed_only": true,
+      "live_games_separated": 0,
+      "coverage_status": "complete"
+     },
+     "live": {
+      "separated": true,
+      "included_in_completed_splits": false,
+      "count": 0
+     },
+     "qualification": "observation"
+    },
+    "20262027": {
+     "season": "20262027",
+     "basis": "current_standings",
+     "standings_source": "standings_snapshots",
+     "strength": "5v5",
+     "exclude_empty_net": true,
+     "game_type": "regular",
+     "completed_only": true,
+     "tiers": {
+      "sub_500": {
+       "available": true,
+       "reason": null,
+       "gp": 10,
+       "goals": 3,
+       "primary_assists": 2,
+       "secondary_assists": 1,
+       "assists": 3,
+       "points": 6,
+       "g_per_gp": 0.3,
+       "p_per_gp": 0.6,
+       "share_of_points_pct": 40
+      },
+      "500_plus": {
+       "available": true,
+       "reason": null,
+       "gp": 30,
+       "goals": 4,
+       "primary_assists": 1,
+       "secondary_assists": 4,
+       "assists": 5,
+       "points": 9,
+       "g_per_gp": 0.133,
+       "p_per_gp": 0.3,
+       "share_of_points_pct": 60
+      },
+      "bottom_8": {
+       "available": true,
+       "reason": null,
+       "gp": 7,
+       "goals": 2,
+       "primary_assists": 2,
+       "secondary_assists": 0,
+       "assists": 2,
+       "points": 4,
+       "g_per_gp": 0.286,
+       "p_per_gp": 0.571,
+       "share_of_points_pct": 26.7
+      },
+      "middle_16": {
+       "available": true,
+       "reason": null,
+       "gp": 20,
+       "goals": 3,
+       "primary_assists": 0,
+       "secondary_assists": 2,
+       "assists": 2,
+       "points": 5,
+       "g_per_gp": 0.15,
+       "p_per_gp": 0.25,
+       "share_of_points_pct": 33.3
+      },
+      "top_8": {
+       "available": true,
+       "reason": null,
+       "gp": 13,
+       "goals": 2,
+       "primary_assists": 1,
+       "secondary_assists": 3,
+       "assists": 4,
+       "points": 6,
+       "g_per_gp": 0.154,
+       "p_per_gp": 0.462,
+       "share_of_points_pct": 40
+      }
+     },
+     "unclassified": {
+      "available": false,
+      "reason": "zero_gp",
+      "gp": null,
+      "goals": null,
+      "primary_assists": null,
+      "secondary_assists": null,
+      "assists": null,
+      "points": null,
+      "g_per_gp": null,
+      "p_per_gp": null,
+      "share_of_points_pct": null
+     },
+     "opponent_strength": {
+      "player_point_weighted_win_pct": 0.492,
+      "player_point_weighted_points_pct": 0.558,
+      "team_schedule_weighted_win_pct": 0.52,
+      "team_schedule_weighted_points_pct": 0.58,
+      "points_with_opponent_strength": 15,
+      "dressed_games_with_opponent_strength": 40,
+      "notes": "Player values are point-weighted opponent win% (W/GP) and points% (PTS/(2*GP)) across the player's points in the selected strength state. Team values are the schedule-weighted average opponent win% and points% over the same games the player dressed in."
+     },
+     "coverage": {
+      "games_played": 40,
+      "games_with_boxscore": 611,
+      "games_with_events": 40,
+      "missing_event_games": 0,
+      "unknown_strength_events": 0,
+      "basis": "current_standings",
+      "strength": "5v5",
+      "exclude_empty_net": true,
+      "completed_only": true,
+      "live_games_separated": 5,
+      "coverage_status": "complete"
+     },
+     "live": {
+      "separated": true,
+      "included_in_completed_splits": false,
+      "count": 5
+     },
+     "qualification": "observation"
+    }
+   },
+   "notes": {
+    "shootout": "Shootout goals stay on the official score and are excluded from statistical totals.",
+    "missing": "Missing, untracked, and 0-GP values stay null. They are not synthetic zeros.",
+    "zero_gp": "A club with 0 games played entering a contest has undefined points percentage and undefined standings rank. Those games stay in unclassified_zero_gp and are excluded from the five opponent tiers. Missing is not zero.",
+    "strength": "even_strength is 5v5 + 4v4 + 3v3. Empty-net states are opponent_empty_net and 6v5_own_pull. exclude_empty_net defaults to true for 5v5 and even_strength.",
+    "descriptive": "Descriptive completed-game observations only. Not a forecast or a causal claim."
+   }
+  },
+  "coverage": {
+   "games_played": 105,
+   "games_with_boxscore": 1923,
+   "games_with_events": 105,
+   "missing_event_games": 0,
+   "unknown_strength_events": 0,
+   "basis": "current_standings",
+   "strength": "5v5",
+   "exclude_empty_net": true,
+   "completed_only": true,
+   "live_games_separated": 5,
+   "coverage_status": "complete",
+   "status": "complete"
+  },
+  "freshness": {
+   "as_of": null,
+   "source": "normalized_games+standings_snapshots+game_events+boxscore_snapshots",
+   "stale": null,
+   "known": false,
+   "partial": false,
+   "request_at": null,
+   "computed_at": null,
+   "source_as_of": null,
+   "cache_hit": null,
+   "sources": [
+    {
+     "table": "normalized_games+standings_snapshots+game_events+boxscore_snapshots",
+     "as_of": null,
+     "known": false
+    }
+   ]
+  },
+  "computation_version": "player-opponent-tier-splits-v1",
+  "methodology": {
+   "ref": "player-opponent-tier-splits-v1",
+   "notes": "Descriptive player goals, assists, and points by opponent tier and selected strength. Opponent win% is W/GP. Opponent points% is PTS/(2*GP). Shootout goals are excluded from statistical totals. Missing and 0-GP stay null. Not xG, a forecast, or a causal claim."
+  },
+  "evidence": [],
+  "warnings": [
+   "Descriptive completed-game observations only. Not a forecast or a causal claim.",
+   "A club with 0 games played entering a contest has undefined points percentage and undefined standings rank. Those games stay in unclassified_zero_gp and are excluded from the five opponent tiers. Missing is not zero."
+  ],
+  "omissions": []
+ },
+ "Kempe_8477960": {
+  "contract_version": "dig.v1",
+  "capability_id": "dig.player.opponent_tier_splits",
+  "request_id": "mcp-c2c708bb9162418aabb7d5b8c72effa6",
+  "entities": [
+   {
+    "canonical_id": "player:8477960",
+    "kind": "player",
+    "ref": "8477960",
+    "display": "Adrian Kempe",
+    "position": "RW",
+    "position_group": "skater",
+    "current_team": "LAK",
+    "historical_teams": [],
+    "operations": [
+     "profile"
+    ],
+    "coverage": {
+     "identity": "complete",
+     "statistics": "available"
+    },
+    "source": "db"
+   }
+  ],
+  "arguments": {
+   "player_id": 8477960,
+   "team": null,
+   "season": [
+    "20252026",
+    "20262027"
+   ],
+   "game_type": "regular",
+   "strength": "5v5",
+   "basis": "current_standings",
+   "exclude_empty_net": true
+  },
+  "result": {
+   "player_id": 8477960,
+   "player_name": "Adrian Kempe",
+   "team": null,
+   "team_id": null,
+   "seasons_requested": [
+    "20252026",
+    "20262027"
+   ],
+   "game_type": "regular",
+   "strength": "5v5",
+   "basis": "current_standings",
+   "exclude_empty_net": true,
+   "completed_only": true,
+   "qualification": "observation",
+   "combined": {
+    "season": "combined",
+    "basis": "current_standings",
+    "strength": "5v5",
+    "exclude_empty_net": true,
+    "completed_only": true,
+    "tiers": {
+     "sub_500": {
+      "available": true,
+      "reason": null,
+      "gp": 28,
+      "goals": 10,
+      "primary_assists": 5,
+      "secondary_assists": 3,
+      "assists": 8,
+      "points": 18,
+      "g_per_gp": 0.357,
+      "p_per_gp": 0.643,
+      "share_of_points_pct": 28.6
+     },
+     "500_plus": {
+      "available": true,
+      "reason": null,
+      "gp": 88,
+      "goals": 23,
+      "primary_assists": 12,
+      "secondary_assists": 10,
+      "assists": 22,
+      "points": 45,
+      "g_per_gp": 0.261,
+      "p_per_gp": 0.511,
+      "share_of_points_pct": 71.4
+     },
+     "bottom_8": {
+      "available": true,
+      "reason": null,
+      "gp": 30,
+      "goals": 11,
+      "primary_assists": 4,
+      "secondary_assists": 2,
+      "assists": 6,
+      "points": 17,
+      "g_per_gp": 0.367,
+      "p_per_gp": 0.567,
+      "share_of_points_pct": 27
+     },
+     "middle_16": {
+      "available": true,
+      "reason": null,
+      "gp": 57,
+      "goals": 17,
+      "primary_assists": 7,
+      "secondary_assists": 8,
+      "assists": 15,
+      "points": 32,
+      "g_per_gp": 0.298,
+      "p_per_gp": 0.561,
+      "share_of_points_pct": 50.8
+     },
+     "top_8": {
+      "available": true,
+      "reason": null,
+      "gp": 29,
+      "goals": 5,
+      "primary_assists": 6,
+      "secondary_assists": 3,
+      "assists": 9,
+      "points": 14,
+      "g_per_gp": 0.172,
+      "p_per_gp": 0.483,
+      "share_of_points_pct": 22.2
+     }
+    },
+    "unclassified": {
+     "available": false,
+     "reason": "zero_gp",
+     "gp": null,
+     "goals": null,
+     "primary_assists": null,
+     "secondary_assists": null,
+     "assists": null,
+     "points": null,
+     "g_per_gp": null,
+     "p_per_gp": null,
+     "share_of_points_pct": null
+    },
+    "opponent_strength": {
+     "player_point_weighted_win_pct": 0.486,
+     "player_point_weighted_points_pct": 0.539,
+     "team_schedule_weighted_win_pct": 0.495,
+     "team_schedule_weighted_points_pct": 0.555,
+     "points_with_opponent_strength": 63,
+     "dressed_games_with_opponent_strength": 116,
+     "notes": "Combined values aggregate each season's classified games. Player values are point-weighted. Team values are schedule-weighted over dressed games."
+    },
+    "coverage": {
+     "games_played": 116,
+     "games_with_boxscore": 1923,
+     "games_with_events": 116,
+     "missing_event_games": 0,
+     "unknown_strength_events": 0,
+     "basis": "current_standings",
+     "strength": "5v5",
+     "exclude_empty_net": true,
+     "completed_only": true,
+     "live_games_separated": 5,
+     "coverage_status": "complete"
+    },
+    "live": {
+     "separated": true,
+     "included_in_completed_splits": false,
+     "count": 5
+    },
+    "qualification": "observation"
+   },
+   "seasons": {
+    "20252026": {
+     "season": "20252026",
+     "basis": "current_standings",
+     "standings_source": "standings_snapshots",
+     "strength": "5v5",
+     "exclude_empty_net": true,
+     "game_type": "regular",
+     "completed_only": true,
+     "tiers": {
+      "sub_500": {
+       "available": true,
+       "reason": null,
+       "gp": 18,
+       "goals": 8,
+       "primary_assists": 3,
+       "secondary_assists": 1,
+       "assists": 4,
+       "points": 12,
+       "g_per_gp": 0.444,
+       "p_per_gp": 0.667,
+       "share_of_points_pct": 26.7
+      },
+      "500_plus": {
+       "available": true,
+       "reason": null,
+       "gp": 63,
+       "goals": 17,
+       "primary_assists": 9,
+       "secondary_assists": 7,
+       "assists": 16,
+       "points": 33,
+       "g_per_gp": 0.27,
+       "p_per_gp": 0.524,
+       "share_of_points_pct": 73.3
+      },
+      "bottom_8": {
+       "available": true,
+       "reason": null,
+       "gp": 23,
+       "goals": 10,
+       "primary_assists": 3,
+       "secondary_assists": 2,
+       "assists": 5,
+       "points": 15,
+       "g_per_gp": 0.435,
+       "p_per_gp": 0.652,
+       "share_of_points_pct": 33.3
+      },
+      "middle_16": {
+       "available": true,
+       "reason": null,
+       "gp": 39,
+       "goals": 12,
+       "primary_assists": 5,
+       "secondary_assists": 4,
+       "assists": 9,
+       "points": 21,
+       "g_per_gp": 0.308,
+       "p_per_gp": 0.538,
+       "share_of_points_pct": 46.7
+      },
+      "top_8": {
+       "available": true,
+       "reason": null,
+       "gp": 19,
+       "goals": 3,
+       "primary_assists": 4,
+       "secondary_assists": 2,
+       "assists": 6,
+       "points": 9,
+       "g_per_gp": 0.158,
+       "p_per_gp": 0.474,
+       "share_of_points_pct": 20
+      }
+     },
+     "unclassified": {
+      "available": false,
+      "reason": "zero_gp",
+      "gp": null,
+      "goals": null,
+      "primary_assists": null,
+      "secondary_assists": null,
+      "assists": null,
+      "points": null,
+      "g_per_gp": null,
+      "p_per_gp": null,
+      "share_of_points_pct": null
+     },
+     "opponent_strength": {
+      "player_point_weighted_win_pct": 0.479,
+      "player_point_weighted_points_pct": 0.537,
+      "team_schedule_weighted_win_pct": 0.494,
+      "team_schedule_weighted_points_pct": 0.555,
+      "points_with_opponent_strength": 45,
+      "dressed_games_with_opponent_strength": 81,
+      "notes": "Player values are point-weighted opponent win% (W/GP) and points% (PTS/(2*GP)) across the player's points in the selected strength state. Team values are the schedule-weighted average opponent win% and points% over the same games the player dressed in."
+     },
+     "coverage": {
+      "games_played": 81,
+      "games_with_boxscore": 1312,
+      "games_with_events": 81,
+      "missing_event_games": 0,
+      "unknown_strength_events": 0,
+      "basis": "current_standings",
+      "strength": "5v5",
+      "exclude_empty_net": true,
+      "completed_only": true,
+      "live_games_separated": 0,
+      "coverage_status": "complete"
+     },
+     "live": {
+      "separated": true,
+      "included_in_completed_splits": false,
+      "count": 0
+     },
+     "qualification": "observation"
+    },
+    "20262027": {
+     "season": "20262027",
+     "basis": "current_standings",
+     "standings_source": "standings_snapshots",
+     "strength": "5v5",
+     "exclude_empty_net": true,
+     "game_type": "regular",
+     "completed_only": true,
+     "tiers": {
+      "sub_500": {
+       "available": true,
+       "reason": null,
+       "gp": 10,
+       "goals": 2,
+       "primary_assists": 2,
+       "secondary_assists": 2,
+       "assists": 4,
+       "points": 6,
+       "g_per_gp": 0.2,
+       "p_per_gp": 0.6,
+       "share_of_points_pct": 33.3
+      },
+      "500_plus": {
+       "available": true,
+       "reason": null,
+       "gp": 25,
+       "goals": 6,
+       "primary_assists": 3,
+       "secondary_assists": 3,
+       "assists": 6,
+       "points": 12,
+       "g_per_gp": 0.24,
+       "p_per_gp": 0.48,
+       "share_of_points_pct": 66.7
+      },
+      "bottom_8": {
+       "available": true,
+       "reason": null,
+       "gp": 7,
+       "goals": 1,
+       "primary_assists": 1,
+       "secondary_assists": 0,
+       "assists": 1,
+       "points": 2,
+       "g_per_gp": 0.143,
+       "p_per_gp": 0.286,
+       "share_of_points_pct": 11.1
+      },
+      "middle_16": {
+       "available": true,
+       "reason": null,
+       "gp": 18,
+       "goals": 5,
+       "primary_assists": 2,
+       "secondary_assists": 4,
+       "assists": 6,
+       "points": 11,
+       "g_per_gp": 0.278,
+       "p_per_gp": 0.611,
+       "share_of_points_pct": 61.1
+      },
+      "top_8": {
+       "available": true,
+       "reason": null,
+       "gp": 10,
+       "goals": 2,
+       "primary_assists": 2,
+       "secondary_assists": 1,
+       "assists": 3,
+       "points": 5,
+       "g_per_gp": 0.2,
+       "p_per_gp": 0.5,
+       "share_of_points_pct": 27.8
+      }
+     },
+     "unclassified": {
+      "available": false,
+      "reason": "zero_gp",
+      "gp": null,
+      "goals": null,
+      "primary_assists": null,
+      "secondary_assists": null,
+      "assists": null,
+      "points": null,
+      "g_per_gp": null,
+      "p_per_gp": null,
+      "share_of_points_pct": null
+     },
+     "opponent_strength": {
+      "player_point_weighted_win_pct": 0.503,
+      "player_point_weighted_points_pct": 0.544,
+      "team_schedule_weighted_win_pct": 0.497,
+      "team_schedule_weighted_points_pct": 0.554,
+      "points_with_opponent_strength": 18,
+      "dressed_games_with_opponent_strength": 35,
+      "notes": "Player values are point-weighted opponent win% (W/GP) and points% (PTS/(2*GP)) across the player's points in the selected strength state. Team values are the schedule-weighted average opponent win% and points% over the same games the player dressed in."
+     },
+     "coverage": {
+      "games_played": 35,
+      "games_with_boxscore": 611,
+      "games_with_events": 35,
+      "missing_event_games": 0,
+      "unknown_strength_events": 0,
+      "basis": "current_standings",
+      "strength": "5v5",
+      "exclude_empty_net": true,
+      "completed_only": true,
+      "live_games_separated": 5,
+      "coverage_status": "complete"
+     },
+     "live": {
+      "separated": true,
+      "included_in_completed_splits": false,
+      "count": 5
+     },
+     "qualification": "observation"
+    }
+   },
+   "notes": {
+    "shootout": "Shootout goals stay on the official score and are excluded from statistical totals.",
+    "missing": "Missing, untracked, and 0-GP values stay null. They are not synthetic zeros.",
+    "zero_gp": "A club with 0 games played entering a contest has undefined points percentage and undefined standings rank. Those games stay in unclassified_zero_gp and are excluded from the five opponent tiers. Missing is not zero.",
+    "strength": "even_strength is 5v5 + 4v4 + 3v3. Empty-net states are opponent_empty_net and 6v5_own_pull. exclude_empty_net defaults to true for 5v5 and even_strength.",
+    "descriptive": "Descriptive completed-game observations only. Not a forecast or a causal claim."
+   }
+  },
+  "coverage": {
+   "games_played": 116,
+   "games_with_boxscore": 1923,
+   "games_with_events": 116,
+   "missing_event_games": 0,
+   "unknown_strength_events": 0,
+   "basis": "current_standings",
+   "strength": "5v5",
+   "exclude_empty_net": true,
+   "completed_only": true,
+   "live_games_separated": 5,
+   "coverage_status": "complete",
+   "status": "complete"
+  },
+  "freshness": {
+   "as_of": null,
+   "source": "normalized_games+standings_snapshots+game_events+boxscore_snapshots",
+   "stale": null,
+   "known": false,
+   "partial": false,
+   "request_at": null,
+   "computed_at": null,
+   "source_as_of": null,
+   "cache_hit": null,
+   "sources": [
+    {
+     "table": "normalized_games+standings_snapshots+game_events+boxscore_snapshots",
+     "as_of": null,
+     "known": false
+    }
+   ]
+  },
+  "computation_version": "player-opponent-tier-splits-v1",
+  "methodology": {
+   "ref": "player-opponent-tier-splits-v1",
+   "notes": "Descriptive player goals, assists, and points by opponent tier and selected strength. Opponent win% is W/GP. Opponent points% is PTS/(2*GP). Shootout goals are excluded from statistical totals. Missing and 0-GP stay null. Not xG, a forecast, or a causal claim."
+  },
+  "evidence": [],
+  "warnings": [
+   "Descriptive completed-game observations only. Not a forecast or a causal claim.",
+   "A club with 0 games played entering a contest has undefined points percentage and undefined standings rank. Those games stay in unclassified_zero_gp and are excluded from the five opponent tiers. Missing is not zero."
+  ],
+  "omissions": []
+ },
+ "Stone_8475913": {
+  "contract_version": "dig.v1",
+  "capability_id": "dig.player.opponent_tier_splits",
+  "request_id": "mcp-5b1c8ef040964da89d811c605de40bc0",
+  "entities": [
+   {
+    "canonical_id": "player:8475913",
+    "kind": "player",
+    "ref": "8475913",
+    "display": "Mark Stone",
+    "position": "RW",
+    "position_group": "skater",
+    "current_team": "VGK",
+    "historical_teams": [],
+    "operations": [
+     "profile"
+    ],
+    "coverage": {
+     "identity": "complete",
+     "statistics": "available"
+    },
+    "source": "db"
+   }
+  ],
+  "arguments": {
+   "player_id": 8475913,
+   "team": null,
+   "season": [
+    "20252026",
+    "20262027"
+   ],
+   "game_type": "regular",
+   "strength": "5v5",
+   "basis": "current_standings",
+   "exclude_empty_net": true
+  },
+  "result": {
+   "player_id": 8475913,
+   "player_name": "Mark Stone",
+   "team": null,
+   "team_id": null,
+   "seasons_requested": [
+    "20252026",
+    "20262027"
+   ],
+   "game_type": "regular",
+   "strength": "5v5",
+   "basis": "current_standings",
+   "exclude_empty_net": true,
+   "completed_only": true,
+   "qualification": "observation",
+   "combined": {
+    "season": "combined",
+    "basis": "current_standings",
+    "strength": "5v5",
+    "exclude_empty_net": true,
+    "completed_only": true,
+    "tiers": {
+     "sub_500": {
+      "available": true,
+      "reason": null,
+      "gp": 30,
+      "goals": 8,
+      "primary_assists": 6,
+      "secondary_assists": 5,
+      "assists": 11,
+      "points": 19,
+      "g_per_gp": 0.267,
+      "p_per_gp": 0.633,
+      "share_of_points_pct": 46.3
+     },
+     "500_plus": {
+      "available": true,
+      "reason": null,
+      "gp": 65,
+      "goals": 10,
+      "primary_assists": 7,
+      "secondary_assists": 5,
+      "assists": 12,
+      "points": 22,
+      "g_per_gp": 0.154,
+      "p_per_gp": 0.338,
+      "share_of_points_pct": 53.7
+     },
+     "bottom_8": {
+      "available": true,
+      "reason": null,
+      "gp": 30,
+      "goals": 8,
+      "primary_assists": 7,
+      "secondary_assists": 5,
+      "assists": 12,
+      "points": 20,
+      "g_per_gp": 0.267,
+      "p_per_gp": 0.667,
+      "share_of_points_pct": 48.8
+     },
+     "middle_16": {
+      "available": true,
+      "reason": null,
+      "gp": 49,
+      "goals": 7,
+      "primary_assists": 4,
+      "secondary_assists": 4,
+      "assists": 8,
+      "points": 15,
+      "g_per_gp": 0.143,
+      "p_per_gp": 0.306,
+      "share_of_points_pct": 36.6
+     },
+     "top_8": {
+      "available": true,
+      "reason": null,
+      "gp": 16,
+      "goals": 3,
+      "primary_assists": 2,
+      "secondary_assists": 1,
+      "assists": 3,
+      "points": 6,
+      "g_per_gp": 0.188,
+      "p_per_gp": 0.375,
+      "share_of_points_pct": 14.6
+     }
+    },
+    "unclassified": {
+     "available": true,
+     "reason": null,
+     "gp": 1,
+     "goals": 0,
+     "primary_assists": 0,
+     "secondary_assists": 0,
+     "assists": 0,
+     "points": 0,
+     "g_per_gp": 0,
+     "p_per_gp": 0,
+     "share_of_points_pct": 0
+    },
+    "opponent_strength": {
+     "player_point_weighted_win_pct": 0.452,
+     "player_point_weighted_points_pct": 0.517,
+     "team_schedule_weighted_win_pct": 0.478,
+     "team_schedule_weighted_points_pct": 0.539,
+     "points_with_opponent_strength": 41,
+     "dressed_games_with_opponent_strength": 95,
+     "notes": "Combined values aggregate each season's classified games. Player values are point-weighted. Team values are schedule-weighted over dressed games."
+    },
+    "coverage": {
+     "games_played": 96,
+     "games_with_boxscore": 1923,
+     "games_with_events": 96,
+     "missing_event_games": 0,
+     "unknown_strength_events": 0,
+     "basis": "current_standings",
+     "strength": "5v5",
+     "exclude_empty_net": true,
+     "completed_only": true,
+     "live_games_separated": 5,
+     "coverage_status": "complete"
+    },
+    "live": {
+     "separated": true,
+     "included_in_completed_splits": false,
+     "count": 5
+    },
+    "qualification": "observation"
+   },
+   "seasons": {
+    "20252026": {
+     "season": "20252026",
+     "basis": "current_standings",
+     "standings_source": "standings_snapshots",
+     "strength": "5v5",
+     "exclude_empty_net": true,
+     "game_type": "regular",
+     "completed_only": true,
+     "tiers": {
+      "sub_500": {
+       "available": true,
+       "reason": null,
+       "gp": 17,
+       "goals": 5,
+       "primary_assists": 6,
+       "secondary_assists": 3,
+       "assists": 9,
+       "points": 14,
+       "g_per_gp": 0.294,
+       "p_per_gp": 0.824,
+       "share_of_points_pct": 42.4
+      },
+      "500_plus": {
+       "available": true,
+       "reason": null,
+       "gp": 43,
+       "goals": 9,
+       "primary_assists": 6,
+       "secondary_assists": 4,
+       "assists": 10,
+       "points": 19,
+       "g_per_gp": 0.209,
+       "p_per_gp": 0.442,
+       "share_of_points_pct": 57.6
+      },
+      "bottom_8": {
+       "available": true,
+       "reason": null,
+       "gp": 20,
+       "goals": 5,
+       "primary_assists": 7,
+       "secondary_assists": 3,
+       "assists": 10,
+       "points": 15,
+       "g_per_gp": 0.25,
+       "p_per_gp": 0.75,
+       "share_of_points_pct": 45.5
+      },
+      "middle_16": {
+       "available": true,
+       "reason": null,
+       "gp": 30,
+       "goals": 7,
+       "primary_assists": 4,
+       "secondary_assists": 3,
+       "assists": 7,
+       "points": 14,
+       "g_per_gp": 0.233,
+       "p_per_gp": 0.467,
+       "share_of_points_pct": 42.4
+      },
+      "top_8": {
+       "available": true,
+       "reason": null,
+       "gp": 10,
+       "goals": 2,
+       "primary_assists": 1,
+       "secondary_assists": 1,
+       "assists": 2,
+       "points": 4,
+       "g_per_gp": 0.2,
+       "p_per_gp": 0.4,
+       "share_of_points_pct": 12.1
+      }
+     },
+     "unclassified": {
+      "available": true,
+      "reason": null,
+      "gp": 1,
+      "goals": 0,
+      "primary_assists": 0,
+      "secondary_assists": 0,
+      "assists": 0,
+      "points": 0,
+      "g_per_gp": 0,
+      "p_per_gp": 0,
+      "share_of_points_pct": 0
+     },
+     "opponent_strength": {
+      "player_point_weighted_win_pct": 0.446,
+      "player_point_weighted_points_pct": 0.512,
+      "team_schedule_weighted_win_pct": 0.475,
+      "team_schedule_weighted_points_pct": 0.541,
+      "points_with_opponent_strength": 33,
+      "dressed_games_with_opponent_strength": 60,
+      "notes": "Player values are point-weighted opponent win% (W/GP) and points% (PTS/(2*GP)) across the player's points in the selected strength state. Team values are the schedule-weighted average opponent win% and points% over the same games the player dressed in."
+     },
+     "coverage": {
+      "games_played": 61,
+      "games_with_boxscore": 1312,
+      "games_with_events": 61,
+      "missing_event_games": 0,
+      "unknown_strength_events": 0,
+      "basis": "current_standings",
+      "strength": "5v5",
+      "exclude_empty_net": true,
+      "completed_only": true,
+      "live_games_separated": 0,
+      "coverage_status": "complete"
+     },
+     "live": {
+      "separated": true,
+      "included_in_completed_splits": false,
+      "count": 0
+     },
+     "qualification": "observation"
+    },
+    "20262027": {
+     "season": "20262027",
+     "basis": "current_standings",
+     "standings_source": "standings_snapshots",
+     "strength": "5v5",
+     "exclude_empty_net": true,
+     "game_type": "regular",
+     "completed_only": true,
+     "tiers": {
+      "sub_500": {
+       "available": true,
+       "reason": null,
+       "gp": 13,
+       "goals": 3,
+       "primary_assists": 0,
+       "secondary_assists": 2,
+       "assists": 2,
+       "points": 5,
+       "g_per_gp": 0.231,
+       "p_per_gp": 0.385,
+       "share_of_points_pct": 62.5
+      },
+      "500_plus": {
+       "available": true,
+       "reason": null,
+       "gp": 22,
+       "goals": 1,
+       "primary_assists": 1,
+       "secondary_assists": 1,
+       "assists": 2,
+       "points": 3,
+       "g_per_gp": 0.045,
+       "p_per_gp": 0.136,
+       "share_of_points_pct": 37.5
+      },
+      "bottom_8": {
+       "available": true,
+       "reason": null,
+       "gp": 10,
+       "goals": 3,
+       "primary_assists": 0,
+       "secondary_assists": 2,
+       "assists": 2,
+       "points": 5,
+       "g_per_gp": 0.3,
+       "p_per_gp": 0.5,
+       "share_of_points_pct": 62.5
+      },
+      "middle_16": {
+       "available": true,
+       "reason": null,
+       "gp": 19,
+       "goals": 0,
+       "primary_assists": 0,
+       "secondary_assists": 1,
+       "assists": 1,
+       "points": 1,
+       "g_per_gp": 0,
+       "p_per_gp": 0.053,
+       "share_of_points_pct": 12.5
+      },
+      "top_8": {
+       "available": true,
+       "reason": null,
+       "gp": 6,
+       "goals": 1,
+       "primary_assists": 1,
+       "secondary_assists": 0,
+       "assists": 1,
+       "points": 2,
+       "g_per_gp": 0.167,
+       "p_per_gp": 0.333,
+       "share_of_points_pct": 25
+      }
+     },
+     "unclassified": {
+      "available": false,
+      "reason": "zero_gp",
+      "gp": null,
+      "goals": null,
+      "primary_assists": null,
+      "secondary_assists": null,
+      "assists": null,
+      "points": null,
+      "g_per_gp": null,
+      "p_per_gp": null,
+      "share_of_points_pct": null
+     },
+     "opponent_strength": {
+      "player_point_weighted_win_pct": 0.477,
+      "player_point_weighted_points_pct": 0.537,
+      "team_schedule_weighted_win_pct": 0.483,
+      "team_schedule_weighted_points_pct": 0.536,
+      "points_with_opponent_strength": 8,
+      "dressed_games_with_opponent_strength": 35,
+      "notes": "Player values are point-weighted opponent win% (W/GP) and points% (PTS/(2*GP)) across the player's points in the selected strength state. Team values are the schedule-weighted average opponent win% and points% over the same games the player dressed in."
+     },
+     "coverage": {
+      "games_played": 35,
+      "games_with_boxscore": 611,
+      "games_with_events": 35,
+      "missing_event_games": 0,
+      "unknown_strength_events": 0,
+      "basis": "current_standings",
+      "strength": "5v5",
+      "exclude_empty_net": true,
+      "completed_only": true,
+      "live_games_separated": 5,
+      "coverage_status": "complete"
+     },
+     "live": {
+      "separated": true,
+      "included_in_completed_splits": false,
+      "count": 5
+     },
+     "qualification": "observation"
+    }
+   },
+   "notes": {
+    "shootout": "Shootout goals stay on the official score and are excluded from statistical totals.",
+    "missing": "Missing, untracked, and 0-GP values stay null. They are not synthetic zeros.",
+    "zero_gp": "A club with 0 games played entering a contest has undefined points percentage and undefined standings rank. Those games stay in unclassified_zero_gp and are excluded from the five opponent tiers. Missing is not zero.",
+    "strength": "even_strength is 5v5 + 4v4 + 3v3. Empty-net states are opponent_empty_net and 6v5_own_pull. exclude_empty_net defaults to true for 5v5 and even_strength.",
+    "descriptive": "Descriptive completed-game observations only. Not a forecast or a causal claim."
+   }
+  },
+  "coverage": {
+   "games_played": 96,
+   "games_with_boxscore": 1923,
+   "games_with_events": 96,
+   "missing_event_games": 0,
+   "unknown_strength_events": 0,
+   "basis": "current_standings",
+   "strength": "5v5",
+   "exclude_empty_net": true,
+   "completed_only": true,
+   "live_games_separated": 5,
+   "coverage_status": "complete",
+   "status": "complete"
+  },
+  "freshness": {
+   "as_of": null,
+   "source": "normalized_games+standings_snapshots+game_events+boxscore_snapshots",
+   "stale": null,
+   "known": false,
+   "partial": false,
+   "request_at": null,
+   "computed_at": null,
+   "source_as_of": null,
+   "cache_hit": null,
+   "sources": [
+    {
+     "table": "normalized_games+standings_snapshots+game_events+boxscore_snapshots",
+     "as_of": null,
+     "known": false
+    }
+   ]
+  },
+  "computation_version": "player-opponent-tier-splits-v1",
+  "methodology": {
+   "ref": "player-opponent-tier-splits-v1",
+   "notes": "Descriptive player goals, assists, and points by opponent tier and selected strength. Opponent win% is W/GP. Opponent points% is PTS/(2*GP). Shootout goals are excluded from statistical totals. Missing and 0-GP stay null. Not xG, a forecast, or a causal claim."
+  },
+  "evidence": [],
+  "warnings": [
+   "Descriptive completed-game observations only. Not a forecast or a causal claim.",
+   "A club with 0 games played entering a contest has undefined points percentage and undefined standings rank. Those games stay in unclassified_zero_gp and are excluded from the five opponent tiers. Missing is not zero."
+  ],
+  "omissions": []
+ },
+ "Sennecke_8484762": {
+  "contract_version": "dig.v1",
+  "capability_id": "dig.player.opponent_tier_splits",
+  "request_id": "mcp-691d14c96f3044cbb20e14e9adf20e56",
+  "entities": [
+   {
+    "canonical_id": "player:8484762",
+    "kind": "player",
+    "ref": "8484762",
+    "display": "Beckett Sennecke",
+    "position": "RW",
+    "position_group": "skater",
+    "current_team": "ANA",
+    "historical_teams": [],
+    "operations": [
+     "profile"
+    ],
+    "coverage": {
+     "identity": "complete",
+     "statistics": "available"
+    },
+    "source": "db"
+   }
+  ],
+  "arguments": {
+   "player_id": 8484762,
+   "team": null,
+   "season": [
+    "20252026",
+    "20262027"
+   ],
+   "game_type": "regular",
+   "strength": "5v5",
+   "basis": "current_standings",
+   "exclude_empty_net": true
+  },
+  "result": {
+   "player_id": 8484762,
+   "player_name": "Beckett Sennecke",
+   "team": null,
+   "team_id": null,
+   "seasons_requested": [
+    "20252026",
+    "20262027"
+   ],
+   "game_type": "regular",
+   "strength": "5v5",
+   "basis": "current_standings",
+   "exclude_empty_net": true,
+   "completed_only": true,
+   "qualification": "observation",
+   "combined": {
+    "season": "combined",
+    "basis": "current_standings",
+    "strength": "5v5",
+    "exclude_empty_net": true,
+    "completed_only": true,
+    "tiers": {
+     "sub_500": {
+      "available": true,
+      "reason": null,
+      "gp": 31,
+      "goals": 7,
+      "primary_assists": 5,
+      "secondary_assists": 3,
+      "assists": 8,
+      "points": 15,
+      "g_per_gp": 0.226,
+      "p_per_gp": 0.484,
+      "share_of_points_pct": 26.8
+     },
+     "500_plus": {
+      "available": true,
+      "reason": null,
+      "gp": 86,
+      "goals": 19,
+      "primary_assists": 14,
+      "secondary_assists": 8,
+      "assists": 22,
+      "points": 41,
+      "g_per_gp": 0.221,
+      "p_per_gp": 0.477,
+      "share_of_points_pct": 73.2
+     },
+     "bottom_8": {
+      "available": true,
+      "reason": null,
+      "gp": 36,
+      "goals": 9,
+      "primary_assists": 6,
+      "secondary_assists": 3,
+      "assists": 9,
+      "points": 18,
+      "g_per_gp": 0.25,
+      "p_per_gp": 0.5,
+      "share_of_points_pct": 32.1
+     },
+     "middle_16": {
+      "available": true,
+      "reason": null,
+      "gp": 50,
+      "goals": 10,
+      "primary_assists": 10,
+      "secondary_assists": 6,
+      "assists": 16,
+      "points": 26,
+      "g_per_gp": 0.2,
+      "p_per_gp": 0.52,
+      "share_of_points_pct": 46.4
+     },
+     "top_8": {
+      "available": true,
+      "reason": null,
+      "gp": 31,
+      "goals": 7,
+      "primary_assists": 3,
+      "secondary_assists": 2,
+      "assists": 5,
+      "points": 12,
+      "g_per_gp": 0.226,
+      "p_per_gp": 0.387,
+      "share_of_points_pct": 21.4
+     }
+    },
+    "unclassified": {
+     "available": false,
+     "reason": "zero_gp",
+     "gp": null,
+     "goals": null,
+     "primary_assists": null,
+     "secondary_assists": null,
+     "assists": null,
+     "points": null,
+     "g_per_gp": null,
+     "p_per_gp": null,
+     "share_of_points_pct": null
+    },
+    "opponent_strength": {
+     "player_point_weighted_win_pct": 0.483,
+     "player_point_weighted_points_pct": 0.548,
+     "team_schedule_weighted_win_pct": 0.487,
+     "team_schedule_weighted_points_pct": 0.551,
+     "points_with_opponent_strength": 56,
+     "dressed_games_with_opponent_strength": 117,
+     "notes": "Combined values aggregate each season's classified games. Player values are point-weighted. Team values are schedule-weighted over dressed games."
+    },
+    "coverage": {
+     "games_played": 117,
+     "games_with_boxscore": 1923,
+     "games_with_events": 117,
+     "missing_event_games": 0,
+     "unknown_strength_events": 0,
+     "basis": "current_standings",
+     "strength": "5v5",
+     "exclude_empty_net": true,
+     "completed_only": true,
+     "live_games_separated": 5,
+     "coverage_status": "complete"
+    },
+    "live": {
+     "separated": true,
+     "included_in_completed_splits": false,
+     "count": 5
+    },
+    "qualification": "observation"
+   },
+   "seasons": {
+    "20252026": {
+     "season": "20252026",
+     "basis": "current_standings",
+     "standings_source": "standings_snapshots",
+     "strength": "5v5",
+     "exclude_empty_net": true,
+     "game_type": "regular",
+     "completed_only": true,
+     "tiers": {
+      "sub_500": {
+       "available": true,
+       "reason": null,
+       "gp": 19,
+       "goals": 5,
+       "primary_assists": 2,
+       "secondary_assists": 1,
+       "assists": 3,
+       "points": 8,
+       "g_per_gp": 0.263,
+       "p_per_gp": 0.421,
+       "share_of_points_pct": 20.5
+      },
+      "500_plus": {
+       "available": true,
+       "reason": null,
+       "gp": 63,
+       "goals": 15,
+       "primary_assists": 9,
+       "secondary_assists": 7,
+       "assists": 16,
+       "points": 31,
+       "g_per_gp": 0.238,
+       "p_per_gp": 0.492,
+       "share_of_points_pct": 79.5
+      },
+      "bottom_8": {
+       "available": true,
+       "reason": null,
+       "gp": 24,
+       "goals": 7,
+       "primary_assists": 3,
+       "secondary_assists": 1,
+       "assists": 4,
+       "points": 11,
+       "g_per_gp": 0.292,
+       "p_per_gp": 0.458,
+       "share_of_points_pct": 28.2
+      },
+      "middle_16": {
+       "available": true,
+       "reason": null,
+       "gp": 39,
+       "goals": 8,
+       "primary_assists": 8,
+       "secondary_assists": 5,
+       "assists": 13,
+       "points": 21,
+       "g_per_gp": 0.205,
+       "p_per_gp": 0.538,
+       "share_of_points_pct": 53.8
+      },
+      "top_8": {
+       "available": true,
+       "reason": null,
+       "gp": 19,
+       "goals": 5,
+       "primary_assists": 0,
+       "secondary_assists": 2,
+       "assists": 2,
+       "points": 7,
+       "g_per_gp": 0.263,
+       "p_per_gp": 0.368,
+       "share_of_points_pct": 17.9
+      }
+     },
+     "unclassified": {
+      "available": false,
+      "reason": "zero_gp",
+      "gp": null,
+      "goals": null,
+      "primary_assists": null,
+      "secondary_assists": null,
+      "assists": null,
+      "points": null,
+      "g_per_gp": null,
+      "p_per_gp": null,
+      "share_of_points_pct": null
+     },
+     "opponent_strength": {
+      "player_point_weighted_win_pct": 0.481,
+      "player_point_weighted_points_pct": 0.547,
+      "team_schedule_weighted_win_pct": 0.489,
+      "team_schedule_weighted_points_pct": 0.553,
+      "points_with_opponent_strength": 39,
+      "dressed_games_with_opponent_strength": 82,
+      "notes": "Player values are point-weighted opponent win% (W/GP) and points% (PTS/(2*GP)) across the player's points in the selected strength state. Team values are the schedule-weighted average opponent win% and points% over the same games the player dressed in."
+     },
+     "coverage": {
+      "games_played": 82,
+      "games_with_boxscore": 1312,
+      "games_with_events": 82,
+      "missing_event_games": 0,
+      "unknown_strength_events": 0,
+      "basis": "current_standings",
+      "strength": "5v5",
+      "exclude_empty_net": true,
+      "completed_only": true,
+      "live_games_separated": 0,
+      "coverage_status": "complete"
+     },
+     "live": {
+      "separated": true,
+      "included_in_completed_splits": false,
+      "count": 0
+     },
+     "qualification": "observation"
+    },
+    "20262027": {
+     "season": "20262027",
+     "basis": "current_standings",
+     "standings_source": "standings_snapshots",
+     "strength": "5v5",
+     "exclude_empty_net": true,
+     "game_type": "regular",
+     "completed_only": true,
+     "tiers": {
+      "sub_500": {
+       "available": true,
+       "reason": null,
+       "gp": 12,
+       "goals": 2,
+       "primary_assists": 3,
+       "secondary_assists": 2,
+       "assists": 5,
+       "points": 7,
+       "g_per_gp": 0.167,
+       "p_per_gp": 0.583,
+       "share_of_points_pct": 41.2
+      },
+      "500_plus": {
+       "available": true,
+       "reason": null,
+       "gp": 23,
+       "goals": 4,
+       "primary_assists": 5,
+       "secondary_assists": 1,
+       "assists": 6,
+       "points": 10,
+       "g_per_gp": 0.174,
+       "p_per_gp": 0.435,
+       "share_of_points_pct": 58.8
+      },
+      "bottom_8": {
+       "available": true,
+       "reason": null,
+       "gp": 12,
+       "goals": 2,
+       "primary_assists": 3,
+       "secondary_assists": 2,
+       "assists": 5,
+       "points": 7,
+       "g_per_gp": 0.167,
+       "p_per_gp": 0.583,
+       "share_of_points_pct": 41.2
+      },
+      "middle_16": {
+       "available": true,
+       "reason": null,
+       "gp": 11,
+       "goals": 2,
+       "primary_assists": 2,
+       "secondary_assists": 1,
+       "assists": 3,
+       "points": 5,
+       "g_per_gp": 0.182,
+       "p_per_gp": 0.455,
+       "share_of_points_pct": 29.4
+      },
+      "top_8": {
+       "available": true,
+       "reason": null,
+       "gp": 12,
+       "goals": 2,
+       "primary_assists": 3,
+       "secondary_assists": 0,
+       "assists": 3,
+       "points": 5,
+       "g_per_gp": 0.167,
+       "p_per_gp": 0.417,
+       "share_of_points_pct": 29.4
+      }
+     },
+     "unclassified": {
+      "available": false,
+      "reason": "zero_gp",
+      "gp": null,
+      "goals": null,
+      "primary_assists": null,
+      "secondary_assists": null,
+      "assists": null,
+      "points": null,
+      "g_per_gp": null,
+      "p_per_gp": null,
+      "share_of_points_pct": null
+     },
+     "opponent_strength": {
+      "player_point_weighted_win_pct": 0.488,
+      "player_point_weighted_points_pct": 0.55,
+      "team_schedule_weighted_win_pct": 0.483,
+      "team_schedule_weighted_points_pct": 0.547,
+      "points_with_opponent_strength": 17,
+      "dressed_games_with_opponent_strength": 35,
+      "notes": "Player values are point-weighted opponent win% (W/GP) and points% (PTS/(2*GP)) across the player's points in the selected strength state. Team values are the schedule-weighted average opponent win% and points% over the same games the player dressed in."
+     },
+     "coverage": {
+      "games_played": 35,
+      "games_with_boxscore": 611,
+      "games_with_events": 35,
+      "missing_event_games": 0,
+      "unknown_strength_events": 0,
+      "basis": "current_standings",
+      "strength": "5v5",
+      "exclude_empty_net": true,
+      "completed_only": true,
+      "live_games_separated": 5,
+      "coverage_status": "complete"
+     },
+     "live": {
+      "separated": true,
+      "included_in_completed_splits": false,
+      "count": 5
+     },
+     "qualification": "observation"
+    }
+   },
+   "notes": {
+    "shootout": "Shootout goals stay on the official score and are excluded from statistical totals.",
+    "missing": "Missing, untracked, and 0-GP values stay null. They are not synthetic zeros.",
+    "zero_gp": "A club with 0 games played entering a contest has undefined points percentage and undefined standings rank. Those games stay in unclassified_zero_gp and are excluded from the five opponent tiers. Missing is not zero.",
+    "strength": "even_strength is 5v5 + 4v4 + 3v3. Empty-net states are opponent_empty_net and 6v5_own_pull. exclude_empty_net defaults to true for 5v5 and even_strength.",
+    "descriptive": "Descriptive completed-game observations only. Not a forecast or a causal claim."
+   }
+  },
+  "coverage": {
+   "games_played": 117,
+   "games_with_boxscore": 1923,
+   "games_with_events": 117,
+   "missing_event_games": 0,
+   "unknown_strength_events": 0,
+   "basis": "current_standings",
+   "strength": "5v5",
+   "exclude_empty_net": true,
+   "completed_only": true,
+   "live_games_separated": 5,
+   "coverage_status": "complete",
+   "status": "complete"
+  },
+  "freshness": {
+   "as_of": null,
+   "source": "normalized_games+standings_snapshots+game_events+boxscore_snapshots",
+   "stale": null,
+   "known": false,
+   "partial": false,
+   "request_at": null,
+   "computed_at": null,
+   "source_as_of": null,
+   "cache_hit": null,
+   "sources": [
+    {
+     "table": "normalized_games+standings_snapshots+game_events+boxscore_snapshots",
+     "as_of": null,
+     "known": false
+    }
+   ]
+  },
+  "computation_version": "player-opponent-tier-splits-v1",
+  "methodology": {
+   "ref": "player-opponent-tier-splits-v1",
+   "notes": "Descriptive player goals, assists, and points by opponent tier and selected strength. Opponent win% is W/GP. Opponent points% is PTS/(2*GP). Shootout goals are excluded from statistical totals. Missing and 0-GP stay null. Not xG, a forecast, or a causal claim."
+  },
+  "evidence": [],
+  "warnings": [
+   "Descriptive completed-game observations only. Not a forecast or a causal claim.",
+   "A club with 0 games played entering a contest has undefined points percentage and undefined standings rank. Those games stay in unclassified_zero_gp and are excluded from the five opponent tiers. Missing is not zero."
+  ],
+  "omissions": []
+ }
+}

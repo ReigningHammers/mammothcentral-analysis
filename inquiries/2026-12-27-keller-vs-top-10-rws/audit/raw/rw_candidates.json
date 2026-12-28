@@ -1,0 +1,9142 @@
+[
+ {
+  "id": "8476453",
+  "name": "Nikita Kucherov",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 14,
+    "team": null,
+    "gp": 76,
+    "g": 44,
+    "a": 86,
+    "p": 130,
+    "shots": 231,
+    "sh": 19,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Nikita Kucherov"
+   },
+   "20262027": {
+    "team_id": 14,
+    "team": "TBL",
+    "gp": 31,
+    "g": 13,
+    "a": 27,
+    "p": 40,
+    "shots": 94,
+    "sh": 13.8,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Nikita Kucherov"
+   }
+  },
+  "pts": 170,
+  "roster": {
+   "TBL_20262027": "RW",
+   "TBL_20252026": "R"
+  },
+  "statsPos": {
+   "TBL_20262027": "R"
+  },
+  "a": {
+   "team_id": 14,
+   "team": null,
+   "gp": 76,
+   "g": 44,
+   "a": 86,
+   "p": 130,
+   "shots": 231,
+   "sh": 19,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Nikita Kucherov"
+  },
+  "b": {
+   "team_id": 14,
+   "team": "TBL",
+   "gp": 31,
+   "g": 13,
+   "a": 27,
+   "p": 40,
+   "shots": 94,
+   "sh": 13.8,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Nikita Kucherov"
+  }
+ },
+ {
+  "id": "8477956",
+  "name": "David Pastrnak",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 6,
+    "team": null,
+    "gp": 77,
+    "g": 29,
+    "a": 71,
+    "p": 100,
+    "shots": 261,
+    "sh": 11.1,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "David Pastrnak"
+   },
+   "20262027": {
+    "team_id": 6,
+    "team": "BOS",
+    "gp": 32,
+    "g": 11,
+    "a": 27,
+    "p": 38,
+    "shots": 103,
+    "sh": 10.7,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "David Pastrnak"
+   }
+  },
+  "pts": 138,
+  "roster": {
+   "BOS_20262027": "RW",
+   "BOS_20252026": "R"
+  },
+  "statsPos": {
+   "BOS_20262027": "R"
+  },
+  "a": {
+   "team_id": 6,
+   "team": null,
+   "gp": 77,
+   "g": 29,
+   "a": 71,
+   "p": 100,
+   "shots": 261,
+   "sh": 11.1,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "David Pastrnak"
+  },
+  "b": {
+   "team_id": 6,
+   "team": "BOS",
+   "gp": 32,
+   "g": 11,
+   "a": 27,
+   "p": 38,
+   "shots": 103,
+   "sh": 10.7,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "David Pastrnak"
+  }
+ },
+ {
+  "id": "8479343",
+  "name": "Clayton Keller",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 68,
+    "team": null,
+    "gp": 82,
+    "g": 26,
+    "a": 62,
+    "p": 88,
+    "shots": 225,
+    "sh": 11.6,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Clayton Keller"
+   },
+   "20262027": {
+    "team_id": 68,
+    "team": "UTA",
+    "gp": 39,
+    "g": 8,
+    "a": 31,
+    "p": 39,
+    "shots": 88,
+    "sh": 9.1,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Clayton Keller"
+   }
+  },
+  "pts": 127,
+  "roster": {
+   "UTA_20262027": "RW",
+   "UTA_20252026": "R"
+  },
+  "statsPos": {
+   "UTA_20262027": "R"
+  },
+  "a": {
+   "team_id": 68,
+   "team": null,
+   "gp": 82,
+   "g": 26,
+   "a": 62,
+   "p": 88,
+   "shots": 225,
+   "sh": 11.6,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Clayton Keller"
+  },
+  "b": {
+   "team_id": 68,
+   "team": "UTA",
+   "gp": 39,
+   "g": 8,
+   "a": 31,
+   "p": 39,
+   "shots": 88,
+   "sh": 9.1,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Clayton Keller"
+  }
+ },
+ {
+  "id": "8478483",
+  "name": "Mitch Marner",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 54,
+    "team": null,
+    "gp": 81,
+    "g": 24,
+    "a": 56,
+    "p": 80,
+    "shots": 165,
+    "sh": 14.5,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Mitch Marner"
+   },
+   "20262027": {
+    "team_id": 54,
+    "team": "VGK",
+    "gp": 37,
+    "g": 9,
+    "a": 36,
+    "p": 45,
+    "shots": 95,
+    "sh": 9.5,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Mitch Marner"
+   }
+  },
+  "pts": 125,
+  "roster": {
+   "VGK_20262027": "RW",
+   "VGK_20252026": "R"
+  },
+  "statsPos": {
+   "VGK_20262027": "R"
+  },
+  "a": {
+   "team_id": 54,
+   "team": null,
+   "gp": 81,
+   "g": 24,
+   "a": 56,
+   "p": 80,
+   "shots": 165,
+   "sh": 14.5,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Mitch Marner"
+  },
+  "b": {
+   "team_id": 54,
+   "team": "VGK",
+   "gp": 37,
+   "g": 9,
+   "a": 36,
+   "p": 45,
+   "shots": 95,
+   "sh": 9.5,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Mitch Marner"
+  }
+ },
+ {
+  "id": "8478420",
+  "name": "Mikko Rantanen",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 25,
+    "team": null,
+    "gp": 64,
+    "g": 22,
+    "a": 55,
+    "p": 77,
+    "shots": 139,
+    "sh": 15.8,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Mikko Rantanen"
+   },
+   "20262027": {
+    "team_id": 25,
+    "team": "DAL",
+    "gp": 34,
+    "g": 17,
+    "a": 25,
+    "p": 42,
+    "shots": 74,
+    "sh": 23,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Mikko Rantanen"
+   }
+  },
+  "pts": 119,
+  "roster": {
+   "DAL_20262027": "RW",
+   "DAL_20252026": "R"
+  },
+  "statsPos": {
+   "DAL_20262027": "R"
+  },
+  "a": {
+   "team_id": 25,
+   "team": null,
+   "gp": 64,
+   "g": 22,
+   "a": 55,
+   "p": 77,
+   "shots": 139,
+   "sh": 15.8,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Mikko Rantanen"
+  },
+  "b": {
+   "team_id": 25,
+   "team": "DAL",
+   "gp": 34,
+   "g": 17,
+   "a": 25,
+   "p": 42,
+   "shots": 74,
+   "sh": 23,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Mikko Rantanen"
+  }
+ },
+ {
+  "id": "8481540",
+  "name": "Cole Caufield",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 8,
+    "team": null,
+    "gp": 81,
+    "g": 51,
+    "a": 37,
+    "p": 88,
+    "shots": 258,
+    "sh": 19.8,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Cole Caufield"
+   },
+   "20262027": {
+    "team_id": 8,
+    "team": "MTL",
+    "gp": 39,
+    "g": 15,
+    "a": 13,
+    "p": 28,
+    "shots": 102,
+    "sh": 14.7,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Cole Caufield"
+   }
+  },
+  "pts": 116,
+  "roster": {
+   "MTL_20262027": "RW",
+   "MTL_20252026": "R"
+  },
+  "statsPos": {
+   "MTL_20262027": "R"
+  },
+  "a": {
+   "team_id": 8,
+   "team": null,
+   "gp": 81,
+   "g": 51,
+   "a": 37,
+   "p": 88,
+   "shots": 258,
+   "sh": 19.8,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Cole Caufield"
+  },
+  "b": {
+   "team_id": 8,
+   "team": "MTL",
+   "gp": 39,
+   "g": 15,
+   "a": 13,
+   "p": 28,
+   "shots": 102,
+   "sh": 14.7,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Cole Caufield"
+  }
+ },
+ {
+  "id": "8479337",
+  "name": "Alex DeBrincat",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 17,
+    "team": null,
+    "gp": 82,
+    "g": 41,
+    "a": 44,
+    "p": 85,
+    "shots": 287,
+    "sh": 14.3,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Alex DeBrincat"
+   },
+   "20262027": {
+    "team_id": 17,
+    "team": "DET",
+    "gp": 38,
+    "g": 14,
+    "a": 15,
+    "p": 29,
+    "shots": 136,
+    "sh": 10.3,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Alex DeBrincat"
+   }
+  },
+  "pts": 114,
+  "roster": {
+   "DET_20262027": "RW",
+   "DET_20252026": "R"
+  },
+  "statsPos": {
+   "DET_20262027": "R"
+  },
+  "a": {
+   "team_id": 17,
+   "team": null,
+   "gp": 82,
+   "g": 41,
+   "a": 44,
+   "p": 85,
+   "shots": 287,
+   "sh": 14.3,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Alex DeBrincat"
+  },
+  "b": {
+   "team_id": 17,
+   "team": "DET",
+   "gp": 38,
+   "g": 14,
+   "a": 15,
+   "p": 29,
+   "shots": 136,
+   "sh": 10.3,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Alex DeBrincat"
+  }
+ },
+ {
+  "id": "8477939",
+  "name": "William Nylander",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 10,
+    "team": null,
+    "gp": 65,
+    "g": 30,
+    "a": 49,
+    "p": 79,
+    "shots": 156,
+    "sh": 19.2,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "William Nylander"
+   },
+   "20262027": {
+    "team_id": 10,
+    "team": "TOR",
+    "gp": 40,
+    "g": 12,
+    "a": 18,
+    "p": 30,
+    "shots": 96,
+    "sh": 12.5,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "William Nylander"
+   }
+  },
+  "pts": 109,
+  "roster": {
+   "TOR_20262027": "RW",
+   "TOR_20252026": "R"
+  },
+  "statsPos": {
+   "TOR_20262027": "R"
+  },
+  "a": {
+   "team_id": 10,
+   "team": null,
+   "gp": 65,
+   "g": 30,
+   "a": 49,
+   "p": 79,
+   "shots": 156,
+   "sh": 19.2,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "William Nylander"
+  },
+  "b": {
+   "team_id": 10,
+   "team": "TOR",
+   "gp": 40,
+   "g": 12,
+   "a": 18,
+   "p": 30,
+   "shots": 96,
+   "sh": 12.5,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "William Nylander"
+  }
+ },
+ {
+  "id": "8477960",
+  "name": "Adrian Kempe",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 26,
+    "team": null,
+    "gp": 81,
+    "g": 36,
+    "a": 37,
+    "p": 73,
+    "shots": 226,
+    "sh": 15.9,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Adrian Kempe"
+   },
+   "20262027": {
+    "team_id": 26,
+    "team": "LAK",
+    "gp": 35,
+    "g": 15,
+    "a": 19,
+    "p": 34,
+    "shots": 113,
+    "sh": 13.3,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Adrian Kempe"
+   }
+  },
+  "pts": 107,
+  "roster": {
+   "LAK_20262027": "RW",
+   "LAK_20252026": "R"
+  },
+  "statsPos": {
+   "LAK_20262027": "R"
+  },
+  "a": {
+   "team_id": 26,
+   "team": null,
+   "gp": 81,
+   "g": 36,
+   "a": 37,
+   "p": 73,
+   "shots": 226,
+   "sh": 15.9,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Adrian Kempe"
+  },
+  "b": {
+   "team_id": 26,
+   "team": "LAK",
+   "gp": 35,
+   "g": 15,
+   "a": 19,
+   "p": 34,
+   "shots": 113,
+   "sh": 13.3,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Adrian Kempe"
+  }
+ },
+ {
+  "id": "8475913",
+  "name": "Mark Stone",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 54,
+    "team": null,
+    "gp": 60,
+    "g": 28,
+    "a": 45,
+    "p": 73,
+    "shots": 130,
+    "sh": 21.5,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Mark Stone"
+   },
+   "20262027": {
+    "team_id": 54,
+    "team": "VGK",
+    "gp": 35,
+    "g": 14,
+    "a": 17,
+    "p": 31,
+    "shots": 59,
+    "sh": 23.7,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Mark Stone"
+   }
+  },
+  "pts": 104,
+  "roster": {
+   "VGK_20262027": "RW",
+   "VGK_20252026": "R"
+  },
+  "statsPos": {
+   "VGK_20262027": "R"
+  },
+  "a": {
+   "team_id": 54,
+   "team": null,
+   "gp": 60,
+   "g": 28,
+   "a": 45,
+   "p": 73,
+   "shots": 130,
+   "sh": 21.5,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Mark Stone"
+  },
+  "b": {
+   "team_id": 54,
+   "team": "VGK",
+   "gp": 35,
+   "g": 14,
+   "a": 17,
+   "p": 31,
+   "shots": 59,
+   "sh": 23.7,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Mark Stone"
+  }
+ },
+ {
+  "id": "8484762",
+  "name": "Beckett Sennecke",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 24,
+    "team": null,
+    "gp": 82,
+    "g": 23,
+    "a": 37,
+    "p": 60,
+    "shots": 197,
+    "sh": 11.7,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Beckett Sennecke"
+   },
+   "20262027": {
+    "team_id": 24,
+    "team": "ANA",
+    "gp": 35,
+    "g": 18,
+    "a": 22,
+    "p": 40,
+    "shots": 96,
+    "sh": 18.8,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Beckett Sennecke"
+   }
+  },
+  "pts": 100,
+  "roster": {
+   "ANA_20262027": "RW",
+   "ANA_20252026": "R"
+  },
+  "statsPos": {
+   "ANA_20262027": "R"
+  },
+  "a": {
+   "team_id": 24,
+   "team": null,
+   "gp": 82,
+   "g": 23,
+   "a": 37,
+   "p": 60,
+   "shots": 197,
+   "sh": 11.7,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Beckett Sennecke"
+  },
+  "b": {
+   "team_id": 24,
+   "team": "ANA",
+   "gp": 35,
+   "g": 18,
+   "a": 22,
+   "p": 40,
+   "shots": 96,
+   "sh": 18.8,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Beckett Sennecke"
+  }
+ },
+ {
+  "id": "8480830",
+  "name": "Andrei Svechnikov",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 12,
+    "team": null,
+    "gp": 79,
+    "g": 31,
+    "a": 39,
+    "p": 70,
+    "shots": 203,
+    "sh": 15.3,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Andrei Svechnikov"
+   },
+   "20262027": {
+    "team_id": 12,
+    "team": "CAR",
+    "gp": 35,
+    "g": 16,
+    "a": 13,
+    "p": 29,
+    "shots": 103,
+    "sh": 15.5,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Andrei Svechnikov"
+   }
+  },
+  "pts": 99,
+  "roster": {
+   "CAR_20262027": "RW",
+   "CAR_20252026": "R"
+  },
+  "statsPos": {
+   "CAR_20262027": "R"
+  },
+  "a": {
+   "team_id": 12,
+   "team": null,
+   "gp": 79,
+   "g": 31,
+   "a": 39,
+   "p": 70,
+   "shots": 203,
+   "sh": 15.3,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Andrei Svechnikov"
+  },
+  "b": {
+   "team_id": 12,
+   "team": "CAR",
+   "gp": 35,
+   "g": 16,
+   "a": 13,
+   "p": 29,
+   "shots": 103,
+   "sh": 15.5,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Andrei Svechnikov"
+  }
+ },
+ {
+  "id": "8480208",
+  "name": "Drake Batherson",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 9,
+    "team": null,
+    "gp": 79,
+    "g": 33,
+    "a": 38,
+    "p": 71,
+    "shots": 167,
+    "sh": 19.8,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Drake Batherson"
+   },
+   "20262027": {
+    "team_id": 9,
+    "team": "OTT",
+    "gp": 38,
+    "g": 15,
+    "a": 13,
+    "p": 28,
+    "shots": 80,
+    "sh": 18.8,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Drake Batherson"
+   }
+  },
+  "pts": 99,
+  "roster": {
+   "OTT_20262027": "RW",
+   "OTT_20252026": "R"
+  },
+  "statsPos": {
+   "OTT_20262027": "R"
+  },
+  "a": {
+   "team_id": 9,
+   "team": null,
+   "gp": 79,
+   "g": 33,
+   "a": 38,
+   "p": 71,
+   "shots": 167,
+   "sh": 19.8,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Drake Batherson"
+  },
+  "b": {
+   "team_id": 9,
+   "team": "OTT",
+   "gp": 38,
+   "g": 15,
+   "a": 13,
+   "p": 28,
+   "shots": 80,
+   "sh": 18.8,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Drake Batherson"
+  }
+ },
+ {
+  "id": "8482699",
+  "name": "Dylan Guenther",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 68,
+    "team": null,
+    "gp": 79,
+    "g": 40,
+    "a": 33,
+    "p": 73,
+    "shots": 242,
+    "sh": 16.5,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Dylan Guenther"
+   },
+   "20262027": {
+    "team_id": 68,
+    "team": "UTA",
+    "gp": 34,
+    "g": 11,
+    "a": 13,
+    "p": 24,
+    "shots": 89,
+    "sh": 12.4,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Dylan Guenther"
+   }
+  },
+  "pts": 97,
+  "roster": {
+   "UTA_20262027": "RW",
+   "UTA_20252026": "R"
+  },
+  "statsPos": {
+   "UTA_20262027": "R"
+  },
+  "a": {
+   "team_id": 68,
+   "team": null,
+   "gp": 79,
+   "g": 40,
+   "a": 33,
+   "p": 73,
+   "shots": 242,
+   "sh": 16.5,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Dylan Guenther"
+  },
+  "b": {
+   "team_id": 68,
+   "team": "UTA",
+   "gp": 34,
+   "g": 11,
+   "a": 13,
+   "p": 24,
+   "shots": 89,
+   "sh": 12.4,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Dylan Guenther"
+  }
+ },
+ {
+  "id": "8477949",
+  "name": "Alex Tuch",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 15,
+    "team": null,
+    "gp": 79,
+    "g": 33,
+    "a": 33,
+    "p": 66,
+    "shots": 195,
+    "sh": 16.9,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Alex Tuch"
+   },
+   "20262027": {
+    "team_id": 15,
+    "team": "WSH",
+    "gp": 35,
+    "g": 19,
+    "a": 10,
+    "p": 29,
+    "shots": 88,
+    "sh": 21.6,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Alex Tuch"
+   }
+  },
+  "pts": 95,
+  "roster": {
+   "WSH_20262027": "RW",
+   "BUF_20252026": "R"
+  },
+  "statsPos": {
+   "WSH_20262027": "R"
+  },
+  "a": {
+   "team_id": 15,
+   "team": null,
+   "gp": 79,
+   "g": 33,
+   "a": 33,
+   "p": 66,
+   "shots": 195,
+   "sh": 16.9,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Alex Tuch"
+  },
+  "b": {
+   "team_id": 15,
+   "team": "WSH",
+   "gp": 35,
+   "g": 19,
+   "a": 10,
+   "p": 29,
+   "shots": 88,
+   "sh": 21.6,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Alex Tuch"
+  }
+ },
+ {
+  "id": "8482809",
+  "name": "Jackson Blake",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 12,
+    "team": null,
+    "gp": 81,
+    "g": 22,
+    "a": 31,
+    "p": 53,
+    "shots": 174,
+    "sh": 12.6,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Jackson Blake"
+   },
+   "20262027": {
+    "team_id": 12,
+    "team": "CAR",
+    "gp": 37,
+    "g": 15,
+    "a": 23,
+    "p": 38,
+    "shots": 95,
+    "sh": 15.8,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Jackson Blake"
+   }
+  },
+  "pts": 91,
+  "roster": {
+   "CAR_20262027": "RW",
+   "CAR_20252026": "R"
+  },
+  "statsPos": {
+   "CAR_20262027": "R"
+  },
+  "a": {
+   "team_id": 12,
+   "team": null,
+   "gp": 81,
+   "g": 22,
+   "a": 31,
+   "p": 53,
+   "shots": 174,
+   "sh": 12.6,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Jackson Blake"
+  },
+  "b": {
+   "team_id": 12,
+   "team": "CAR",
+   "gp": 37,
+   "g": 15,
+   "a": 23,
+   "p": 38,
+   "shots": 95,
+   "sh": 15.8,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Jackson Blake"
+  }
+ },
+ {
+  "id": "8482093",
+  "name": "Seth Jarvis",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 12,
+    "team": null,
+    "gp": 71,
+    "g": 32,
+    "a": 34,
+    "p": 66,
+    "shots": 224,
+    "sh": 14.3,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Seth Jarvis"
+   },
+   "20262027": {
+    "team_id": 12,
+    "team": "CAR",
+    "gp": 26,
+    "g": 7,
+    "a": 17,
+    "p": 24,
+    "shots": 64,
+    "sh": 10.9,
+    "pos_code": "C",
+    "stat_pos": "C",
+    "roster_pos": "RW",
+    "name": "Seth Jarvis"
+   }
+  },
+  "pts": 90,
+  "roster": {
+   "CAR_20262027": "RW",
+   "CAR_20252026": "C"
+  },
+  "statsPos": {
+   "CAR_20262027": "C"
+  },
+  "a": {
+   "team_id": 12,
+   "team": null,
+   "gp": 71,
+   "g": 32,
+   "a": 34,
+   "p": 66,
+   "shots": 224,
+   "sh": 14.3,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Seth Jarvis"
+  },
+  "b": {
+   "team_id": 12,
+   "team": "CAR",
+   "gp": 26,
+   "g": 7,
+   "a": 17,
+   "p": 24,
+   "shots": 64,
+   "sh": 10.9,
+   "pos_code": "C",
+   "stat_pos": "C",
+   "roster_pos": "RW",
+   "name": "Seth Jarvis"
+  }
+ },
+ {
+  "id": "8478439",
+  "name": "Travis Konecny",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 4,
+    "team": null,
+    "gp": 77,
+    "g": 27,
+    "a": 41,
+    "p": 68,
+    "shots": 168,
+    "sh": 16.1,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Travis Konecny"
+   },
+   "20262027": {
+    "team_id": 4,
+    "team": "PHI",
+    "gp": 29,
+    "g": 8,
+    "a": 11,
+    "p": 19,
+    "shots": 59,
+    "sh": 13.6,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Travis Konecny"
+   }
+  },
+  "pts": 87,
+  "roster": {
+   "PHI_20262027": "RW",
+   "PHI_20252026": "R"
+  },
+  "statsPos": {
+   "PHI_20262027": "R"
+  },
+  "a": {
+   "team_id": 4,
+   "team": null,
+   "gp": 77,
+   "g": 27,
+   "a": 41,
+   "p": 68,
+   "shots": 168,
+   "sh": 16.1,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Travis Konecny"
+  },
+  "b": {
+   "team_id": 4,
+   "team": "PHI",
+   "gp": 29,
+   "g": 8,
+   "a": 11,
+   "p": 19,
+   "shots": 59,
+   "sh": 13.6,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Travis Konecny"
+  }
+ },
+ {
+  "id": "8480893",
+  "name": "Kirill Marchenko",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 10,
+    "team": null,
+    "gp": 76,
+    "g": 27,
+    "a": 40,
+    "p": 67,
+    "shots": 218,
+    "sh": 12.4,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Kirill Marchenko"
+   },
+   "20262027": {
+    "team_id": 10,
+    "team": "TOR",
+    "gp": 28,
+    "g": 7,
+    "a": 12,
+    "p": 19,
+    "shots": 61,
+    "sh": 11.5,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Kirill Marchenko"
+   }
+  },
+  "pts": 86,
+  "roster": {
+   "TOR_20262027": "RW",
+   "CBJ_20252026": "R"
+  },
+  "statsPos": {
+   "TOR_20262027": "R"
+  },
+  "a": {
+   "team_id": 10,
+   "team": null,
+   "gp": 76,
+   "g": 27,
+   "a": 40,
+   "p": 67,
+   "shots": 218,
+   "sh": 12.4,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Kirill Marchenko"
+  },
+  "b": {
+   "team_id": 10,
+   "team": "TOR",
+   "gp": 28,
+   "g": 7,
+   "a": 12,
+   "p": 19,
+   "shots": 61,
+   "sh": 11.5,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Kirill Marchenko"
+  }
+ },
+ {
+  "id": "8482097",
+  "name": "Jack Quinn",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 7,
+    "team": null,
+    "gp": 82,
+    "g": 20,
+    "a": 31,
+    "p": 51,
+    "shots": 191,
+    "sh": 10.5,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Jack Quinn"
+   },
+   "20262027": {
+    "team_id": 7,
+    "team": "BUF",
+    "gp": 38,
+    "g": 18,
+    "a": 16,
+    "p": 34,
+    "shots": 110,
+    "sh": 16.4,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Jack Quinn"
+   }
+  },
+  "pts": 85,
+  "roster": {
+   "BUF_20262027": "RW",
+   "BUF_20252026": "R"
+  },
+  "statsPos": {
+   "BUF_20262027": "R"
+  },
+  "a": {
+   "team_id": 7,
+   "team": null,
+   "gp": 82,
+   "g": 20,
+   "a": 31,
+   "p": 51,
+   "shots": 191,
+   "sh": 10.5,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Jack Quinn"
+  },
+  "b": {
+   "team_id": 7,
+   "team": "BUF",
+   "gp": 38,
+   "g": 18,
+   "a": 16,
+   "p": 34,
+   "shots": 110,
+   "sh": 16.4,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Jack Quinn"
+  }
+ },
+ {
+  "id": "8474586",
+  "name": "Jordan Eberle",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 55,
+    "team": null,
+    "gp": 80,
+    "g": 26,
+    "a": 29,
+    "p": 55,
+    "shots": 168,
+    "sh": 15.5,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Jordan Eberle"
+   },
+   "20262027": {
+    "team_id": 55,
+    "team": "SEA",
+    "gp": 36,
+    "g": 15,
+    "a": 15,
+    "p": 30,
+    "shots": 71,
+    "sh": 21.1,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Jordan Eberle"
+   }
+  },
+  "pts": 85,
+  "roster": {
+   "SEA_20262027": "RW",
+   "SEA_20252026": "R"
+  },
+  "statsPos": {
+   "SEA_20262027": "R"
+  },
+  "a": {
+   "team_id": 55,
+   "team": null,
+   "gp": 80,
+   "g": 26,
+   "a": 29,
+   "p": 55,
+   "shots": 168,
+   "sh": 15.5,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Jordan Eberle"
+  },
+  "b": {
+   "team_id": 55,
+   "team": "SEA",
+   "gp": 36,
+   "g": 15,
+   "a": 15,
+   "p": 30,
+   "shots": 71,
+   "sh": 21.1,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Jordan Eberle"
+  }
+ },
+ {
+  "id": "8483516",
+  "name": "Jimmy Snuggerud",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 19,
+    "team": null,
+    "gp": 70,
+    "g": 21,
+    "a": 30,
+    "p": 51,
+    "shots": 169,
+    "sh": 12.4,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Jimmy Snuggerud"
+   },
+   "20262027": {
+    "team_id": 19,
+    "team": "STL",
+    "gp": 36,
+    "g": 21,
+    "a": 12,
+    "p": 33,
+    "shots": 88,
+    "sh": 23.9,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Jimmy Snuggerud"
+   }
+  },
+  "pts": 84,
+  "roster": {
+   "STL_20262027": "RW",
+   "STL_20252026": "R"
+  },
+  "statsPos": {
+   "STL_20262027": "R"
+  },
+  "a": {
+   "team_id": 19,
+   "team": null,
+   "gp": 70,
+   "g": 21,
+   "a": 30,
+   "p": 51,
+   "shots": 169,
+   "sh": 12.4,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Jimmy Snuggerud"
+  },
+  "b": {
+   "team_id": 19,
+   "team": "STL",
+   "gp": 36,
+   "g": 21,
+   "a": 12,
+   "p": 33,
+   "shots": 88,
+   "sh": 23.9,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Jimmy Snuggerud"
+  }
+ },
+ {
+  "id": "8482146",
+  "name": "Luke Evangelista",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 18,
+    "team": null,
+    "gp": 81,
+    "g": 12,
+    "a": 44,
+    "p": 56,
+    "shots": 176,
+    "sh": 6.8,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Luke Evangelista"
+   },
+   "20262027": {
+    "team_id": 1,
+    "team": "NJD",
+    "gp": 36,
+    "g": 8,
+    "a": 18,
+    "p": 26,
+    "shots": 82,
+    "sh": 9.8,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Luke Evangelista"
+   }
+  },
+  "pts": 82,
+  "roster": {
+   "NJD_20262027": "RW",
+   "NSH_20252026": "R"
+  },
+  "statsPos": {
+   "NJD_20262027": "R"
+  },
+  "a": {
+   "team_id": 18,
+   "team": null,
+   "gp": 81,
+   "g": 12,
+   "a": 44,
+   "p": 56,
+   "shots": 176,
+   "sh": 6.8,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Luke Evangelista"
+  },
+  "b": {
+   "team_id": 1,
+   "team": "NJD",
+   "gp": 36,
+   "g": 8,
+   "a": 18,
+   "p": 26,
+   "shots": 82,
+   "sh": 9.8,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Luke Evangelista"
+  }
+ },
+ {
+  "id": "8478444",
+  "name": "Brock Boeser",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 23,
+    "team": null,
+    "gp": 75,
+    "g": 22,
+    "a": 26,
+    "p": 48,
+    "shots": 166,
+    "sh": 13.3,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Brock Boeser"
+   },
+   "20262027": {
+    "team_id": 23,
+    "team": "VAN",
+    "gp": 40,
+    "g": 10,
+    "a": 23,
+    "p": 33,
+    "shots": 70,
+    "sh": 14.3,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Brock Boeser"
+   }
+  },
+  "pts": 81,
+  "roster": {
+   "VAN_20262027": "RW",
+   "VAN_20252026": "R"
+  },
+  "statsPos": {
+   "VAN_20262027": "R"
+  },
+  "a": {
+   "team_id": 23,
+   "team": null,
+   "gp": 75,
+   "g": 22,
+   "a": 26,
+   "p": 48,
+   "shots": 166,
+   "sh": 13.3,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Brock Boeser"
+  },
+  "b": {
+   "team_id": 23,
+   "team": "VAN",
+   "gp": 40,
+   "g": 10,
+   "a": 23,
+   "p": 33,
+   "shots": 70,
+   "sh": 14.3,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Brock Boeser"
+  }
+ },
+ {
+  "id": "8482155",
+  "name": "Alex Laferriere",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 26,
+    "team": null,
+    "gp": 82,
+    "g": 21,
+    "a": 23,
+    "p": 44,
+    "shots": 209,
+    "sh": 10,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Alex Laferriere"
+   },
+   "20262027": {
+    "team_id": 26,
+    "team": "LAK",
+    "gp": 36,
+    "g": 15,
+    "a": 21,
+    "p": 36,
+    "shots": 118,
+    "sh": 12.7,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Alex Laferriere"
+   }
+  },
+  "pts": 80,
+  "roster": {
+   "LAK_20262027": "RW",
+   "LAK_20252026": "R"
+  },
+  "statsPos": {
+   "LAK_20262027": "R"
+  },
+  "a": {
+   "team_id": 26,
+   "team": null,
+   "gp": 82,
+   "g": 21,
+   "a": 23,
+   "p": 44,
+   "shots": 209,
+   "sh": 10,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Alex Laferriere"
+  },
+  "b": {
+   "team_id": 26,
+   "team": "LAK",
+   "gp": 36,
+   "g": 15,
+   "a": 21,
+   "p": 36,
+   "shots": 118,
+   "sh": 12.7,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Alex Laferriere"
+  }
+ },
+ {
+  "id": "8481604",
+  "name": "Pavel Dorofeyev",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 3,
+    "team": null,
+    "gp": 82,
+    "g": 37,
+    "a": 27,
+    "p": 64,
+    "shots": 230,
+    "sh": 16.1,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Pavel Dorofeyev"
+   },
+   "20262027": {
+    "team_id": 3,
+    "team": "NYR",
+    "gp": 24,
+    "g": 7,
+    "a": 7,
+    "p": 14,
+    "shots": 69,
+    "sh": 10.1,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Pavel Dorofeyev"
+   }
+  },
+  "pts": 78,
+  "roster": {
+   "NYR_20262027": "RW",
+   "VGK_20252026": "R"
+  },
+  "statsPos": {
+   "NYR_20262027": "R"
+  },
+  "a": {
+   "team_id": 3,
+   "team": null,
+   "gp": 82,
+   "g": 37,
+   "a": 27,
+   "p": 64,
+   "shots": 230,
+   "sh": 16.1,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Pavel Dorofeyev"
+  },
+  "b": {
+   "team_id": 3,
+   "team": "NYR",
+   "gp": 24,
+   "g": 7,
+   "a": 7,
+   "p": 14,
+   "shots": 69,
+   "sh": 10.1,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Pavel Dorofeyev"
+  }
+ },
+ {
+  "id": "8484387",
+  "name": "Matvei Michkov",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 4,
+    "team": null,
+    "gp": 81,
+    "g": 20,
+    "a": 31,
+    "p": 51,
+    "shots": 163,
+    "sh": 12.3,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Matvei Michkov"
+   },
+   "20262027": {
+    "team_id": 4,
+    "team": "PHI",
+    "gp": 36,
+    "g": 16,
+    "a": 11,
+    "p": 27,
+    "shots": 57,
+    "sh": 28.1,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Matvei Michkov"
+   }
+  },
+  "pts": 78,
+  "roster": {
+   "PHI_20262027": "RW",
+   "PHI_20252026": "R"
+  },
+  "statsPos": {
+   "PHI_20262027": "R"
+  },
+  "a": {
+   "team_id": 4,
+   "team": null,
+   "gp": 81,
+   "g": 20,
+   "a": 31,
+   "p": 51,
+   "shots": 163,
+   "sh": 12.3,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Matvei Michkov"
+  },
+  "b": {
+   "team_id": 4,
+   "team": "PHI",
+   "gp": 36,
+   "g": 16,
+   "a": 11,
+   "p": 27,
+   "shots": 57,
+   "sh": 28.1,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Matvei Michkov"
+  }
+ },
+ {
+  "id": "8482175",
+  "name": "JJ Peterka",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 6,
+    "team": null,
+    "gp": 82,
+    "g": 25,
+    "a": 22,
+    "p": 47,
+    "shots": 159,
+    "sh": 15.7,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "JJ Peterka"
+   },
+   "20262027": {
+    "team_id": 6,
+    "team": "BOS",
+    "gp": 38,
+    "g": 12,
+    "a": 17,
+    "p": 29,
+    "shots": 87,
+    "sh": 13.8,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "JJ Peterka"
+   }
+  },
+  "pts": 76,
+  "roster": {
+   "BOS_20262027": "RW",
+   "UTA_20252026": "R"
+  },
+  "statsPos": {
+   "BOS_20262027": "R"
+  },
+  "a": {
+   "team_id": 6,
+   "team": null,
+   "gp": 82,
+   "g": 25,
+   "a": 22,
+   "p": 47,
+   "shots": 159,
+   "sh": 15.7,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "JJ Peterka"
+  },
+  "b": {
+   "team_id": 6,
+   "team": "BOS",
+   "gp": 38,
+   "g": 12,
+   "a": 17,
+   "p": 29,
+   "shots": 87,
+   "sh": 13.8,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "JJ Peterka"
+  }
+ },
+ {
+  "id": "8477511",
+  "name": "Anthony Mantha",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 1,
+    "team": null,
+    "gp": 81,
+    "g": 33,
+    "a": 31,
+    "p": 64,
+    "shots": 152,
+    "sh": 21.7,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Anthony Mantha"
+   },
+   "20262027": {
+    "team_id": 1,
+    "team": "NJD",
+    "gp": 24,
+    "g": 6,
+    "a": 5,
+    "p": 11,
+    "shots": 28,
+    "sh": 21.4,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Anthony Mantha"
+   }
+  },
+  "pts": 75,
+  "roster": {
+   "NJD_20262027": "RW",
+   "PIT_20252026": "R"
+  },
+  "statsPos": {
+   "NJD_20262027": "R"
+  },
+  "a": {
+   "team_id": 1,
+   "team": null,
+   "gp": 81,
+   "g": 33,
+   "a": 31,
+   "p": 64,
+   "shots": 152,
+   "sh": 21.7,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Anthony Mantha"
+  },
+  "b": {
+   "team_id": 1,
+   "team": "NJD",
+   "gp": 24,
+   "g": 6,
+   "a": 5,
+   "p": 11,
+   "shots": 28,
+   "sh": 21.4,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Anthony Mantha"
+  }
+ },
+ {
+  "id": "8476880",
+  "name": "Tom Wilson",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 15,
+    "team": null,
+    "gp": 72,
+    "g": 30,
+    "a": 32,
+    "p": 62,
+    "shots": 153,
+    "sh": 19.6,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Tom Wilson"
+   },
+   "20262027": {
+    "team_id": 15,
+    "team": "WSH",
+    "gp": 35,
+    "g": 5,
+    "a": 8,
+    "p": 13,
+    "shots": 54,
+    "sh": 9.3,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Tom Wilson"
+   }
+  },
+  "pts": 75,
+  "roster": {
+   "WSH_20262027": "RW",
+   "WSH_20252026": "R"
+  },
+  "statsPos": {
+   "WSH_20262027": "R"
+  },
+  "a": {
+   "team_id": 15,
+   "team": null,
+   "gp": 72,
+   "g": 30,
+   "a": 32,
+   "p": 62,
+   "shots": 153,
+   "sh": 19.6,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Tom Wilson"
+  },
+  "b": {
+   "team_id": 15,
+   "team": "WSH",
+   "gp": 35,
+   "g": 5,
+   "a": 8,
+   "p": 13,
+   "shots": 54,
+   "sh": 9.3,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Tom Wilson"
+  }
+ },
+ {
+  "id": "8484186",
+  "name": "Ryan Leonard",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 15,
+    "team": null,
+    "gp": 75,
+    "g": 20,
+    "a": 25,
+    "p": 45,
+    "shots": 153,
+    "sh": 13.1,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Ryan Leonard"
+   },
+   "20262027": {
+    "team_id": 15,
+    "team": "WSH",
+    "gp": 35,
+    "g": 14,
+    "a": 16,
+    "p": 30,
+    "shots": 98,
+    "sh": 14.3,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Ryan Leonard"
+   }
+  },
+  "pts": 75,
+  "roster": {
+   "WSH_20262027": "RW",
+   "WSH_20252026": "R"
+  },
+  "statsPos": {
+   "WSH_20262027": "R"
+  },
+  "a": {
+   "team_id": 15,
+   "team": null,
+   "gp": 75,
+   "g": 20,
+   "a": 25,
+   "p": 45,
+   "shots": 153,
+   "sh": 13.1,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Ryan Leonard"
+  },
+  "b": {
+   "team_id": 15,
+   "team": "WSH",
+   "gp": 35,
+   "g": 14,
+   "a": 16,
+   "p": 30,
+   "shots": 98,
+   "sh": 14.3,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Ryan Leonard"
+  }
+ },
+ {
+  "id": "8475810",
+  "name": "Bryan Rust",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 5,
+    "team": null,
+    "gp": 72,
+    "g": 29,
+    "a": 36,
+    "p": 65,
+    "shots": 183,
+    "sh": 15.8,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Bryan Rust"
+   },
+   "20262027": {
+    "team_id": 5,
+    "team": "PIT",
+    "gp": 19,
+    "g": 4,
+    "a": 5,
+    "p": 9,
+    "shots": 38,
+    "sh": 10.5,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Bryan Rust"
+   }
+  },
+  "pts": 74,
+  "roster": {
+   "PIT_20262027": "RW",
+   "PIT_20252026": "R"
+  },
+  "statsPos": {
+   "PIT_20262027": "R"
+  },
+  "a": {
+   "team_id": 5,
+   "team": null,
+   "gp": 72,
+   "g": 29,
+   "a": 36,
+   "p": 65,
+   "shots": 183,
+   "sh": 15.8,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Bryan Rust"
+  },
+  "b": {
+   "team_id": 5,
+   "team": "PIT",
+   "gp": 19,
+   "g": 4,
+   "a": 5,
+   "p": 9,
+   "shots": 38,
+   "sh": 10.5,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Bryan Rust"
+  }
+ },
+ {
+  "id": "8478414",
+  "name": "Timo Meier",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 1,
+    "team": null,
+    "gp": 77,
+    "g": 24,
+    "a": 20,
+    "p": 44,
+    "shots": 269,
+    "sh": 8.9,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Timo Meier"
+   },
+   "20262027": {
+    "team_id": 1,
+    "team": "NJD",
+    "gp": 39,
+    "g": 16,
+    "a": 13,
+    "p": 29,
+    "shots": 124,
+    "sh": 12.9,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Timo Meier"
+   }
+  },
+  "pts": 73,
+  "roster": {
+   "NJD_20262027": "RW",
+   "NJD_20252026": "R"
+  },
+  "statsPos": {
+   "NJD_20262027": "R"
+  },
+  "a": {
+   "team_id": 1,
+   "team": null,
+   "gp": 77,
+   "g": 24,
+   "a": 20,
+   "p": 44,
+   "shots": 269,
+   "sh": 8.9,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Timo Meier"
+  },
+  "b": {
+   "team_id": 1,
+   "team": "NJD",
+   "gp": 39,
+   "g": 16,
+   "a": 13,
+   "p": 29,
+   "shots": 124,
+   "sh": 12.9,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Timo Meier"
+  }
+ },
+ {
+  "id": "8477501",
+  "name": "Valeri Nichushkin",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 29,
+    "team": null,
+    "gp": 72,
+    "g": 17,
+    "a": 32,
+    "p": 49,
+    "shots": 160,
+    "sh": 10.6,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Valeri Nichushkin"
+   },
+   "20262027": {
+    "team_id": 29,
+    "team": "CBJ",
+    "gp": 37,
+    "g": 4,
+    "a": 19,
+    "p": 23,
+    "shots": 58,
+    "sh": 6.9,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Valeri Nichushkin"
+   }
+  },
+  "pts": 72,
+  "roster": {
+   "CBJ_20262027": "RW",
+   "COL_20252026": "R"
+  },
+  "statsPos": {
+   "CBJ_20262027": "R"
+  },
+  "a": {
+   "team_id": 29,
+   "team": null,
+   "gp": 72,
+   "g": 17,
+   "a": 32,
+   "p": 49,
+   "shots": 160,
+   "sh": 10.6,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Valeri Nichushkin"
+  },
+  "b": {
+   "team_id": 29,
+   "team": "CBJ",
+   "gp": 37,
+   "g": 4,
+   "a": 19,
+   "p": 23,
+   "shots": 58,
+   "sh": 6.9,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Valeri Nichushkin"
+  }
+ },
+ {
+  "id": "8482659",
+  "name": "Josh Doan",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 7,
+    "team": null,
+    "gp": 82,
+    "g": 25,
+    "a": 27,
+    "p": 52,
+    "shots": 170,
+    "sh": 14.7,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Josh Doan"
+   },
+   "20262027": {
+    "team_id": 7,
+    "team": "BUF",
+    "gp": 38,
+    "g": 10,
+    "a": 9,
+    "p": 19,
+    "shots": 85,
+    "sh": 11.8,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Josh Doan"
+   }
+  },
+  "pts": 71,
+  "roster": {
+   "BUF_20262027": "RW",
+   "BUF_20252026": "R"
+  },
+  "statsPos": {
+   "BUF_20262027": "R"
+  },
+  "a": {
+   "team_id": 7,
+   "team": null,
+   "gp": 82,
+   "g": 25,
+   "a": 27,
+   "p": 52,
+   "shots": 170,
+   "sh": 14.7,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Josh Doan"
+  },
+  "b": {
+   "team_id": 7,
+   "team": "BUF",
+   "gp": 38,
+   "g": 10,
+   "a": 9,
+   "p": 19,
+   "shots": 85,
+   "sh": 11.8,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Josh Doan"
+  }
+ },
+ {
+  "id": "8482679",
+  "name": "Matt Coronato",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 20,
+    "team": null,
+    "gp": 80,
+    "g": 18,
+    "a": 27,
+    "p": 45,
+    "shots": 197,
+    "sh": 9.1,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Matt Coronato"
+   },
+   "20262027": {
+    "team_id": 20,
+    "team": "CGY",
+    "gp": 39,
+    "g": 8,
+    "a": 16,
+    "p": 24,
+    "shots": 94,
+    "sh": 8.5,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Matt Coronato"
+   }
+  },
+  "pts": 69,
+  "roster": {
+   "CGY_20262027": "RW",
+   "CGY_20252026": "R"
+  },
+  "statsPos": {
+   "CGY_20262027": "R"
+  },
+  "a": {
+   "team_id": 20,
+   "team": null,
+   "gp": 80,
+   "g": 18,
+   "a": 27,
+   "p": 45,
+   "shots": 197,
+   "sh": 9.1,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Matt Coronato"
+  },
+  "b": {
+   "team_id": 20,
+   "team": "CGY",
+   "gp": 39,
+   "g": 8,
+   "a": 16,
+   "p": 24,
+   "shots": 94,
+   "sh": 8.5,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Matt Coronato"
+  }
+ },
+ {
+  "id": "8473512",
+  "name": "Claude Giroux",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 9,
+    "team": null,
+    "gp": 82,
+    "g": 14,
+    "a": 35,
+    "p": 49,
+    "shots": 138,
+    "sh": 10.1,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Claude Giroux"
+   },
+   "20262027": {
+    "team_id": 9,
+    "team": "OTT",
+    "gp": 38,
+    "g": 7,
+    "a": 13,
+    "p": 20,
+    "shots": 55,
+    "sh": 12.7,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Claude Giroux"
+   }
+  },
+  "pts": 69,
+  "roster": {
+   "OTT_20262027": "RW",
+   "OTT_20252026": "R"
+  },
+  "statsPos": {
+   "OTT_20262027": "R"
+  },
+  "a": {
+   "team_id": 9,
+   "team": null,
+   "gp": 82,
+   "g": 14,
+   "a": 35,
+   "p": 49,
+   "shots": 138,
+   "sh": 10.1,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Claude Giroux"
+  },
+  "b": {
+   "team_id": 9,
+   "team": "OTT",
+   "gp": 38,
+   "g": 7,
+   "a": 13,
+   "p": 20,
+   "shots": 55,
+   "sh": 12.7,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Claude Giroux"
+  }
+ },
+ {
+  "id": "8477015",
+  "name": "Connor Brown",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 1,
+    "team": null,
+    "gp": 75,
+    "g": 18,
+    "a": 25,
+    "p": 43,
+    "shots": 116,
+    "sh": 15.5,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Connor Brown"
+   },
+   "20262027": {
+    "team_id": 1,
+    "team": "NJD",
+    "gp": 31,
+    "g": 14,
+    "a": 11,
+    "p": 25,
+    "shots": 60,
+    "sh": 23.3,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Connor Brown"
+   }
+  },
+  "pts": 68,
+  "roster": {
+   "NJD_20262027": "RW",
+   "NJD_20252026": "R"
+  },
+  "statsPos": {
+   "NJD_20262027": "R"
+  },
+  "a": {
+   "team_id": 1,
+   "team": null,
+   "gp": 75,
+   "g": 18,
+   "a": 25,
+   "p": 43,
+   "shots": 116,
+   "sh": 15.5,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Connor Brown"
+  },
+  "b": {
+   "team_id": 1,
+   "team": "NJD",
+   "gp": 31,
+   "g": 14,
+   "a": 11,
+   "p": 25,
+   "shots": 60,
+   "sh": 23.3,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Connor Brown"
+  }
+ },
+ {
+  "id": "8481721",
+  "name": "Arseny Gritsyuk",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 1,
+    "team": null,
+    "gp": 66,
+    "g": 13,
+    "a": 18,
+    "p": 31,
+    "shots": 149,
+    "sh": 8.7,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Arseny Gritsyuk"
+   },
+   "20262027": {
+    "team_id": 1,
+    "team": "NJD",
+    "gp": 39,
+    "g": 16,
+    "a": 20,
+    "p": 36,
+    "shots": 95,
+    "sh": 16.8,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Arseny Gritsyuk"
+   }
+  },
+  "pts": 67,
+  "roster": {
+   "NJD_20262027": "RW",
+   "NJD_20252026": "R"
+  },
+  "statsPos": {
+   "NJD_20262027": "R"
+  },
+  "a": {
+   "team_id": 1,
+   "team": null,
+   "gp": 66,
+   "g": 13,
+   "a": 18,
+   "p": 31,
+   "shots": 149,
+   "sh": 8.7,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Arseny Gritsyuk"
+  },
+  "b": {
+   "team_id": 1,
+   "team": "NJD",
+   "gp": 39,
+   "g": 16,
+   "a": 20,
+   "p": 36,
+   "shots": 95,
+   "sh": 16.8,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Arseny Gritsyuk"
+  }
+ },
+ {
+  "id": "8481601",
+  "name": "Simon Holmstrom",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 2,
+    "team": null,
+    "gp": 79,
+    "g": 19,
+    "a": 22,
+    "p": 41,
+    "shots": 100,
+    "sh": 19,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Simon Holmstrom"
+   },
+   "20262027": {
+    "team_id": 2,
+    "team": "NYI",
+    "gp": 38,
+    "g": 13,
+    "a": 13,
+    "p": 26,
+    "shots": 70,
+    "sh": 18.6,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Simon Holmstrom"
+   }
+  },
+  "pts": 67,
+  "roster": {
+   "NYI_20262027": "RW",
+   "NYI_20252026": "R"
+  },
+  "statsPos": {
+   "NYI_20262027": "R"
+  },
+  "a": {
+   "team_id": 2,
+   "team": null,
+   "gp": 79,
+   "g": 19,
+   "a": 22,
+   "p": 41,
+   "shots": 100,
+   "sh": 19,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Simon Holmstrom"
+  },
+  "b": {
+   "team_id": 2,
+   "team": "NYI",
+   "gp": 38,
+   "g": 13,
+   "a": 13,
+   "p": 26,
+   "shots": 70,
+   "sh": 18.6,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Simon Holmstrom"
+  }
+ },
+ {
+  "id": "8476483",
+  "name": "Rickard Rakell",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 5,
+    "team": null,
+    "gp": 60,
+    "g": 24,
+    "a": 24,
+    "p": 48,
+    "shots": 166,
+    "sh": 14.5,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Rickard Rakell"
+   },
+   "20262027": {
+    "team_id": 5,
+    "team": "PIT",
+    "gp": 34,
+    "g": 11,
+    "a": 8,
+    "p": 19,
+    "shots": 79,
+    "sh": 13.9,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Rickard Rakell"
+   }
+  },
+  "pts": 67,
+  "roster": {
+   "PIT_20262027": "RW",
+   "PIT_20252026": "R"
+  },
+  "statsPos": {
+   "PIT_20262027": "R"
+  },
+  "a": {
+   "team_id": 5,
+   "team": null,
+   "gp": 60,
+   "g": 24,
+   "a": 24,
+   "p": 48,
+   "shots": 166,
+   "sh": 14.5,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Rickard Rakell"
+  },
+  "b": {
+   "team_id": 5,
+   "team": "PIT",
+   "gp": 34,
+   "g": 11,
+   "a": 8,
+   "p": 19,
+   "shots": 79,
+   "sh": 13.9,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Rickard Rakell"
+  }
+ },
+ {
+  "id": "8481617",
+  "name": "Vasily Podkolzin",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 22,
+    "team": null,
+    "gp": 82,
+    "g": 19,
+    "a": 18,
+    "p": 37,
+    "shots": 139,
+    "sh": 13.7,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Vasily Podkolzin"
+   },
+   "20262027": {
+    "team_id": 22,
+    "team": "EDM",
+    "gp": 39,
+    "g": 17,
+    "a": 12,
+    "p": 29,
+    "shots": 78,
+    "sh": 21.8,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Vasily Podkolzin"
+   }
+  },
+  "pts": 66,
+  "roster": {
+   "EDM_20262027": "RW",
+   "EDM_20252026": "R"
+  },
+  "statsPos": {
+   "EDM_20262027": "R"
+  },
+  "a": {
+   "team_id": 22,
+   "team": null,
+   "gp": 82,
+   "g": 19,
+   "a": 18,
+   "p": 37,
+   "shots": 139,
+   "sh": 13.7,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Vasily Podkolzin"
+  },
+  "b": {
+   "team_id": 22,
+   "team": "EDM",
+   "gp": 39,
+   "g": 17,
+   "a": 12,
+   "p": 29,
+   "shots": 78,
+   "sh": 21.8,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Vasily Podkolzin"
+  }
+ },
+ {
+  "id": "8481554",
+  "name": "Kaapo Kakko",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 55,
+    "team": null,
+    "gp": 65,
+    "g": 13,
+    "a": 27,
+    "p": 40,
+    "shots": 78,
+    "sh": 16.7,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Kaapo Kakko"
+   },
+   "20262027": {
+    "team_id": 55,
+    "team": "SEA",
+    "gp": 36,
+    "g": 8,
+    "a": 18,
+    "p": 26,
+    "shots": 43,
+    "sh": 18.6,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Kaapo Kakko"
+   }
+  },
+  "pts": 66,
+  "roster": {
+   "SEA_20262027": "RW",
+   "SEA_20252026": "R"
+  },
+  "statsPos": {
+   "SEA_20262027": "R"
+  },
+  "a": {
+   "team_id": 55,
+   "team": null,
+   "gp": 65,
+   "g": 13,
+   "a": 27,
+   "p": 40,
+   "shots": 78,
+   "sh": 16.7,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Kaapo Kakko"
+  },
+  "b": {
+   "team_id": 55,
+   "team": "SEA",
+   "gp": 36,
+   "g": 8,
+   "a": 18,
+   "p": 26,
+   "shots": 43,
+   "sh": 18.6,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Kaapo Kakko"
+  }
+ },
+ {
+  "id": "8475692",
+  "name": "Mats Zuccarello",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 26,
+    "team": null,
+    "gp": 59,
+    "g": 15,
+    "a": 39,
+    "p": 54,
+    "shots": 122,
+    "sh": 12.3,
+    "pos_code": "C",
+    "stat_pos": "C",
+    "roster_pos": "RW",
+    "name": "Mats Zuccarello"
+   },
+   "20262027": {
+    "team_id": 26,
+    "team": "LAK",
+    "gp": 27,
+    "g": 6,
+    "a": 5,
+    "p": 11,
+    "shots": 35,
+    "sh": 17.1,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Mats Zuccarello"
+   }
+  },
+  "pts": 65,
+  "roster": {
+   "LAK_20262027": "RW",
+   "MIN_20252026": "R"
+  },
+  "statsPos": {
+   "LAK_20262027": "R"
+  },
+  "a": {
+   "team_id": 26,
+   "team": null,
+   "gp": 59,
+   "g": 15,
+   "a": 39,
+   "p": 54,
+   "shots": 122,
+   "sh": 12.3,
+   "pos_code": "C",
+   "stat_pos": "C",
+   "roster_pos": "RW",
+   "name": "Mats Zuccarello"
+  },
+  "b": {
+   "team_id": 26,
+   "team": "LAK",
+   "gp": 27,
+   "g": 6,
+   "a": 5,
+   "p": 11,
+   "shots": 35,
+   "sh": 17.1,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Mats Zuccarello"
+  }
+ },
+ {
+  "id": "8482124",
+  "name": "Quinton Byfield",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 26,
+    "team": null,
+    "gp": 79,
+    "g": 24,
+    "a": 25,
+    "p": 49,
+    "shots": 180,
+    "sh": 13.3,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Quinton Byfield"
+   },
+   "20262027": {
+    "team_id": 26,
+    "team": "LAK",
+    "gp": 32,
+    "g": 10,
+    "a": 6,
+    "p": 16,
+    "shots": 75,
+    "sh": 13.3,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Quinton Byfield"
+   }
+  },
+  "pts": 65,
+  "roster": {
+   "LAK_20262027": "RW",
+   "LAK_20252026": "R"
+  },
+  "statsPos": {
+   "LAK_20262027": "R"
+  },
+  "a": {
+   "team_id": 26,
+   "team": null,
+   "gp": 79,
+   "g": 24,
+   "a": 25,
+   "p": 49,
+   "shots": 180,
+   "sh": 13.3,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Quinton Byfield"
+  },
+  "b": {
+   "team_id": 26,
+   "team": "LAK",
+   "gp": 32,
+   "g": 10,
+   "a": 6,
+   "p": 16,
+   "shots": 75,
+   "sh": 13.3,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Quinton Byfield"
+  }
+ },
+ {
+  "id": "8484984",
+  "name": "Ivan Demidov",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 8,
+    "team": null,
+    "gp": 82,
+    "g": 19,
+    "a": 43,
+    "p": 62,
+    "shots": 127,
+    "sh": 15,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Ivan Demidov"
+   },
+   "20262027": {
+    "team_id": 8,
+    "team": "MTL",
+    "gp": 5,
+    "g": 1,
+    "a": 1,
+    "p": 2,
+    "shots": 12,
+    "sh": 8.3,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Ivan Demidov"
+   }
+  },
+  "pts": 64,
+  "roster": {
+   "MTL_20262027": "RW",
+   "MTL_20252026": "R"
+  },
+  "statsPos": {
+   "MTL_20262027": "R"
+  },
+  "a": {
+   "team_id": 8,
+   "team": null,
+   "gp": 82,
+   "g": 19,
+   "a": 43,
+   "p": 62,
+   "shots": 127,
+   "sh": 15,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Ivan Demidov"
+  },
+  "b": {
+   "team_id": 8,
+   "team": "MTL",
+   "gp": 5,
+   "g": 1,
+   "a": 1,
+   "p": 2,
+   "shots": 12,
+   "sh": 8.3,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Ivan Demidov"
+  }
+ },
+ {
+  "id": "8480015",
+  "name": "Owen Tippett",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 4,
+    "team": null,
+    "gp": 81,
+    "g": 28,
+    "a": 23,
+    "p": 51,
+    "shots": 220,
+    "sh": 12.7,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Owen Tippett"
+   },
+   "20262027": {
+    "team_id": 4,
+    "team": "PHI",
+    "gp": 29,
+    "g": 7,
+    "a": 5,
+    "p": 12,
+    "shots": 68,
+    "sh": 10.3,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Owen Tippett"
+   }
+  },
+  "pts": 63,
+  "roster": {
+   "PHI_20262027": "RW",
+   "PHI_20252026": "R"
+  },
+  "statsPos": {
+   "PHI_20262027": "R"
+  },
+  "a": {
+   "team_id": 4,
+   "team": null,
+   "gp": 81,
+   "g": 28,
+   "a": 23,
+   "p": 51,
+   "shots": 220,
+   "sh": 12.7,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Owen Tippett"
+  },
+  "b": {
+   "team_id": 4,
+   "team": "PHI",
+   "gp": 29,
+   "g": 7,
+   "a": 5,
+   "p": 12,
+   "shots": 68,
+   "sh": 10.3,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Owen Tippett"
+  }
+ },
+ {
+  "id": "8479385",
+  "name": "Jordan Kyrou",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 15,
+    "team": null,
+    "gp": 72,
+    "g": 18,
+    "a": 28,
+    "p": 46,
+    "shots": 173,
+    "sh": 10.4,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Jordan Kyrou"
+   },
+   "20262027": {
+    "team_id": 15,
+    "team": "WSH",
+    "gp": 24,
+    "g": 6,
+    "a": 10,
+    "p": 16,
+    "shots": 38,
+    "sh": 15.8,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Jordan Kyrou"
+   }
+  },
+  "pts": 62,
+  "roster": {
+   "WSH_20262027": "RW",
+   "STL_20252026": "R"
+  },
+  "statsPos": {
+   "WSH_20262027": "R"
+  },
+  "a": {
+   "team_id": 15,
+   "team": null,
+   "gp": 72,
+   "g": 18,
+   "a": 28,
+   "p": 46,
+   "shots": 173,
+   "sh": 10.4,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Jordan Kyrou"
+  },
+  "b": {
+   "team_id": 15,
+   "team": "WSH",
+   "gp": 24,
+   "g": 6,
+   "a": 10,
+   "p": 16,
+   "shots": 38,
+   "sh": 15.8,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Jordan Kyrou"
+  }
+ },
+ {
+  "id": "8478873",
+  "name": "Troy Terry",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 24,
+    "team": null,
+    "gp": 61,
+    "g": 19,
+    "a": 38,
+    "p": 57,
+    "shots": 161,
+    "sh": 11.8,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Troy Terry"
+   },
+   "20262027": {
+    "team_id": 24,
+    "team": "ANA",
+    "gp": 14,
+    "g": 1,
+    "a": 3,
+    "p": 4,
+    "shots": 19,
+    "sh": 5.3,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Troy Terry"
+   }
+  },
+  "pts": 61,
+  "roster": {
+   "ANA_20262027": "RW",
+   "ANA_20252026": "R"
+  },
+  "statsPos": {
+   "ANA_20262027": "R"
+  },
+  "a": {
+   "team_id": 24,
+   "team": null,
+   "gp": 61,
+   "g": 19,
+   "a": 38,
+   "p": 57,
+   "shots": 161,
+   "sh": 11.8,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Troy Terry"
+  },
+  "b": {
+   "team_id": 24,
+   "team": "ANA",
+   "gp": 14,
+   "g": 1,
+   "a": 3,
+   "p": 4,
+   "shots": 19,
+   "sh": 5.3,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Troy Terry"
+  }
+ },
+ {
+  "id": "8477451",
+  "name": "Ryan Hartman",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 30,
+    "team": null,
+    "gp": 76,
+    "g": 23,
+    "a": 20,
+    "p": 43,
+    "shots": 167,
+    "sh": 13.8,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Ryan Hartman"
+   },
+   "20262027": {
+    "team_id": 30,
+    "team": "MIN",
+    "gp": 40,
+    "g": 7,
+    "a": 11,
+    "p": 18,
+    "shots": 68,
+    "sh": 10.3,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Ryan Hartman"
+   }
+  },
+  "pts": 61,
+  "roster": {
+   "MIN_20262027": "RW",
+   "MIN_20252026": "R"
+  },
+  "statsPos": {
+   "MIN_20262027": "R"
+  },
+  "a": {
+   "team_id": 30,
+   "team": null,
+   "gp": 76,
+   "g": 23,
+   "a": 20,
+   "p": 43,
+   "shots": 167,
+   "sh": 13.8,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Ryan Hartman"
+  },
+  "b": {
+   "team_id": 30,
+   "team": "MIN",
+   "gp": 40,
+   "g": 7,
+   "a": 11,
+   "p": 18,
+   "shots": 68,
+   "sh": 10.3,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Ryan Hartman"
+  }
+ },
+ {
+  "id": "8478020",
+  "name": "Michael Amadio",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 9,
+    "team": null,
+    "gp": 81,
+    "g": 15,
+    "a": 20,
+    "p": 35,
+    "shots": 96,
+    "sh": 15.6,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Michael Amadio"
+   },
+   "20262027": {
+    "team_id": 9,
+    "team": "OTT",
+    "gp": 38,
+    "g": 13,
+    "a": 11,
+    "p": 24,
+    "shots": 49,
+    "sh": 26.5,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Michael Amadio"
+   }
+  },
+  "pts": 59,
+  "roster": {
+   "OTT_20262027": "RW",
+   "OTT_20252026": "R"
+  },
+  "statsPos": {
+   "OTT_20262027": "R"
+  },
+  "a": {
+   "team_id": 9,
+   "team": null,
+   "gp": 81,
+   "g": 15,
+   "a": 20,
+   "p": 35,
+   "shots": 96,
+   "sh": 15.6,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Michael Amadio"
+  },
+  "b": {
+   "team_id": 9,
+   "team": "OTT",
+   "gp": 38,
+   "g": 13,
+   "a": 11,
+   "p": 24,
+   "shots": 49,
+   "sh": 26.5,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Michael Amadio"
+  }
+ },
+ {
+  "id": "8484911",
+  "name": "Collin Graf",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 28,
+    "team": null,
+    "gp": 81,
+    "g": 21,
+    "a": 25,
+    "p": 46,
+    "shots": 118,
+    "sh": 17.8,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Collin Graf"
+   },
+   "20262027": {
+    "team_id": 28,
+    "team": "SJS",
+    "gp": 39,
+    "g": 3,
+    "a": 7,
+    "p": 10,
+    "shots": 42,
+    "sh": 7.1,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Collin Graf"
+   }
+  },
+  "pts": 56,
+  "roster": {
+   "SJS_20262027": "RW",
+   "SJS_20252026": "R"
+  },
+  "statsPos": {
+   "SJS_20262027": "R"
+  },
+  "a": {
+   "team_id": 28,
+   "team": null,
+   "gp": 81,
+   "g": 21,
+   "a": 25,
+   "p": 46,
+   "shots": 118,
+   "sh": 17.8,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Collin Graf"
+  },
+  "b": {
+   "team_id": 28,
+   "team": "SJS",
+   "gp": 39,
+   "g": 3,
+   "a": 7,
+   "p": 10,
+   "shots": 42,
+   "sh": 7.1,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Collin Graf"
+  }
+ },
+ {
+  "id": "8484158",
+  "name": "Easton Cowan",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 10,
+    "team": null,
+    "gp": 66,
+    "g": 11,
+    "a": 18,
+    "p": 29,
+    "shots": 92,
+    "sh": 12,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Easton Cowan"
+   },
+   "20262027": {
+    "team_id": 10,
+    "team": "TOR",
+    "gp": 40,
+    "g": 10,
+    "a": 13,
+    "p": 23,
+    "shots": 70,
+    "sh": 14.3,
+    "pos_code": "RW",
+    "name": "Easton Cowan"
+   }
+  },
+  "pts": 52,
+  "roster": {
+   "TOR_20262027": "RW"
+  },
+  "statsPos": {
+   "TOR_20262027": "RW"
+  },
+  "a": {
+   "team_id": 10,
+   "team": null,
+   "gp": 66,
+   "g": 11,
+   "a": 18,
+   "p": 29,
+   "shots": 92,
+   "sh": 12,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Easton Cowan"
+  },
+  "b": {
+   "team_id": 10,
+   "team": "TOR",
+   "gp": 40,
+   "g": 10,
+   "a": 13,
+   "p": 23,
+   "shots": 70,
+   "sh": 14.3,
+   "pos_code": "RW",
+   "name": "Easton Cowan"
+  }
+ },
+ {
+  "id": "8482713",
+  "name": "Mackie Samoskevich",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 55,
+    "team": null,
+    "gp": 77,
+    "g": 12,
+    "a": 20,
+    "p": 32,
+    "shots": 161,
+    "sh": 7.5,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Mackie Samoskevich"
+   },
+   "20262027": {
+    "team_id": 55,
+    "team": "SEA",
+    "gp": 28,
+    "g": 7,
+    "a": 12,
+    "p": 19,
+    "shots": 46,
+    "sh": 15.2,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Mackie Samoskevich"
+   }
+  },
+  "pts": 51,
+  "roster": {
+   "SEA_20262027": "RW",
+   "FLA_20252026": "R"
+  },
+  "statsPos": {
+   "SEA_20262027": "R"
+  },
+  "a": {
+   "team_id": 55,
+   "team": null,
+   "gp": 77,
+   "g": 12,
+   "a": 20,
+   "p": 32,
+   "shots": 161,
+   "sh": 7.5,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Mackie Samoskevich"
+  },
+  "b": {
+   "team_id": 55,
+   "team": "SEA",
+   "gp": 28,
+   "g": 7,
+   "a": 12,
+   "p": 19,
+   "shots": 46,
+   "sh": 15.2,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Mackie Samoskevich"
+  }
+ },
+ {
+  "id": "8481624",
+  "name": "Ilya Mikheyev",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 14,
+    "team": null,
+    "gp": 77,
+    "g": 18,
+    "a": 18,
+    "p": 36,
+    "shots": 123,
+    "sh": 14.6,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Ilya Mikheyev"
+   },
+   "20262027": {
+    "team_id": 14,
+    "team": "TBL",
+    "gp": 38,
+    "g": 7,
+    "a": 8,
+    "p": 15,
+    "shots": 58,
+    "sh": 12.1,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Ilya Mikheyev"
+   }
+  },
+  "pts": 51,
+  "roster": {
+   "TBL_20262027": "RW",
+   "CHI_20252026": "R"
+  },
+  "statsPos": {
+   "TBL_20262027": "R"
+  },
+  "a": {
+   "team_id": 14,
+   "team": null,
+   "gp": 77,
+   "g": 18,
+   "a": 18,
+   "p": 36,
+   "shots": 123,
+   "sh": 14.6,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Ilya Mikheyev"
+  },
+  "b": {
+   "team_id": 14,
+   "team": "TBL",
+   "gp": 38,
+   "g": 7,
+   "a": 8,
+   "p": 15,
+   "shots": 58,
+   "sh": 12.1,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Ilya Mikheyev"
+  }
+ },
+ {
+  "id": "8481553",
+  "name": "Bobby Brink",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 30,
+    "team": null,
+    "gp": 55,
+    "g": 13,
+    "a": 13,
+    "p": 26,
+    "shots": 90,
+    "sh": 14.4,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Bobby Brink"
+   },
+   "20262027": {
+    "team_id": 30,
+    "team": "MIN",
+    "gp": 40,
+    "g": 8,
+    "a": 13,
+    "p": 21,
+    "shots": 65,
+    "sh": 12.3,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Bobby Brink"
+   }
+  },
+  "pts": 47,
+  "roster": {
+   "MIN_20262027": "RW",
+   "MIN_20252026": "R"
+  },
+  "statsPos": {
+   "MIN_20262027": "R"
+  },
+  "a": {
+   "team_id": 30,
+   "team": null,
+   "gp": 55,
+   "g": 13,
+   "a": 13,
+   "p": 26,
+   "shots": 90,
+   "sh": 14.4,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Bobby Brink"
+  },
+  "b": {
+   "team_id": 30,
+   "team": "MIN",
+   "gp": 40,
+   "g": 8,
+   "a": 13,
+   "p": 21,
+   "shots": 65,
+   "sh": 12.3,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Bobby Brink"
+  }
+ },
+ {
+  "id": "8482737",
+  "name": "Zachary Bolduc",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 8,
+    "team": null,
+    "gp": 78,
+    "g": 12,
+    "a": 18,
+    "p": 30,
+    "shots": 101,
+    "sh": 11.9,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Zachary Bolduc"
+   },
+   "20262027": {
+    "team_id": 8,
+    "team": "MTL",
+    "gp": 32,
+    "g": 10,
+    "a": 3,
+    "p": 13,
+    "shots": 49,
+    "sh": 20.4,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Zachary Bolduc"
+   }
+  },
+  "pts": 43,
+  "roster": {
+   "MTL_20262027": "RW",
+   "MTL_20252026": "R"
+  },
+  "statsPos": {
+   "MTL_20262027": "R"
+  },
+  "a": {
+   "team_id": 8,
+   "team": null,
+   "gp": 78,
+   "g": 12,
+   "a": 18,
+   "p": 30,
+   "shots": 101,
+   "sh": 11.9,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Zachary Bolduc"
+  },
+  "b": {
+   "team_id": 8,
+   "team": "MTL",
+   "gp": 32,
+   "g": 10,
+   "a": 3,
+   "p": 13,
+   "shots": 49,
+   "sh": 20.4,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Zachary Bolduc"
+  }
+ },
+ {
+  "id": "8477416",
+  "name": "Oliver Bjorkstrand",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 3,
+    "team": null,
+    "gp": 80,
+    "g": 12,
+    "a": 20,
+    "p": 32,
+    "shots": 130,
+    "sh": 9.2,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Oliver Bjorkstrand"
+   },
+   "20262027": {
+    "team_id": 3,
+    "team": "NYR",
+    "gp": 22,
+    "g": 7,
+    "a": 4,
+    "p": 11,
+    "shots": 30,
+    "sh": 23.3,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Oliver Bjorkstrand"
+   }
+  },
+  "pts": 43,
+  "roster": {
+   "NYR_20262027": "RW",
+   "TBL_20252026": "R"
+  },
+  "statsPos": {
+   "NYR_20262027": "R"
+  },
+  "a": {
+   "team_id": 3,
+   "team": null,
+   "gp": 80,
+   "g": 12,
+   "a": 20,
+   "p": 32,
+   "shots": 130,
+   "sh": 9.2,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Oliver Bjorkstrand"
+  },
+  "b": {
+   "team_id": 3,
+   "team": "NYR",
+   "gp": 22,
+   "g": 7,
+   "a": 4,
+   "p": 11,
+   "shots": 30,
+   "sh": 23.3,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Oliver Bjorkstrand"
+  }
+ },
+ {
+  "id": "8482475",
+  "name": "Egor Chinakhov",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 5,
+    "team": null,
+    "gp": 43,
+    "g": 18,
+    "a": 18,
+    "p": 36,
+    "shots": 104,
+    "sh": 17.3,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Egor Chinakhov"
+   },
+   "20262027": {
+    "team_id": 5,
+    "team": "PIT",
+    "gp": 19,
+    "g": 3,
+    "a": 4,
+    "p": 7,
+    "shots": 38,
+    "sh": 7.9,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Egor Chinakhov"
+   }
+  },
+  "pts": 43,
+  "roster": {
+   "PIT_20262027": "RW",
+   "PIT_20252026": "R"
+  },
+  "statsPos": {
+   "PIT_20262027": "R"
+  },
+  "a": {
+   "team_id": 5,
+   "team": null,
+   "gp": 43,
+   "g": 18,
+   "a": 18,
+   "p": 36,
+   "shots": 104,
+   "sh": 17.3,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Egor Chinakhov"
+  },
+  "b": {
+   "team_id": 5,
+   "team": "PIT",
+   "gp": 19,
+   "g": 3,
+   "a": 4,
+   "p": 7,
+   "shots": 38,
+   "sh": 7.9,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Egor Chinakhov"
+  }
+ },
+ {
+  "id": "8484241",
+  "name": "Matthew Wood",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 18,
+    "team": null,
+    "gp": 71,
+    "g": 17,
+    "a": 13,
+    "p": 30,
+    "shots": 103,
+    "sh": 16.5,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Matthew Wood"
+   },
+   "20262027": {
+    "team_id": 55,
+    "team": "SEA",
+    "gp": 22,
+    "g": 6,
+    "a": 7,
+    "p": 13,
+    "shots": 30,
+    "sh": 20,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Matthew Wood"
+   }
+  },
+  "pts": 43,
+  "roster": {
+   "SEA_20262027": "RW",
+   "NSH_20252026": "R"
+  },
+  "statsPos": {
+   "SEA_20262027": "R"
+  },
+  "a": {
+   "team_id": 18,
+   "team": null,
+   "gp": 71,
+   "g": 17,
+   "a": 13,
+   "p": 30,
+   "shots": 103,
+   "sh": 16.5,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Matthew Wood"
+  },
+  "b": {
+   "team_id": 55,
+   "team": "SEA",
+   "gp": 22,
+   "g": 6,
+   "a": 7,
+   "p": 13,
+   "shots": 30,
+   "sh": 20,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Matthew Wood"
+  }
+ },
+ {
+  "id": "8484860",
+  "name": "Matvei Gridin",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 20,
+    "team": null,
+    "gp": 37,
+    "g": 6,
+    "a": 14,
+    "p": 20,
+    "shots": 70,
+    "sh": 8.6,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Matvei Gridin"
+   },
+   "20262027": {
+    "team_id": 20,
+    "team": "CGY",
+    "gp": 39,
+    "g": 8,
+    "a": 14,
+    "p": 22,
+    "shots": 78,
+    "sh": 10.3,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Matvei Gridin"
+   }
+  },
+  "pts": 42,
+  "roster": {
+   "CGY_20262027": "RW",
+   "CGY_20252026": "R"
+  },
+  "statsPos": {
+   "CGY_20262027": "R"
+  },
+  "a": {
+   "team_id": 20,
+   "team": null,
+   "gp": 37,
+   "g": 6,
+   "a": 14,
+   "p": 20,
+   "shots": 70,
+   "sh": 8.6,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Matvei Gridin"
+  },
+  "b": {
+   "team_id": 20,
+   "team": "CGY",
+   "gp": 39,
+   "g": 8,
+   "a": 14,
+   "p": 22,
+   "shots": 78,
+   "sh": 10.3,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Matvei Gridin"
+  }
+ },
+ {
+  "id": "8485702",
+  "name": "Max Shabanov",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 30,
+    "team": null,
+    "gp": 44,
+    "g": 5,
+    "a": 13,
+    "p": 18,
+    "shots": 56,
+    "sh": 8.9,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Maksim Shabanov"
+   },
+   "20262027": {
+    "team_id": 30,
+    "team": "MIN",
+    "gp": 38,
+    "g": 12,
+    "a": 11,
+    "p": 23,
+    "shots": 62,
+    "sh": 19.4,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Max Shabanov"
+   }
+  },
+  "pts": 41,
+  "roster": {
+   "MIN_20262027": "RW",
+   "NYI_20252026": "R"
+  },
+  "statsPos": {
+   "MIN_20262027": "R"
+  },
+  "a": {
+   "team_id": 30,
+   "team": null,
+   "gp": 44,
+   "g": 5,
+   "a": 13,
+   "p": 18,
+   "shots": 56,
+   "sh": 8.9,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Maksim Shabanov"
+  },
+  "b": {
+   "team_id": 30,
+   "team": "MIN",
+   "gp": 38,
+   "g": 12,
+   "a": 11,
+   "p": 23,
+   "shots": 62,
+   "sh": 19.4,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Max Shabanov"
+  }
+ },
+ {
+  "id": "8484210",
+  "name": "Gabe Perreault",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 3,
+    "team": null,
+    "gp": 49,
+    "g": 12,
+    "a": 15,
+    "p": 27,
+    "shots": 73,
+    "sh": 16.4,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Gabe Perreault"
+   },
+   "20262027": {
+    "team_id": 3,
+    "team": "NYR",
+    "gp": 26,
+    "g": 8,
+    "a": 6,
+    "p": 14,
+    "shots": 52,
+    "sh": 15.4,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Gabe Perreault"
+   }
+  },
+  "pts": 41,
+  "roster": {
+   "NYR_20262027": "RW",
+   "NYR_20252026": "R"
+  },
+  "statsPos": {
+   "NYR_20262027": "R"
+  },
+  "a": {
+   "team_id": 3,
+   "team": null,
+   "gp": 49,
+   "g": 12,
+   "a": 15,
+   "p": 27,
+   "shots": 73,
+   "sh": 16.4,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Gabe Perreault"
+  },
+  "b": {
+   "team_id": 3,
+   "team": "NYR",
+   "gp": 26,
+   "g": 8,
+   "a": 6,
+   "p": 14,
+   "shots": 52,
+   "sh": 15.4,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Gabe Perreault"
+  }
+ },
+ {
+  "id": "8483525",
+  "name": "Danila Yurov",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 30,
+    "team": null,
+    "gp": 73,
+    "g": 12,
+    "a": 15,
+    "p": 27,
+    "shots": 80,
+    "sh": 15,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Danila Yurov"
+   },
+   "20262027": {
+    "team_id": 30,
+    "team": "MIN",
+    "gp": 34,
+    "g": 9,
+    "a": 4,
+    "p": 13,
+    "shots": 59,
+    "sh": 15.3,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Danila Yurov"
+   }
+  },
+  "pts": 40,
+  "roster": {
+   "MIN_20262027": "RW",
+   "MIN_20252026": "R"
+  },
+  "statsPos": {
+   "MIN_20262027": "R"
+  },
+  "a": {
+   "team_id": 30,
+   "team": null,
+   "gp": 73,
+   "g": 12,
+   "a": 15,
+   "p": 27,
+   "shots": 80,
+   "sh": 15,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Danila Yurov"
+  },
+  "b": {
+   "team_id": 30,
+   "team": "MIN",
+   "gp": 34,
+   "g": 9,
+   "a": 4,
+   "p": 13,
+   "shots": 59,
+   "sh": 15.3,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Danila Yurov"
+  }
+ },
+ {
+  "id": "8483890",
+  "name": "Braeden Bowman",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 54,
+    "team": null,
+    "gp": 54,
+    "g": 8,
+    "a": 18,
+    "p": 26,
+    "shots": 75,
+    "sh": 10.7,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Braeden Bowman"
+   },
+   "20262027": {
+    "team_id": 54,
+    "team": "VGK",
+    "gp": 38,
+    "g": 6,
+    "a": 7,
+    "p": 13,
+    "shots": 39,
+    "sh": 15.4,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Braeden Bowman"
+   }
+  },
+  "pts": 39,
+  "roster": {
+   "VGK_20262027": "RW",
+   "VGK_20252026": "R"
+  },
+  "statsPos": {
+   "VGK_20262027": "R"
+  },
+  "a": {
+   "team_id": 54,
+   "team": null,
+   "gp": 54,
+   "g": 8,
+   "a": 18,
+   "p": 26,
+   "shots": 75,
+   "sh": 10.7,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Braeden Bowman"
+  },
+  "b": {
+   "team_id": 54,
+   "team": "VGK",
+   "gp": 38,
+   "g": 6,
+   "a": 7,
+   "p": 13,
+   "shots": 39,
+   "sh": 15.4,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Braeden Bowman"
+  }
+ },
+ {
+  "id": "8478463",
+  "name": "Anthony Beauvillier",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 15,
+    "team": null,
+    "gp": 82,
+    "g": 15,
+    "a": 13,
+    "p": 28,
+    "shots": 155,
+    "sh": 9.7,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Anthony Beauvillier"
+   },
+   "20262027": {
+    "team_id": 15,
+    "team": "WSH",
+    "gp": 34,
+    "g": 3,
+    "a": 7,
+    "p": 10,
+    "shots": 37,
+    "sh": 8.1,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Anthony Beauvillier"
+   }
+  },
+  "pts": 38,
+  "roster": {
+   "WSH_20262027": "RW",
+   "WSH_20252026": "R"
+  },
+  "statsPos": {
+   "WSH_20262027": "R"
+  },
+  "a": {
+   "team_id": 15,
+   "team": null,
+   "gp": 82,
+   "g": 15,
+   "a": 13,
+   "p": 28,
+   "shots": 155,
+   "sh": 9.7,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Anthony Beauvillier"
+  },
+  "b": {
+   "team_id": 15,
+   "team": "WSH",
+   "gp": 34,
+   "g": 3,
+   "a": 7,
+   "p": 10,
+   "shots": 37,
+   "sh": 8.1,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Anthony Beauvillier"
+  }
+ },
+ {
+  "id": "8476469",
+  "name": "Joel Armia",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 26,
+    "team": null,
+    "gp": 67,
+    "g": 13,
+    "a": 12,
+    "p": 25,
+    "shots": 92,
+    "sh": 14.1,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Joel Armia"
+   },
+   "20262027": {
+    "team_id": 26,
+    "team": "LAK",
+    "gp": 36,
+    "g": 5,
+    "a": 7,
+    "p": 12,
+    "shots": 50,
+    "sh": 10,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Joel Armia"
+   }
+  },
+  "pts": 37,
+  "roster": {
+   "LAK_20262027": "RW",
+   "LAK_20252026": "R"
+  },
+  "statsPos": {
+   "LAK_20262027": "R"
+  },
+  "a": {
+   "team_id": 26,
+   "team": null,
+   "gp": 67,
+   "g": 13,
+   "a": 12,
+   "p": 25,
+   "shots": 92,
+   "sh": 14.1,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Joel Armia"
+  },
+  "b": {
+   "team_id": 26,
+   "team": "LAK",
+   "gp": 36,
+   "g": 5,
+   "a": 7,
+   "p": 12,
+   "shots": 50,
+   "sh": 10,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Joel Armia"
+  }
+ },
+ {
+  "id": "8479977",
+  "name": "Kailer Yamamoto",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 68,
+    "team": null,
+    "gp": 59,
+    "g": 13,
+    "a": 10,
+    "p": 23,
+    "shots": 60,
+    "sh": 21.7,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Kailer Yamamoto"
+   },
+   "20262027": {
+    "team_id": 68,
+    "team": "UTA",
+    "gp": 29,
+    "g": 3,
+    "a": 11,
+    "p": 14,
+    "shots": 43,
+    "sh": 7,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Kailer Yamamoto"
+   }
+  },
+  "pts": 37,
+  "roster": {
+   "UTA_20262027": "RW",
+   "UTA_20252026": "R"
+  },
+  "statsPos": {
+   "UTA_20262027": "R"
+  },
+  "a": {
+   "team_id": 68,
+   "team": null,
+   "gp": 59,
+   "g": 13,
+   "a": 10,
+   "p": 23,
+   "shots": 60,
+   "sh": 21.7,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Kailer Yamamoto"
+  },
+  "b": {
+   "team_id": 68,
+   "team": "UTA",
+   "gp": 29,
+   "g": 3,
+   "a": 11,
+   "p": 14,
+   "shots": 43,
+   "sh": 7,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Kailer Yamamoto"
+  }
+ },
+ {
+  "id": "8477953",
+  "name": "Kasperi Kapanen",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 22,
+    "team": null,
+    "gp": 41,
+    "g": 8,
+    "a": 9,
+    "p": 17,
+    "shots": 65,
+    "sh": 12.3,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Kasperi Kapanen"
+   },
+   "20262027": {
+    "team_id": 22,
+    "team": "EDM",
+    "gp": 39,
+    "g": 8,
+    "a": 11,
+    "p": 19,
+    "shots": 59,
+    "sh": 13.6,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Kasperi Kapanen"
+   }
+  },
+  "pts": 36,
+  "roster": {
+   "EDM_20262027": "RW",
+   "EDM_20252026": "R"
+  },
+  "statsPos": {
+   "EDM_20262027": "R"
+  },
+  "a": {
+   "team_id": 22,
+   "team": null,
+   "gp": 41,
+   "g": 8,
+   "a": 9,
+   "p": 17,
+   "shots": 65,
+   "sh": 12.3,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Kasperi Kapanen"
+  },
+  "b": {
+   "team_id": 22,
+   "team": "EDM",
+   "gp": 39,
+   "g": 8,
+   "a": 11,
+   "p": 19,
+   "shots": 59,
+   "sh": 13.6,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Kasperi Kapanen"
+  }
+ },
+ {
+  "id": "8482159",
+  "name": "Tyson Foerster",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 4,
+    "team": null,
+    "gp": 29,
+    "g": 13,
+    "a": 4,
+    "p": 17,
+    "shots": 61,
+    "sh": 21.3,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Tyson Foerster"
+   },
+   "20262027": {
+    "team_id": 4,
+    "team": "PHI",
+    "gp": 38,
+    "g": 10,
+    "a": 9,
+    "p": 19,
+    "shots": 78,
+    "sh": 12.8,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Tyson Foerster"
+   }
+  },
+  "pts": 36,
+  "roster": {
+   "PHI_20262027": "RW",
+   "PHI_20252026": "R"
+  },
+  "statsPos": {
+   "PHI_20262027": "R"
+  },
+  "a": {
+   "team_id": 4,
+   "team": null,
+   "gp": 29,
+   "g": 13,
+   "a": 4,
+   "p": 17,
+   "shots": 61,
+   "sh": 21.3,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Tyson Foerster"
+  },
+  "b": {
+   "team_id": 4,
+   "team": "PHI",
+   "gp": 38,
+   "g": 10,
+   "a": 9,
+   "p": 19,
+   "shots": 78,
+   "sh": 12.8,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Tyson Foerster"
+  }
+ },
+ {
+  "id": "8476981",
+  "name": "Josh Anderson",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 8,
+    "team": null,
+    "gp": 72,
+    "g": 14,
+    "a": 9,
+    "p": 23,
+    "shots": 89,
+    "sh": 15.7,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Josh Anderson"
+   },
+   "20262027": {
+    "team_id": 8,
+    "team": "MTL",
+    "gp": 30,
+    "g": 8,
+    "a": 4,
+    "p": 12,
+    "shots": 54,
+    "sh": 14.8,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Josh Anderson"
+   }
+  },
+  "pts": 35,
+  "roster": {
+   "MTL_20262027": "RW",
+   "MTL_20252026": "R"
+  },
+  "statsPos": {
+   "MTL_20262027": "R"
+  },
+  "a": {
+   "team_id": 8,
+   "team": null,
+   "gp": 72,
+   "g": 14,
+   "a": 9,
+   "p": 23,
+   "shots": 89,
+   "sh": 15.7,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Josh Anderson"
+  },
+  "b": {
+   "team_id": 8,
+   "team": "MTL",
+   "gp": 30,
+   "g": 8,
+   "a": 4,
+   "p": 12,
+   "shots": 54,
+   "sh": 14.8,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Josh Anderson"
+  }
+ },
+ {
+  "id": "8480995",
+  "name": "Pontus Holmberg",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 14,
+    "team": null,
+    "gp": 70,
+    "g": 11,
+    "a": 11,
+    "p": 22,
+    "shots": 90,
+    "sh": 12.2,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Pontus Holmberg"
+   },
+   "20262027": {
+    "team_id": 14,
+    "team": "TBL",
+    "gp": 24,
+    "g": 6,
+    "a": 7,
+    "p": 13,
+    "shots": 40,
+    "sh": 15,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Pontus Holmberg"
+   }
+  },
+  "pts": 35,
+  "roster": {
+   "TBL_20262027": "RW",
+   "TBL_20252026": "R"
+  },
+  "statsPos": {
+   "TBL_20262027": "R"
+  },
+  "a": {
+   "team_id": 14,
+   "team": null,
+   "gp": 70,
+   "g": 11,
+   "a": 11,
+   "p": 22,
+   "shots": 90,
+   "sh": 12.2,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Pontus Holmberg"
+  },
+  "b": {
+   "team_id": 14,
+   "team": "TBL",
+   "gp": 24,
+   "g": 6,
+   "a": 7,
+   "p": 13,
+   "shots": 40,
+   "sh": 15,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Pontus Holmberg"
+  }
+ },
+ {
+  "id": "8479638",
+  "name": "Justin Brazeau",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 5,
+    "team": null,
+    "gp": 64,
+    "g": 17,
+    "a": 17,
+    "p": 34,
+    "shots": 104,
+    "sh": 16.3,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Justin Brazeau"
+   },
+   "20262027": {
+    "team_id": 22,
+    "team": "EDM",
+    "gp": 2,
+    "g": 0,
+    "a": 0,
+    "p": 0,
+    "shots": 1,
+    "sh": 0,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Justin Brazeau"
+   }
+  },
+  "pts": 34,
+  "roster": {
+   "EDM_20262027": "RW",
+   "PIT_20252026": "R"
+  },
+  "statsPos": {
+   "EDM_20262027": "R"
+  },
+  "a": {
+   "team_id": 5,
+   "team": null,
+   "gp": 64,
+   "g": 17,
+   "a": 17,
+   "p": 34,
+   "shots": 104,
+   "sh": 16.3,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Justin Brazeau"
+  },
+  "b": {
+   "team_id": 22,
+   "team": "EDM",
+   "gp": 2,
+   "g": 0,
+   "a": 0,
+   "p": 0,
+   "shots": 1,
+   "sh": 0,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Justin Brazeau"
+  }
+ },
+ {
+  "id": "8479671",
+  "name": "Mathieu Olivier",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 29,
+    "team": null,
+    "gp": 61,
+    "g": 15,
+    "a": 11,
+    "p": 26,
+    "shots": 93,
+    "sh": 16.1,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Mathieu Olivier"
+   },
+   "20262027": {
+    "team_id": 29,
+    "team": "CBJ",
+    "gp": 22,
+    "g": 3,
+    "a": 3,
+    "p": 6,
+    "shots": 35,
+    "sh": 8.6,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Mathieu Olivier"
+   }
+  },
+  "pts": 32,
+  "roster": {
+   "CBJ_20262027": "RW",
+   "CBJ_20252026": "R"
+  },
+  "statsPos": {
+   "CBJ_20262027": "R"
+  },
+  "a": {
+   "team_id": 29,
+   "team": null,
+   "gp": 61,
+   "g": 15,
+   "a": 11,
+   "p": 26,
+   "shots": 93,
+   "sh": 16.1,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Mathieu Olivier"
+  },
+  "b": {
+   "team_id": 29,
+   "team": "CBJ",
+   "gp": 22,
+   "g": 3,
+   "a": 3,
+   "p": 6,
+   "shots": 35,
+   "sh": 8.6,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Mathieu Olivier"
+  }
+ },
+ {
+  "id": "8470621",
+  "name": "Corey Perry",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 26,
+    "team": null,
+    "gp": 50,
+    "g": 11,
+    "a": 17,
+    "p": 28,
+    "shots": 87,
+    "sh": 12.6,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Corey Perry"
+   },
+   "20262027": {
+    "team_id": 26,
+    "team": "LAK",
+    "gp": 25,
+    "g": 3,
+    "a": 1,
+    "p": 4,
+    "shots": 32,
+    "sh": 9.4,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Corey Perry"
+   }
+  },
+  "pts": 32,
+  "roster": {
+   "LAK_20262027": "RW",
+   "TBL_20252026": "R"
+  },
+  "statsPos": {
+   "LAK_20262027": "R"
+  },
+  "a": {
+   "team_id": 26,
+   "team": null,
+   "gp": 50,
+   "g": 11,
+   "a": 17,
+   "p": 28,
+   "shots": 87,
+   "sh": 12.6,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Corey Perry"
+  },
+  "b": {
+   "team_id": 26,
+   "team": "LAK",
+   "gp": 25,
+   "g": 3,
+   "a": 1,
+   "p": 4,
+   "shots": 32,
+   "sh": 9.4,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Corey Perry"
+  }
+ },
+ {
+  "id": "8481013",
+  "name": "Jonatan Berggren",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 19,
+    "team": null,
+    "gp": 36,
+    "g": 6,
+    "a": 10,
+    "p": 16,
+    "shots": 38,
+    "sh": 15.8,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Jonatan Berggren"
+   },
+   "20262027": {
+    "team_id": 19,
+    "team": "STL",
+    "gp": 36,
+    "g": 6,
+    "a": 10,
+    "p": 16,
+    "shots": 51,
+    "sh": 11.8,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Jonatan Berggren"
+   }
+  },
+  "pts": 32,
+  "roster": {
+   "STL_20262027": "RW",
+   "STL_20252026": "R"
+  },
+  "statsPos": {
+   "STL_20262027": "R"
+  },
+  "a": {
+   "team_id": 19,
+   "team": null,
+   "gp": 36,
+   "g": 6,
+   "a": 10,
+   "p": 16,
+   "shots": 38,
+   "sh": 15.8,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Jonatan Berggren"
+  },
+  "b": {
+   "team_id": 19,
+   "team": "STL",
+   "gp": 36,
+   "g": 6,
+   "a": 10,
+   "p": 16,
+   "shots": 51,
+   "sh": 11.8,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Jonatan Berggren"
+  }
+ },
+ {
+  "id": "8478856",
+  "name": "Conor Garland",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 29,
+    "team": null,
+    "gp": 50,
+    "g": 7,
+    "a": 19,
+    "p": 26,
+    "shots": 103,
+    "sh": 6.8,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Conor Garland"
+   },
+   "20262027": {
+    "team_id": 29,
+    "team": "CBJ",
+    "gp": 23,
+    "g": 1,
+    "a": 4,
+    "p": 5,
+    "shots": 31,
+    "sh": 3.2,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Conor Garland"
+   }
+  },
+  "pts": 31,
+  "roster": {
+   "CBJ_20262027": "RW",
+   "CBJ_20252026": "R"
+  },
+  "statsPos": {
+   "CBJ_20262027": "R"
+  },
+  "a": {
+   "team_id": 29,
+   "team": null,
+   "gp": 50,
+   "g": 7,
+   "a": 19,
+   "p": 26,
+   "shots": 103,
+   "sh": 6.8,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Conor Garland"
+  },
+  "b": {
+   "team_id": 29,
+   "team": "CBJ",
+   "gp": 23,
+   "g": 1,
+   "a": 4,
+   "p": 5,
+   "shots": 31,
+   "sh": 3.2,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Conor Garland"
+  }
+ },
+ {
+  "id": "8483609",
+  "name": "Adam Klapka",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 20,
+    "team": null,
+    "gp": 79,
+    "g": 6,
+    "a": 12,
+    "p": 18,
+    "shots": 80,
+    "sh": 7.5,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Adam Klapka"
+   },
+   "20262027": {
+    "team_id": 20,
+    "team": "CGY",
+    "gp": 39,
+    "g": 4,
+    "a": 8,
+    "p": 12,
+    "shots": 65,
+    "sh": 6.2,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Adam Klapka"
+   }
+  },
+  "pts": 30,
+  "roster": {
+   "CGY_20262027": "RW",
+   "CGY_20252026": "R"
+  },
+  "statsPos": {
+   "CGY_20262027": "R"
+  },
+  "a": {
+   "team_id": 20,
+   "team": null,
+   "gp": 79,
+   "g": 6,
+   "a": 12,
+   "p": 18,
+   "shots": 80,
+   "sh": 7.5,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Adam Klapka"
+  },
+  "b": {
+   "team_id": 20,
+   "team": "CGY",
+   "gp": 39,
+   "g": 4,
+   "a": 8,
+   "p": 12,
+   "shots": 65,
+   "sh": 6.2,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Adam Klapka"
+  }
+ },
+ {
+  "id": "8478874",
+  "name": "Adam Gaudette",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 28,
+    "team": null,
+    "gp": 66,
+    "g": 17,
+    "a": 8,
+    "p": 25,
+    "shots": 96,
+    "sh": 17.7,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Adam Gaudette"
+   },
+   "20262027": {
+    "team_id": 28,
+    "team": "SJS",
+    "gp": 21,
+    "g": 3,
+    "a": 2,
+    "p": 5,
+    "shots": 20,
+    "sh": 15,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Adam Gaudette"
+   }
+  },
+  "pts": 30,
+  "roster": {
+   "SJS_20262027": "RW",
+   "SJS_20252026": "R"
+  },
+  "statsPos": {
+   "SJS_20262027": "R"
+  },
+  "a": {
+   "team_id": 28,
+   "team": null,
+   "gp": 66,
+   "g": 17,
+   "a": 8,
+   "p": 25,
+   "shots": 96,
+   "sh": 17.7,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Adam Gaudette"
+  },
+  "b": {
+   "team_id": 28,
+   "team": "SJS",
+   "gp": 21,
+   "g": 3,
+   "a": 2,
+   "p": 5,
+   "shots": 20,
+   "sh": 15,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Adam Gaudette"
+  }
+ },
+ {
+  "id": "8475848",
+  "name": "Brendan Gallagher",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 23,
+    "team": null,
+    "gp": 77,
+    "g": 7,
+    "a": 16,
+    "p": 23,
+    "shots": 121,
+    "sh": 5.8,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Brendan Gallagher"
+   },
+   "20262027": {
+    "team_id": 23,
+    "team": "VAN",
+    "gp": 26,
+    "g": 2,
+    "a": 4,
+    "p": 6,
+    "shots": 34,
+    "sh": 5.9,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Brendan Gallagher"
+   }
+  },
+  "pts": 29,
+  "roster": {
+   "VAN_20262027": "RW",
+   "MTL_20252026": "R"
+  },
+  "statsPos": {
+   "VAN_20262027": "R"
+  },
+  "a": {
+   "team_id": 23,
+   "team": null,
+   "gp": 77,
+   "g": 7,
+   "a": 16,
+   "p": 23,
+   "shots": 121,
+   "sh": 5.8,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Brendan Gallagher"
+  },
+  "b": {
+   "team_id": 23,
+   "team": "VAN",
+   "gp": 26,
+   "g": 2,
+   "a": 4,
+   "p": 6,
+   "shots": 34,
+   "sh": 5.9,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Brendan Gallagher"
+  }
+ },
+ {
+  "id": "8484164",
+  "name": "Dalibor Dvorsky",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 19,
+    "team": null,
+    "gp": 71,
+    "g": 12,
+    "a": 9,
+    "p": 21,
+    "shots": 93,
+    "sh": 12.9,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Dalibor Dvorsky"
+   },
+   "20262027": {
+    "team_id": 19,
+    "team": "STL",
+    "gp": 27,
+    "g": 6,
+    "a": 2,
+    "p": 8,
+    "shots": 38,
+    "sh": 15.8,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Dalibor Dvorsky"
+   }
+  },
+  "pts": 29,
+  "roster": {
+   "STL_20252026": "R"
+  },
+  "statsPos": {},
+  "a": {
+   "team_id": 19,
+   "team": null,
+   "gp": 71,
+   "g": 12,
+   "a": 9,
+   "p": 21,
+   "shots": 93,
+   "sh": 12.9,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Dalibor Dvorsky"
+  },
+  "b": {
+   "team_id": 19,
+   "team": "STL",
+   "gp": 27,
+   "g": 6,
+   "a": 2,
+   "p": 8,
+   "shots": 38,
+   "sh": 15.8,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Dalibor Dvorsky"
+  }
+ },
+ {
+  "id": "8478472",
+  "name": "Mathieu Joseph",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 22,
+    "team": null,
+    "gp": 39,
+    "g": 2,
+    "a": 9,
+    "p": 11,
+    "shots": 29,
+    "sh": 6.9,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Mathieu Joseph"
+   },
+   "20262027": {
+    "team_id": 22,
+    "team": "EDM",
+    "gp": 39,
+    "g": 7,
+    "a": 9,
+    "p": 16,
+    "shots": 32,
+    "sh": 21.9,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Mathieu Joseph"
+   }
+  },
+  "pts": 27,
+  "roster": {
+   "EDM_20262027": "RW",
+   "LAK_20252026": "R"
+  },
+  "statsPos": {
+   "EDM_20262027": "R"
+  },
+  "a": {
+   "team_id": 22,
+   "team": null,
+   "gp": 39,
+   "g": 2,
+   "a": 9,
+   "p": 11,
+   "shots": 29,
+   "sh": 6.9,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Mathieu Joseph"
+  },
+  "b": {
+   "team_id": 22,
+   "team": "EDM",
+   "gp": 39,
+   "g": 7,
+   "a": 9,
+   "p": 16,
+   "shots": 32,
+   "sh": 21.9,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Mathieu Joseph"
+  }
+ },
+ {
+  "id": "8483476",
+  "name": "Jonathan Lekkerimäki",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 23,
+    "team": null,
+    "gp": 13,
+    "g": 2,
+    "a": 1,
+    "p": 3,
+    "shots": 10,
+    "sh": 20,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Jonathan Lekkerimäki"
+   },
+   "20262027": {
+    "team_id": 23,
+    "team": "VAN",
+    "gp": 40,
+    "g": 11,
+    "a": 13,
+    "p": 24,
+    "shots": 67,
+    "sh": 16.4,
+    "pos_code": "RW",
+    "name": "Jonathan Lekkerimäki"
+   }
+  },
+  "pts": 27,
+  "roster": {
+   "VAN_20262027": "RW"
+  },
+  "statsPos": {
+   "VAN_20262027": "RW"
+  },
+  "a": {
+   "team_id": 23,
+   "team": null,
+   "gp": 13,
+   "g": 2,
+   "a": 1,
+   "p": 3,
+   "shots": 10,
+   "sh": 20,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Jonathan Lekkerimäki"
+  },
+  "b": {
+   "team_id": 23,
+   "team": "VAN",
+   "gp": 40,
+   "g": 11,
+   "a": 13,
+   "p": 24,
+   "shots": 67,
+   "sh": 16.4,
+   "pos_code": "RW",
+   "name": "Jonathan Lekkerimäki"
+  }
+ },
+ {
+  "id": "8483573",
+  "name": "Ethen Frank",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 15,
+    "team": null,
+    "gp": 62,
+    "g": 12,
+    "a": 12,
+    "p": 24,
+    "shots": 91,
+    "sh": 13.2,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Ethen Frank"
+   },
+   "20262027": {
+    "team_id": 15,
+    "team": "WSH",
+    "gp": 9,
+    "g": 2,
+    "a": 1,
+    "p": 3,
+    "shots": 15,
+    "sh": 13.3,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Ethen Frank"
+   }
+  },
+  "pts": 27,
+  "roster": {
+   "WSH_20262027": "RW",
+   "WSH_20252026": "R"
+  },
+  "statsPos": {
+   "WSH_20262027": "R"
+  },
+  "a": {
+   "team_id": 15,
+   "team": null,
+   "gp": 62,
+   "g": 12,
+   "a": 12,
+   "p": 24,
+   "shots": 91,
+   "sh": 13.2,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Ethen Frank"
+  },
+  "b": {
+   "team_id": 15,
+   "team": "WSH",
+   "gp": 9,
+   "g": 2,
+   "a": 1,
+   "p": 3,
+   "shots": 15,
+   "sh": 13.3,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Ethen Frank"
+  }
+ },
+ {
+  "id": "8484390",
+  "name": "Roman Kantserov",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": null,
+   "20262027": {
+    "team_id": 16,
+    "team": "CHI",
+    "gp": 36,
+    "g": 15,
+    "a": 10,
+    "p": 25,
+    "shots": 61,
+    "sh": 24.6,
+    "pos_code": "RW",
+    "name": "Roman Kantserov"
+   }
+  },
+  "missing": [
+   "20252026:[\"season_statistics_not_in_catalog\"]"
+  ],
+  "pts": 25,
+  "roster": {
+   "CHI_20262027": "RW"
+  },
+  "statsPos": {
+   "CHI_20262027": "RW"
+  },
+  "a": null,
+  "b": {
+   "team_id": 16,
+   "team": "CHI",
+   "gp": 36,
+   "g": 15,
+   "a": 10,
+   "p": 25,
+   "shots": 61,
+   "sh": 24.6,
+   "pos_code": "RW",
+   "name": "Roman Kantserov"
+  }
+ },
+ {
+  "id": "8486171",
+  "name": "T.J. Hughes",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": null,
+   "20262027": {
+    "team_id": 21,
+    "team": "COL",
+    "gp": 36,
+    "g": 6,
+    "a": 18,
+    "p": 24,
+    "shots": 79,
+    "sh": 7.6,
+    "pos_code": "RW",
+    "name": "T.J. Hughes"
+   }
+  },
+  "missing": [
+   "20252026:[\"season_statistics_not_in_catalog\"]"
+  ],
+  "pts": 24,
+  "roster": {
+   "COL_20262027": "RW"
+  },
+  "statsPos": {
+   "COL_20262027": "RW"
+  },
+  "a": null,
+  "b": {
+   "team_id": 21,
+   "team": "COL",
+   "gp": 36,
+   "g": 6,
+   "a": 18,
+   "p": 24,
+   "shots": 79,
+   "sh": 7.6,
+   "pos_code": "RW",
+   "name": "T.J. Hughes"
+  }
+ },
+ {
+  "id": "8485406",
+  "name": "Porter Martone",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 4,
+    "team": null,
+    "gp": 9,
+    "g": 4,
+    "a": 6,
+    "p": 10,
+    "shots": 32,
+    "sh": 12.5,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Porter Martone"
+   },
+   "20262027": {
+    "team_id": 4,
+    "team": "PHI",
+    "gp": 36,
+    "g": 4,
+    "a": 10,
+    "p": 14,
+    "shots": 53,
+    "sh": 7.5,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Porter Martone"
+   }
+  },
+  "pts": 24,
+  "roster": {
+   "PHI_20262027": "RW",
+   "PHI_20252026": "R"
+  },
+  "statsPos": {
+   "PHI_20262027": "R"
+  },
+  "a": {
+   "team_id": 4,
+   "team": null,
+   "gp": 9,
+   "g": 4,
+   "a": 6,
+   "p": 10,
+   "shots": 32,
+   "sh": 12.5,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Porter Martone"
+  },
+  "b": {
+   "team_id": 4,
+   "team": "PHI",
+   "gp": 36,
+   "g": 4,
+   "a": 10,
+   "p": 14,
+   "shots": 53,
+   "sh": 7.5,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Porter Martone"
+  }
+ },
+ {
+  "id": "8478434",
+  "name": "Keegan Kolesar",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 17,
+    "team": null,
+    "gp": 82,
+    "g": 6,
+    "a": 11,
+    "p": 17,
+    "shots": 67,
+    "sh": 9,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Keegan Kolesar"
+   },
+   "20262027": {
+    "team_id": 17,
+    "team": "DET",
+    "gp": 38,
+    "g": 3,
+    "a": 2,
+    "p": 5,
+    "shots": 19,
+    "sh": 15.8,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Keegan Kolesar"
+   }
+  },
+  "pts": 22,
+  "roster": {
+   "DET_20262027": "RW",
+   "VGK_20252026": "R"
+  },
+  "statsPos": {
+   "DET_20262027": "R"
+  },
+  "a": {
+   "team_id": 17,
+   "team": null,
+   "gp": 82,
+   "g": 6,
+   "a": 11,
+   "p": 17,
+   "shots": 67,
+   "sh": 9,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Keegan Kolesar"
+  },
+  "b": {
+   "team_id": 17,
+   "team": "DET",
+   "gp": 38,
+   "g": 3,
+   "a": 2,
+   "p": 5,
+   "shots": 19,
+   "sh": 15.8,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Keegan Kolesar"
+  }
+ },
+ {
+  "id": "8479390",
+  "name": "Taylor Raddysh",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 3,
+    "team": null,
+    "gp": 68,
+    "g": 9,
+    "a": 10,
+    "p": 19,
+    "shots": 53,
+    "sh": 17,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Taylor Raddysh"
+   },
+   "20262027": {
+    "team_id": 3,
+    "team": "NYR",
+    "gp": 19,
+    "g": 0,
+    "a": 3,
+    "p": 3,
+    "shots": 7,
+    "sh": 0,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Taylor Raddysh"
+   }
+  },
+  "pts": 22,
+  "roster": {
+   "NYR_20262027": "RW",
+   "NYR_20252026": "R"
+  },
+  "statsPos": {
+   "NYR_20262027": "R"
+  },
+  "a": {
+   "team_id": 3,
+   "team": null,
+   "gp": 68,
+   "g": 9,
+   "a": 10,
+   "p": 19,
+   "shots": 53,
+   "sh": 17,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Taylor Raddysh"
+  },
+  "b": {
+   "team_id": 3,
+   "team": "NYR",
+   "gp": 19,
+   "g": 0,
+   "a": 3,
+   "p": 3,
+   "shots": 7,
+   "sh": 0,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Taylor Raddysh"
+  }
+ },
+ {
+  "id": "8482758",
+  "name": "Ville Koivunen",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 5,
+    "team": null,
+    "gp": 39,
+    "g": 2,
+    "a": 5,
+    "p": 7,
+    "shots": 36,
+    "sh": 5.6,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Ville Koivunen"
+   },
+   "20262027": {
+    "team_id": 5,
+    "team": "PIT",
+    "gp": 33,
+    "g": 3,
+    "a": 12,
+    "p": 15,
+    "shots": 35,
+    "sh": 8.6,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Ville Koivunen"
+   }
+  },
+  "pts": 22,
+  "roster": {
+   "PIT_20262027": "RW",
+   "PIT_20252026": "R"
+  },
+  "statsPos": {
+   "PIT_20262027": "R"
+  },
+  "a": {
+   "team_id": 5,
+   "team": null,
+   "gp": 39,
+   "g": 2,
+   "a": 5,
+   "p": 7,
+   "shots": 36,
+   "sh": 5.6,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Ville Koivunen"
+  },
+  "b": {
+   "team_id": 5,
+   "team": "PIT",
+   "gp": 33,
+   "g": 3,
+   "a": 12,
+   "p": 15,
+   "shots": 35,
+   "sh": 8.6,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Ville Koivunen"
+  }
+ },
+ {
+  "id": "8475799",
+  "name": "Nino Niederreiter",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 52,
+    "team": null,
+    "gp": 61,
+    "g": 8,
+    "a": 11,
+    "p": 19,
+    "shots": 84,
+    "sh": 9.5,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Nino Niederreiter"
+   },
+   "20262027": {
+    "team_id": 18,
+    "team": "NSH",
+    "gp": 4,
+    "g": 1,
+    "a": 0,
+    "p": 1,
+    "shots": 7,
+    "sh": 14.3,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Nino Niederreiter"
+   }
+  },
+  "pts": 20,
+  "roster": {
+   "NSH_20262027": "RW",
+   "WPG_20252026": "R"
+  },
+  "statsPos": {
+   "NSH_20262027": "R"
+  },
+  "a": {
+   "team_id": 52,
+   "team": null,
+   "gp": 61,
+   "g": 8,
+   "a": 11,
+   "p": 19,
+   "shots": 84,
+   "sh": 9.5,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Nino Niederreiter"
+  },
+  "b": {
+   "team_id": 18,
+   "team": "NSH",
+   "gp": 4,
+   "g": 1,
+   "a": 0,
+   "p": 1,
+   "shots": 7,
+   "sh": 14.3,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Nino Niederreiter"
+  }
+ },
+ {
+  "id": "8482062",
+  "name": "Cole Smith",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 16,
+    "team": null,
+    "gp": 42,
+    "g": 6,
+    "a": 4,
+    "p": 10,
+    "shots": 51,
+    "sh": 11.8,
+    "pos_code": "L",
+    "stat_pos": "L",
+    "roster_pos": "RW",
+    "name": "Cole Smith"
+   },
+   "20262027": {
+    "team_id": 16,
+    "team": "CHI",
+    "gp": 36,
+    "g": 3,
+    "a": 6,
+    "p": 9,
+    "shots": 35,
+    "sh": 8.6,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Cole Smith"
+   }
+  },
+  "pts": 19,
+  "roster": {
+   "CHI_20262027": "RW",
+   "VGK_20252026": "R"
+  },
+  "statsPos": {
+   "CHI_20262027": "R"
+  },
+  "a": {
+   "team_id": 16,
+   "team": null,
+   "gp": 42,
+   "g": 6,
+   "a": 4,
+   "p": 10,
+   "shots": 51,
+   "sh": 11.8,
+   "pos_code": "L",
+   "stat_pos": "L",
+   "roster_pos": "RW",
+   "name": "Cole Smith"
+  },
+  "b": {
+   "team_id": 16,
+   "team": "CHI",
+   "gp": 36,
+   "g": 3,
+   "a": 6,
+   "p": 9,
+   "shots": 35,
+   "sh": 8.6,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Cole Smith"
+  }
+ },
+ {
+  "id": "8485388",
+  "name": "Victor Eklund",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 2,
+    "team": null,
+    "gp": 1,
+    "g": 0,
+    "a": 1,
+    "p": 1,
+    "shots": 2,
+    "sh": 0,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Victor Eklund"
+   },
+   "20262027": {
+    "team_id": 2,
+    "team": "NYI",
+    "gp": 38,
+    "g": 9,
+    "a": 9,
+    "p": 18,
+    "shots": 47,
+    "sh": 19.1,
+    "pos_code": "RW",
+    "name": "Victor Eklund"
+   }
+  },
+  "pts": 19,
+  "roster": {
+   "NYI_20262027": "RW"
+  },
+  "statsPos": {
+   "NYI_20262027": "RW"
+  },
+  "a": {
+   "team_id": 2,
+   "team": null,
+   "gp": 1,
+   "g": 0,
+   "a": 1,
+   "p": 1,
+   "shots": 2,
+   "sh": 0,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Victor Eklund"
+  },
+  "b": {
+   "team_id": 2,
+   "team": "NYI",
+   "gp": 38,
+   "g": 9,
+   "a": 9,
+   "p": 18,
+   "shots": 47,
+   "sh": 19.1,
+   "pos_code": "RW",
+   "name": "Victor Eklund"
+  }
+ },
+ {
+  "id": "8474141",
+  "name": "Patrick Kane",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": null,
+   "20262027": {
+    "team_id": 16,
+    "team": "CHI",
+    "gp": 22,
+    "g": 2,
+    "a": 16,
+    "p": 18,
+    "shots": 47,
+    "sh": 4.3,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Patrick Kane"
+   }
+  },
+  "missing": [
+   "20252026:[\"season_statistics_not_in_catalog\"]"
+  ],
+  "pts": 18,
+  "roster": {
+   "CHI_20262027": "RW",
+   "DET_20252026": "R"
+  },
+  "statsPos": {
+   "CHI_20262027": "R"
+  },
+  "a": null,
+  "b": {
+   "team_id": 16,
+   "team": "CHI",
+   "gp": 22,
+   "g": 2,
+   "a": 16,
+   "p": 18,
+   "shots": 47,
+   "sh": 4.3,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Patrick Kane"
+  }
+ },
+ {
+  "id": "8484938",
+  "name": "Arttu Hyry",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 25,
+    "team": null,
+    "gp": 20,
+    "g": 3,
+    "a": 2,
+    "p": 5,
+    "shots": 24,
+    "sh": 12.5,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Arttu Hyry"
+   },
+   "20262027": {
+    "team_id": 25,
+    "team": "DAL",
+    "gp": 36,
+    "g": 7,
+    "a": 6,
+    "p": 13,
+    "shots": 61,
+    "sh": 11.5,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Arttu Hyry"
+   }
+  },
+  "pts": 18,
+  "roster": {
+   "DAL_20262027": "RW",
+   "DAL_20252026": "R"
+  },
+  "statsPos": {
+   "DAL_20262027": "R"
+  },
+  "a": {
+   "team_id": 25,
+   "team": null,
+   "gp": 20,
+   "g": 3,
+   "a": 2,
+   "p": 5,
+   "shots": 24,
+   "sh": 12.5,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Arttu Hyry"
+  },
+  "b": {
+   "team_id": 25,
+   "team": "DAL",
+   "gp": 36,
+   "g": 7,
+   "a": 6,
+   "p": 13,
+   "shots": 61,
+   "sh": 11.5,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Arttu Hyry"
+  }
+ },
+ {
+  "id": "8480281",
+  "name": "Alexey Toropchenko",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 19,
+    "team": null,
+    "gp": 65,
+    "g": 4,
+    "a": 7,
+    "p": 11,
+    "shots": 68,
+    "sh": 5.9,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Alexey Toropchenko"
+   },
+   "20262027": {
+    "team_id": 19,
+    "team": "STL",
+    "gp": 29,
+    "g": 2,
+    "a": 5,
+    "p": 7,
+    "shots": 29,
+    "sh": 6.9,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Alexey Toropchenko"
+   }
+  },
+  "pts": 18,
+  "roster": {
+   "STL_20262027": "RW",
+   "STL_20252026": "R"
+  },
+  "statsPos": {
+   "STL_20262027": "R"
+  },
+  "a": {
+   "team_id": 19,
+   "team": null,
+   "gp": 65,
+   "g": 4,
+   "a": 7,
+   "p": 11,
+   "shots": 68,
+   "sh": 5.9,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Alexey Toropchenko"
+  },
+  "b": {
+   "team_id": 19,
+   "team": "STL",
+   "gp": 29,
+   "g": 2,
+   "a": 5,
+   "p": 7,
+   "shots": 29,
+   "sh": 6.9,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Alexey Toropchenko"
+  }
+ },
+ {
+  "id": "8478366",
+  "name": "Frank Vatrano",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 24,
+    "team": null,
+    "gp": 50,
+    "g": 5,
+    "a": 4,
+    "p": 9,
+    "shots": 79,
+    "sh": 6.3,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Frank Vatrano"
+   },
+   "20262027": {
+    "team_id": 24,
+    "team": "ANA",
+    "gp": 18,
+    "g": 3,
+    "a": 5,
+    "p": 8,
+    "shots": 18,
+    "sh": 16.7,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Frank Vatrano"
+   }
+  },
+  "pts": 17,
+  "roster": {
+   "ANA_20262027": "RW",
+   "ANA_20252026": "R"
+  },
+  "statsPos": {
+   "ANA_20262027": "R"
+  },
+  "a": {
+   "team_id": 24,
+   "team": null,
+   "gp": 50,
+   "g": 5,
+   "a": 4,
+   "p": 9,
+   "shots": 79,
+   "sh": 6.3,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Frank Vatrano"
+  },
+  "b": {
+   "team_id": 24,
+   "team": "ANA",
+   "gp": 18,
+   "g": 3,
+   "a": 5,
+   "p": 8,
+   "shots": 18,
+   "sh": 16.7,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Frank Vatrano"
+  }
+ },
+ {
+  "id": "8481538",
+  "name": "Judd Caulfield",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": null,
+   "20262027": {
+    "team_id": 24,
+    "team": "ANA",
+    "gp": 37,
+    "g": 8,
+    "a": 9,
+    "p": 17,
+    "shots": 48,
+    "sh": 16.7,
+    "pos_code": "RW",
+    "name": "Judd Caulfield"
+   }
+  },
+  "missing": [
+   "20252026:[\"season_statistics_not_in_catalog\"]"
+  ],
+  "pts": 17,
+  "roster": {
+   "ANA_20262027": "RW"
+  },
+  "statsPos": {
+   "ANA_20262027": "RW"
+  },
+  "a": null,
+  "b": {
+   "team_id": 24,
+   "team": "ANA",
+   "gp": 37,
+   "g": 8,
+   "a": 9,
+   "p": 17,
+   "shots": 48,
+   "sh": 16.7,
+   "pos_code": "RW",
+   "name": "Judd Caulfield"
+  }
+ },
+ {
+  "id": "8484794",
+  "name": "Michael Brandsegg-Nygård",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 17,
+    "team": null,
+    "gp": 14,
+    "g": 0,
+    "a": 1,
+    "p": 1,
+    "shots": 20,
+    "sh": 0,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Michael Brandsegg-Nygård"
+   },
+   "20262027": {
+    "team_id": 17,
+    "team": "DET",
+    "gp": 38,
+    "g": 6,
+    "a": 10,
+    "p": 16,
+    "shots": 66,
+    "sh": 9.1,
+    "pos_code": "RW",
+    "name": "Michael Brandsegg-Nygård"
+   }
+  },
+  "pts": 17,
+  "roster": {
+   "DET_20262027": "RW"
+  },
+  "statsPos": {
+   "DET_20262027": "RW"
+  },
+  "a": {
+   "team_id": 17,
+   "team": null,
+   "gp": 14,
+   "g": 0,
+   "a": 1,
+   "p": 1,
+   "shots": 20,
+   "sh": 0,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Michael Brandsegg-Nygård"
+  },
+  "b": {
+   "team_id": 17,
+   "team": "DET",
+   "gp": 38,
+   "g": 6,
+   "a": 10,
+   "p": 16,
+   "shots": 66,
+   "sh": 9.1,
+   "pos_code": "RW",
+   "name": "Michael Brandsegg-Nygård"
+  }
+ },
+ {
+  "id": "8483487",
+  "name": "Rutger McGroarty",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 5,
+    "team": null,
+    "gp": 24,
+    "g": 3,
+    "a": 3,
+    "p": 6,
+    "shots": 37,
+    "sh": 8.1,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Rutger McGroarty"
+   },
+   "20262027": {
+    "team_id": 5,
+    "team": "PIT",
+    "gp": 22,
+    "g": 6,
+    "a": 5,
+    "p": 11,
+    "shots": 28,
+    "sh": 21.4,
+    "pos_code": "RW",
+    "name": "Rutger McGroarty"
+   }
+  },
+  "pts": 17,
+  "roster": {
+   "PIT_20262027": "RW"
+  },
+  "statsPos": {
+   "PIT_20262027": "RW"
+  },
+  "a": {
+   "team_id": 5,
+   "team": null,
+   "gp": 24,
+   "g": 3,
+   "a": 3,
+   "p": 6,
+   "shots": 37,
+   "sh": 8.1,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Rutger McGroarty"
+  },
+  "b": {
+   "team_id": 5,
+   "team": "PIT",
+   "gp": 22,
+   "g": 6,
+   "a": 5,
+   "p": 11,
+   "shots": 28,
+   "sh": 21.4,
+   "pos_code": "RW",
+   "name": "Rutger McGroarty"
+  }
+ },
+ {
+  "id": "8483733",
+  "name": "Nikita Grebenkin",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 4,
+    "team": null,
+    "gp": 55,
+    "g": 4,
+    "a": 10,
+    "p": 14,
+    "shots": 32,
+    "sh": 12.5,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Nikita Grebenkin"
+   },
+   "20262027": null
+  },
+  "missing": [
+   "20262027:[\"season_statistics_not_in_catalog\"]"
+  ],
+  "pts": 14,
+  "roster": {
+   "PHI_20262027": "RW",
+   "PHI_20252026": "R"
+  },
+  "statsPos": {},
+  "a": {
+   "team_id": 4,
+   "team": null,
+   "gp": 55,
+   "g": 4,
+   "a": 10,
+   "p": 14,
+   "shots": 32,
+   "sh": 12.5,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Nikita Grebenkin"
+  },
+  "b": null
+ },
+ {
+  "id": "8483787",
+  "name": "Cole Knuble",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": null,
+   "20262027": {
+    "team_id": 4,
+    "team": "PHI",
+    "gp": 24,
+    "g": 7,
+    "a": 6,
+    "p": 13,
+    "shots": 30,
+    "sh": 23.3,
+    "pos_code": "RW",
+    "name": "Cole Knuble"
+   }
+  },
+  "missing": [
+   "20252026:[\"season_statistics_not_in_catalog\"]"
+  ],
+  "pts": 13,
+  "roster": {
+   "PHI_20262027": "RW"
+  },
+  "statsPos": {
+   "PHI_20262027": "RW"
+  },
+  "a": null,
+  "b": {
+   "team_id": 4,
+   "team": "PHI",
+   "gp": 24,
+   "g": 7,
+   "a": 6,
+   "p": 13,
+   "shots": 30,
+   "sh": 23.3,
+   "pos_code": "RW",
+   "name": "Cole Knuble"
+  }
+ },
+ {
+  "id": "8479336",
+  "name": "Carl Grundstrom",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 4,
+    "team": null,
+    "gp": 47,
+    "g": 9,
+    "a": 4,
+    "p": 13,
+    "shots": 56,
+    "sh": 16.1,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Carl Grundstrom"
+   },
+   "20262027": {
+    "team_id": 4,
+    "team": "PHI",
+    "gp": 5,
+    "g": 0,
+    "a": 0,
+    "p": 0,
+    "shots": 5,
+    "sh": 0,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Carl Grundstrom"
+   }
+  },
+  "pts": 13,
+  "roster": {
+   "PHI_20252026": "R"
+  },
+  "statsPos": {},
+  "a": {
+   "team_id": 4,
+   "team": null,
+   "gp": 47,
+   "g": 9,
+   "a": 4,
+   "p": 13,
+   "shots": 56,
+   "sh": 16.1,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Carl Grundstrom"
+  },
+  "b": {
+   "team_id": 4,
+   "team": "PHI",
+   "gp": 5,
+   "g": 0,
+   "a": 0,
+   "p": 0,
+   "shots": 5,
+   "sh": 0,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Carl Grundstrom"
+  }
+ },
+ {
+  "id": "8476474",
+  "name": "Stefan Noesen",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 1,
+    "team": null,
+    "gp": 38,
+    "g": 3,
+    "a": 4,
+    "p": 7,
+    "shots": 52,
+    "sh": 5.8,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Stefan Noesen"
+   },
+   "20262027": {
+    "team_id": 1,
+    "team": "NJD",
+    "gp": 19,
+    "g": 3,
+    "a": 2,
+    "p": 5,
+    "shots": 17,
+    "sh": 17.6,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Stefan Noesen"
+   }
+  },
+  "pts": 12,
+  "roster": {
+   "NJD_20262027": "RW",
+   "NJD_20252026": "R"
+  },
+  "statsPos": {
+   "NJD_20262027": "R"
+  },
+  "a": {
+   "team_id": 1,
+   "team": null,
+   "gp": 38,
+   "g": 3,
+   "a": 4,
+   "p": 7,
+   "shots": 52,
+   "sh": 5.8,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Stefan Noesen"
+  },
+  "b": {
+   "team_id": 1,
+   "team": "NJD",
+   "gp": 19,
+   "g": 3,
+   "a": 2,
+   "p": 5,
+   "shots": 17,
+   "sh": 17.6,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Stefan Noesen"
+  }
+ },
+ {
+  "id": "8482877",
+  "name": "Jaroslav Chmelar",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 3,
+    "team": null,
+    "gp": 28,
+    "g": 4,
+    "a": 2,
+    "p": 6,
+    "shots": 23,
+    "sh": 17.4,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Jaroslav Chmelar"
+   },
+   "20262027": {
+    "team_id": 3,
+    "team": "NYR",
+    "gp": 30,
+    "g": 2,
+    "a": 2,
+    "p": 4,
+    "shots": 28,
+    "sh": 7.1,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Jaroslav Chmelar"
+   }
+  },
+  "pts": 10,
+  "roster": {
+   "NYR_20262027": "RW",
+   "NYR_20252026": "R"
+  },
+  "statsPos": {
+   "NYR_20262027": "R"
+  },
+  "a": {
+   "team_id": 3,
+   "team": null,
+   "gp": 28,
+   "g": 4,
+   "a": 2,
+   "p": 6,
+   "shots": 23,
+   "sh": 17.4,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Jaroslav Chmelar"
+  },
+  "b": {
+   "team_id": 3,
+   "team": "NYR",
+   "gp": 30,
+   "g": 2,
+   "a": 2,
+   "p": 4,
+   "shots": 28,
+   "sh": 7.1,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Jaroslav Chmelar"
+  }
+ },
+ {
+  "id": "8482874",
+  "name": "Jacob Melanson",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 55,
+    "team": null,
+    "gp": 36,
+    "g": 2,
+    "a": 3,
+    "p": 5,
+    "shots": 33,
+    "sh": 6.1,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Jacob Melanson"
+   },
+   "20262027": {
+    "team_id": 55,
+    "team": "SEA",
+    "gp": 19,
+    "g": 2,
+    "a": 3,
+    "p": 5,
+    "shots": 27,
+    "sh": 7.4,
+    "pos_code": "RW",
+    "name": "Jacob Melanson"
+   }
+  },
+  "pts": 10,
+  "roster": {
+   "SEA_20262027": "RW"
+  },
+  "statsPos": {
+   "SEA_20262027": "RW"
+  },
+  "a": {
+   "team_id": 55,
+   "team": null,
+   "gp": 36,
+   "g": 2,
+   "a": 3,
+   "p": 5,
+   "shots": 33,
+   "sh": 6.1,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Jacob Melanson"
+  },
+  "b": {
+   "team_id": 55,
+   "team": "SEA",
+   "gp": 19,
+   "g": 2,
+   "a": 3,
+   "p": 5,
+   "shots": 27,
+   "sh": 7.4,
+   "pos_code": "RW",
+   "name": "Jacob Melanson"
+  }
+ },
+ {
+  "id": "8482125",
+  "name": "Alexander Holtz",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 54,
+    "team": null,
+    "gp": 28,
+    "g": 3,
+    "a": 6,
+    "p": 9,
+    "shots": 30,
+    "sh": 10,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Alexander Holtz"
+   },
+   "20262027": {
+    "team_id": 54,
+    "team": "VGK",
+    "gp": 3,
+    "g": 0,
+    "a": 1,
+    "p": 1,
+    "shots": 6,
+    "sh": 0,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Alexander Holtz"
+   }
+  },
+  "pts": 10,
+  "roster": {
+   "VGK_20252026": "R"
+  },
+  "statsPos": {},
+  "a": {
+   "team_id": 54,
+   "team": null,
+   "gp": 28,
+   "g": 3,
+   "a": 6,
+   "p": 9,
+   "shots": 30,
+   "sh": 10,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Alexander Holtz"
+  },
+  "b": {
+   "team_id": 54,
+   "team": "VGK",
+   "gp": 3,
+   "g": 0,
+   "a": 1,
+   "p": 1,
+   "shots": 6,
+   "sh": 0,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Alexander Holtz"
+  }
+ },
+ {
+  "id": "8482118",
+  "name": "Sam Colangelo",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 24,
+    "team": null,
+    "gp": 9,
+    "g": 1,
+    "a": 0,
+    "p": 1,
+    "shots": 7,
+    "sh": 14.3,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Sam Colangelo"
+   },
+   "20262027": {
+    "team_id": 24,
+    "team": "ANA",
+    "gp": 24,
+    "g": 2,
+    "a": 6,
+    "p": 8,
+    "shots": 33,
+    "sh": 6.1,
+    "pos_code": "RW",
+    "name": "Sam Colangelo"
+   }
+  },
+  "pts": 9,
+  "roster": {
+   "ANA_20262027": "RW"
+  },
+  "statsPos": {
+   "ANA_20262027": "RW"
+  },
+  "a": {
+   "team_id": 24,
+   "team": null,
+   "gp": 9,
+   "g": 1,
+   "a": 0,
+   "p": 1,
+   "shots": 7,
+   "sh": 14.3,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Sam Colangelo"
+  },
+  "b": {
+   "team_id": 24,
+   "team": "ANA",
+   "gp": 24,
+   "g": 2,
+   "a": 6,
+   "p": 8,
+   "shots": 33,
+   "sh": 6.1,
+   "pos_code": "RW",
+   "name": "Sam Colangelo"
+  }
+ },
+ {
+  "id": "8481577",
+  "name": "Philip Tomasino",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 9,
+    "team": null,
+    "gp": 9,
+    "g": 0,
+    "a": 1,
+    "p": 1,
+    "shots": 9,
+    "sh": 0,
+    "pos_code": "C",
+    "stat_pos": "C",
+    "roster_pos": "RW",
+    "name": "Philip Tomasino"
+   },
+   "20262027": {
+    "team_id": 9,
+    "team": "OTT",
+    "gp": 15,
+    "g": 4,
+    "a": 4,
+    "p": 8,
+    "shots": 17,
+    "sh": 23.5,
+    "pos_code": "RW",
+    "name": "Philip Tomasino"
+   }
+  },
+  "pts": 9,
+  "roster": {
+   "OTT_20262027": "RW"
+  },
+  "statsPos": {
+   "OTT_20262027": "RW"
+  },
+  "a": {
+   "team_id": 9,
+   "team": null,
+   "gp": 9,
+   "g": 0,
+   "a": 1,
+   "p": 1,
+   "shots": 9,
+   "sh": 0,
+   "pos_code": "C",
+   "stat_pos": "C",
+   "roster_pos": "RW",
+   "name": "Philip Tomasino"
+  },
+  "b": {
+   "team_id": 9,
+   "team": "OTT",
+   "gp": 15,
+   "g": 4,
+   "a": 4,
+   "p": 8,
+   "shots": 17,
+   "sh": 23.5,
+   "pos_code": "RW",
+   "name": "Philip Tomasino"
+  }
+ },
+ {
+  "id": "8484958",
+  "name": "Maxim Tsyplakov",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 20,
+    "team": null,
+    "gp": 27,
+    "g": 1,
+    "a": 1,
+    "p": 2,
+    "shots": 22,
+    "sh": 4.5,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Maxim Tsyplakov"
+   },
+   "20262027": {
+    "team_id": 20,
+    "team": "CGY",
+    "gp": 20,
+    "g": 2,
+    "a": 4,
+    "p": 6,
+    "shots": 20,
+    "sh": 10,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Maxim Tsyplakov"
+   }
+  },
+  "pts": 8,
+  "roster": {
+   "CGY_20262027": "RW",
+   "NJD_20252026": "R"
+  },
+  "statsPos": {
+   "CGY_20262027": "R"
+  },
+  "a": {
+   "team_id": 20,
+   "team": null,
+   "gp": 27,
+   "g": 1,
+   "a": 1,
+   "p": 2,
+   "shots": 22,
+   "sh": 4.5,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Maxim Tsyplakov"
+  },
+  "b": {
+   "team_id": 20,
+   "team": "CGY",
+   "gp": 20,
+   "g": 2,
+   "a": 4,
+   "p": 6,
+   "shots": 20,
+   "sh": 10,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Maxim Tsyplakov"
+  }
+ },
+ {
+  "id": "8481186",
+  "name": "Logan O'Connor",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 21,
+    "team": null,
+    "gp": 13,
+    "g": 0,
+    "a": 2,
+    "p": 2,
+    "shots": 13,
+    "sh": 0,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Logan O'Connor"
+   },
+   "20262027": {
+    "team_id": 21,
+    "team": "COL",
+    "gp": 22,
+    "g": 2,
+    "a": 4,
+    "p": 6,
+    "shots": 21,
+    "sh": 9.5,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Logan O'Connor"
+   }
+  },
+  "pts": 8,
+  "roster": {
+   "COL_20262027": "RW",
+   "COL_20252026": "R"
+  },
+  "statsPos": {
+   "COL_20262027": "R"
+  },
+  "a": {
+   "team_id": 21,
+   "team": null,
+   "gp": 13,
+   "g": 0,
+   "a": 2,
+   "p": 2,
+   "shots": 13,
+   "sh": 0,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Logan O'Connor"
+  },
+  "b": {
+   "team_id": 21,
+   "team": "COL",
+   "gp": 22,
+   "g": 2,
+   "a": 4,
+   "p": 6,
+   "shots": 21,
+   "sh": 9.5,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Logan O'Connor"
+  }
+ },
+ {
+  "id": "8477149",
+  "name": "Scott Sabourin",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 14,
+    "team": null,
+    "gp": 26,
+    "g": 1,
+    "a": 4,
+    "p": 5,
+    "shots": 11,
+    "sh": 9.1,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Scott Sabourin"
+   },
+   "20262027": {
+    "team_id": 14,
+    "team": "TBL",
+    "gp": 22,
+    "g": 1,
+    "a": 2,
+    "p": 3,
+    "shots": 11,
+    "sh": 9.1,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Scott Sabourin"
+   }
+  },
+  "pts": 8,
+  "roster": {
+   "TBL_20262027": "RW",
+   "TBL_20252026": "R"
+  },
+  "statsPos": {
+   "TBL_20262027": "R"
+  },
+  "a": {
+   "team_id": 14,
+   "team": null,
+   "gp": 26,
+   "g": 1,
+   "a": 4,
+   "p": 5,
+   "shots": 11,
+   "sh": 9.1,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Scott Sabourin"
+  },
+  "b": {
+   "team_id": 14,
+   "team": "TBL",
+   "gp": 22,
+   "g": 1,
+   "a": 2,
+   "p": 3,
+   "shots": 11,
+   "sh": 9.1,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Scott Sabourin"
+  }
+ },
+ {
+  "id": "8483406",
+  "name": "Taylor Ward",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 26,
+    "team": null,
+    "gp": 36,
+    "g": 3,
+    "a": 4,
+    "p": 7,
+    "shots": 38,
+    "sh": 7.9,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Taylor Ward"
+   },
+   "20262027": {
+    "team_id": 26,
+    "team": "LAK",
+    "gp": 4,
+    "g": 1,
+    "a": 0,
+    "p": 1,
+    "shots": 4,
+    "sh": 25,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Taylor Ward"
+   }
+  },
+  "pts": 8,
+  "roster": {
+   "LAK_20252026": "R"
+  },
+  "statsPos": {},
+  "a": {
+   "team_id": 26,
+   "team": null,
+   "gp": 36,
+   "g": 3,
+   "a": 4,
+   "p": 7,
+   "shots": 38,
+   "sh": 7.9,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Taylor Ward"
+  },
+  "b": {
+   "team_id": 26,
+   "team": "LAK",
+   "gp": 4,
+   "g": 1,
+   "a": 0,
+   "p": 1,
+   "shots": 4,
+   "sh": 25,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Taylor Ward"
+  }
+ },
+ {
+  "id": "8480009",
+  "name": "Eeli Tolvanen",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": null,
+   "20262027": {
+    "team_id": 3,
+    "team": "NYR",
+    "gp": 30,
+    "g": 4,
+    "a": 3,
+    "p": 7,
+    "shots": 35,
+    "sh": 11.4,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Eeli Tolvanen"
+   }
+  },
+  "missing": [
+   "20252026:[\"season_statistics_not_in_catalog\"]"
+  ],
+  "pts": 7,
+  "roster": {
+   "NYR_20262027": "RW",
+   "SEA_20252026": "R"
+  },
+  "statsPos": {
+   "NYR_20262027": "R"
+  },
+  "a": null,
+  "b": {
+   "team_id": 3,
+   "team": "NYR",
+   "gp": 30,
+   "g": 4,
+   "a": 3,
+   "p": 7,
+   "shots": 35,
+   "sh": 11.4,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Eeli Tolvanen"
+  }
+ },
+ {
+  "id": "8486161",
+  "name": "Owen Michaels",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": null,
+   "20262027": {
+    "team_id": 22,
+    "team": "EDM",
+    "gp": 39,
+    "g": 4,
+    "a": 2,
+    "p": 6,
+    "shots": 20,
+    "sh": 20,
+    "pos_code": "RW",
+    "name": "Owen Michaels"
+   }
+  },
+  "missing": [
+   "20252026:[\"season_statistics_not_in_catalog\"]"
+  ],
+  "pts": 6,
+  "roster": {
+   "EDM_20262027": "RW"
+  },
+  "statsPos": {
+   "EDM_20262027": "RW"
+  },
+  "a": null,
+  "b": {
+   "team_id": 22,
+   "team": "EDM",
+   "gp": 39,
+   "g": 4,
+   "a": 2,
+   "p": 6,
+   "shots": 20,
+   "sh": 20,
+   "pos_code": "RW",
+   "name": "Owen Michaels"
+  }
+ },
+ {
+  "id": "8482070",
+  "name": "Mitchell Chaffee",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 2,
+    "team": null,
+    "gp": 11,
+    "g": 0,
+    "a": 1,
+    "p": 1,
+    "shots": 9,
+    "sh": 0,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Mitchell Chaffee"
+   },
+   "20262027": {
+    "team_id": 2,
+    "team": "NYI",
+    "gp": 20,
+    "g": 3,
+    "a": 2,
+    "p": 5,
+    "shots": 21,
+    "sh": 14.3,
+    "pos_code": "RW",
+    "name": "Mitchell Chaffee"
+   }
+  },
+  "pts": 6,
+  "roster": {
+   "NYI_20262027": "RW"
+  },
+  "statsPos": {
+   "NYI_20262027": "RW"
+  },
+  "a": {
+   "team_id": 2,
+   "team": null,
+   "gp": 11,
+   "g": 0,
+   "a": 1,
+   "p": 1,
+   "shots": 9,
+   "sh": 0,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Mitchell Chaffee"
+  },
+  "b": {
+   "team_id": 2,
+   "team": "NYI",
+   "gp": 20,
+   "g": 3,
+   "a": 2,
+   "p": 5,
+   "shots": 21,
+   "sh": 14.3,
+   "pos_code": "RW",
+   "name": "Mitchell Chaffee"
+  }
+ },
+ {
+  "id": "8483442",
+  "name": "Jagger Firkus",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": null,
+   "20262027": {
+    "team_id": 55,
+    "team": "SEA",
+    "gp": 12,
+    "g": 1,
+    "a": 5,
+    "p": 6,
+    "shots": 12,
+    "sh": 8.3,
+    "pos_code": "RW",
+    "name": "Jagger Firkus"
+   }
+  },
+  "missing": [
+   "20252026:[\"season_statistics_not_in_catalog\"]"
+  ],
+  "pts": 6,
+  "roster": {
+   "SEA_20262027": "RW"
+  },
+  "statsPos": {
+   "SEA_20262027": "RW"
+  },
+  "a": null,
+  "b": {
+   "team_id": 55,
+   "team": "SEA",
+   "gp": 12,
+   "g": 1,
+   "a": 5,
+   "p": 6,
+   "shots": 12,
+   "sh": 8.3,
+   "pos_code": "RW",
+   "name": "Jagger Firkus"
+  }
+ },
+ {
+  "id": "8479772",
+  "name": "Zack MacEwen",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 10,
+    "team": null,
+    "gp": 3,
+    "g": 0,
+    "a": 0,
+    "p": 0,
+    "shots": 4,
+    "sh": 0,
+    "pos_code": "C",
+    "stat_pos": "C",
+    "roster_pos": "RW",
+    "name": "Zack MacEwen"
+   },
+   "20262027": {
+    "team_id": 10,
+    "team": "TOR",
+    "gp": 24,
+    "g": 3,
+    "a": 3,
+    "p": 6,
+    "shots": 24,
+    "sh": 12.5,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Zack MacEwen"
+   }
+  },
+  "pts": 6,
+  "roster": {
+   "TOR_20262027": "RW",
+   "NJD_20252026": "R"
+  },
+  "statsPos": {
+   "TOR_20262027": "R"
+  },
+  "a": {
+   "team_id": 10,
+   "team": null,
+   "gp": 3,
+   "g": 0,
+   "a": 0,
+   "p": 0,
+   "shots": 4,
+   "sh": 0,
+   "pos_code": "C",
+   "stat_pos": "C",
+   "roster_pos": "RW",
+   "name": "Zack MacEwen"
+  },
+  "b": {
+   "team_id": 10,
+   "team": "TOR",
+   "gp": 24,
+   "g": 3,
+   "a": 3,
+   "p": 6,
+   "shots": 24,
+   "sh": 12.5,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Zack MacEwen"
+  }
+ },
+ {
+  "id": "8482765",
+  "name": "Isak Rosen",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 52,
+    "team": null,
+    "gp": 21,
+    "g": 3,
+    "a": 0,
+    "p": 3,
+    "shots": 19,
+    "sh": 15.8,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Isak Rosen"
+   },
+   "20262027": {
+    "team_id": 52,
+    "team": "WPG",
+    "gp": 27,
+    "g": 1,
+    "a": 2,
+    "p": 3,
+    "shots": 23,
+    "sh": 4.3,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Isak Rosen"
+   }
+  },
+  "pts": 6,
+  "roster": {
+   "WPG_20262027": "RW",
+   "WPG_20252026": "R"
+  },
+  "statsPos": {
+   "WPG_20262027": "R"
+  },
+  "a": {
+   "team_id": 52,
+   "team": null,
+   "gp": 21,
+   "g": 3,
+   "a": 0,
+   "p": 3,
+   "shots": 19,
+   "sh": 15.8,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Isak Rosen"
+  },
+  "b": {
+   "team_id": 52,
+   "team": "WPG",
+   "gp": 27,
+   "g": 1,
+   "a": 2,
+   "p": 3,
+   "shots": 23,
+   "sh": 4.3,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Isak Rosen"
+  }
+ },
+ {
+  "id": "8477903",
+  "name": "Garnet Hathaway",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 13,
+    "team": null,
+    "gp": 66,
+    "g": 1,
+    "a": 2,
+    "p": 3,
+    "shots": 34,
+    "sh": 2.9,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Garnet Hathaway"
+   },
+   "20262027": {
+    "team_id": 13,
+    "team": "FLA",
+    "gp": 32,
+    "g": 0,
+    "a": 2,
+    "p": 2,
+    "shots": 11,
+    "sh": 0,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Garnet Hathaway"
+   }
+  },
+  "pts": 5,
+  "roster": {
+   "FLA_20262027": "RW",
+   "PHI_20252026": "R"
+  },
+  "statsPos": {
+   "FLA_20262027": "R"
+  },
+  "a": {
+   "team_id": 13,
+   "team": null,
+   "gp": 66,
+   "g": 1,
+   "a": 2,
+   "p": 3,
+   "shots": 34,
+   "sh": 2.9,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Garnet Hathaway"
+  },
+  "b": {
+   "team_id": 13,
+   "team": "FLA",
+   "gp": 32,
+   "g": 0,
+   "a": 2,
+   "p": 2,
+   "shots": 11,
+   "sh": 0,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Garnet Hathaway"
+  }
+ },
+ {
+  "id": "8475765",
+  "name": "Vladimir Tarasenko",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": null,
+   "20262027": {
+    "team_id": 3,
+    "team": "NYR",
+    "gp": 9,
+    "g": 2,
+    "a": 3,
+    "p": 5,
+    "shots": 12,
+    "sh": 16.7,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Vladimir Tarasenko"
+   }
+  },
+  "missing": [
+   "20252026:[\"season_statistics_not_in_catalog\"]"
+  ],
+  "pts": 5,
+  "roster": {
+   "NYR_20262027": "RW",
+   "MIN_20252026": "R"
+  },
+  "statsPos": {
+   "NYR_20262027": "R"
+  },
+  "a": null,
+  "b": {
+   "team_id": 3,
+   "team": "NYR",
+   "gp": 9,
+   "g": 2,
+   "a": 3,
+   "p": 5,
+   "shots": 12,
+   "sh": 16.7,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Vladimir Tarasenko"
+  }
+ },
+ {
+  "id": "8484770",
+  "name": "Sam O'Reilly",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": null,
+   "20262027": {
+    "team_id": 14,
+    "team": "TBL",
+    "gp": 16,
+    "g": 4,
+    "a": 1,
+    "p": 5,
+    "shots": 20,
+    "sh": 20,
+    "pos_code": "RW",
+    "name": "Sam O'Reilly"
+   }
+  },
+  "missing": [
+   "20252026:[\"season_statistics_not_in_catalog\"]"
+  ],
+  "pts": 5,
+  "roster": {
+   "TBL_20262027": "RW"
+  },
+  "statsPos": {
+   "TBL_20262027": "RW"
+  },
+  "a": null,
+  "b": {
+   "team_id": 14,
+   "team": "TBL",
+   "gp": 16,
+   "g": 4,
+   "a": 1,
+   "p": 5,
+   "shots": 20,
+   "sh": 20,
+   "pos_code": "RW",
+   "name": "Sam O'Reilly"
+  }
+ },
+ {
+  "id": "8483756",
+  "name": "Jared Wright",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 26,
+    "team": null,
+    "gp": 23,
+    "g": 0,
+    "a": 4,
+    "p": 4,
+    "shots": 32,
+    "sh": 0,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Jared Wright"
+   },
+   "20262027": {
+    "team_id": 26,
+    "team": "LAK",
+    "gp": 4,
+    "g": 0,
+    "a": 1,
+    "p": 1,
+    "shots": 7,
+    "sh": 0,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Jared Wright"
+   }
+  },
+  "pts": 5,
+  "roster": {
+   "LAK_20252026": "R"
+  },
+  "statsPos": {},
+  "a": {
+   "team_id": 26,
+   "team": null,
+   "gp": 23,
+   "g": 0,
+   "a": 4,
+   "p": 4,
+   "shots": 32,
+   "sh": 0,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Jared Wright"
+  },
+  "b": {
+   "team_id": 26,
+   "team": "LAK",
+   "gp": 4,
+   "g": 0,
+   "a": 1,
+   "p": 1,
+   "shots": 7,
+   "sh": 0,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Jared Wright"
+  }
+ },
+ {
+  "id": "8478173",
+  "name": "Hayden Hodgson",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 9,
+    "team": null,
+    "gp": 10,
+    "g": 0,
+    "a": 0,
+    "p": 0,
+    "shots": 4,
+    "sh": 0,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Hayden Hodgson"
+   },
+   "20262027": {
+    "team_id": 9,
+    "team": "OTT",
+    "gp": 18,
+    "g": 1,
+    "a": 2,
+    "p": 3,
+    "shots": 5,
+    "sh": 20,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Hayden Hodgson"
+   }
+  },
+  "pts": 3,
+  "roster": {
+   "OTT_20262027": "RW",
+   "OTT_20252026": "R"
+  },
+  "statsPos": {
+   "OTT_20262027": "R"
+  },
+  "a": {
+   "team_id": 9,
+   "team": null,
+   "gp": 10,
+   "g": 0,
+   "a": 0,
+   "p": 0,
+   "shots": 4,
+   "sh": 0,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Hayden Hodgson"
+  },
+  "b": {
+   "team_id": 9,
+   "team": "OTT",
+   "gp": 18,
+   "g": 1,
+   "a": 2,
+   "p": 3,
+   "shots": 5,
+   "sh": 20,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Hayden Hodgson"
+  }
+ },
+ {
+  "id": "8479941",
+  "name": "Justin Danforth",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 7,
+    "team": null,
+    "gp": 4,
+    "g": 0,
+    "a": 0,
+    "p": 0,
+    "shots": 2,
+    "sh": 0,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Justin Danforth"
+   },
+   "20262027": {
+    "team_id": 7,
+    "team": "BUF",
+    "gp": 11,
+    "g": 0,
+    "a": 2,
+    "p": 2,
+    "shots": 5,
+    "sh": 0,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Justin Danforth"
+   }
+  },
+  "pts": 2,
+  "roster": {
+   "BUF_20262027": "RW",
+   "BUF_20252026": "R"
+  },
+  "statsPos": {
+   "BUF_20262027": "R"
+  },
+  "a": {
+   "team_id": 7,
+   "team": null,
+   "gp": 4,
+   "g": 0,
+   "a": 0,
+   "p": 0,
+   "shots": 2,
+   "sh": 0,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Justin Danforth"
+  },
+  "b": {
+   "team_id": 7,
+   "team": "BUF",
+   "gp": 11,
+   "g": 0,
+   "a": 2,
+   "p": 2,
+   "shots": 5,
+   "sh": 0,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Justin Danforth"
+  }
+ },
+ {
+  "id": "8480007",
+  "name": "Jonas Rondbjerg",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 54,
+    "team": null,
+    "gp": 4,
+    "g": 0,
+    "a": 1,
+    "p": 1,
+    "shots": 6,
+    "sh": 0,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Jonas Rondbjerg"
+   },
+   "20262027": {
+    "team_id": 54,
+    "team": "VGK",
+    "gp": 7,
+    "g": 0,
+    "a": 1,
+    "p": 1,
+    "shots": 4,
+    "sh": 0,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Jonas Rondbjerg"
+   }
+  },
+  "pts": 2,
+  "roster": {
+   "VGK_20262027": "RW",
+   "VGK_20252026": "R"
+  },
+  "statsPos": {
+   "VGK_20262027": "R"
+  },
+  "a": {
+   "team_id": 54,
+   "team": null,
+   "gp": 4,
+   "g": 0,
+   "a": 1,
+   "p": 1,
+   "shots": 6,
+   "sh": 0,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Jonas Rondbjerg"
+  },
+  "b": {
+   "team_id": 54,
+   "team": "VGK",
+   "gp": 7,
+   "g": 0,
+   "a": 1,
+   "p": 1,
+   "shots": 4,
+   "sh": 0,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Jonas Rondbjerg"
+  }
+ },
+ {
+  "id": "8484255",
+  "name": "Jason Polin",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": {
+    "team_id": 7,
+    "team": null,
+    "gp": 4,
+    "g": 0,
+    "a": 0,
+    "p": 0,
+    "shots": 0,
+    "sh": null,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Jason Polin"
+   },
+   "20262027": {
+    "team_id": 7,
+    "team": "BUF",
+    "gp": 2,
+    "g": 1,
+    "a": 0,
+    "p": 1,
+    "shots": 4,
+    "sh": 25,
+    "pos_code": "RW",
+    "name": "Jason Polin"
+   }
+  },
+  "pts": 1,
+  "roster": {
+   "BUF_20262027": "RW"
+  },
+  "statsPos": {
+   "BUF_20262027": "RW"
+  },
+  "a": {
+   "team_id": 7,
+   "team": null,
+   "gp": 4,
+   "g": 0,
+   "a": 0,
+   "p": 0,
+   "shots": 0,
+   "sh": null,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Jason Polin"
+  },
+  "b": {
+   "team_id": 7,
+   "team": "BUF",
+   "gp": 2,
+   "g": 1,
+   "a": 0,
+   "p": 1,
+   "shots": 4,
+   "sh": 25,
+   "pos_code": "RW",
+   "name": "Jason Polin"
+  }
+ },
+ {
+  "id": "8485351",
+  "name": "B. Zonnon",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": null,
+   "20262027": {
+    "team_id": 5,
+    "team": "PIT",
+    "gp": 3,
+    "g": 0,
+    "a": 1,
+    "p": 1,
+    "shots": 6,
+    "sh": 0,
+    "pos_code": "RW",
+    "name": "B. Zonnon"
+   }
+  },
+  "missing": [
+   "20252026:[\"season_statistics_not_in_catalog\"]"
+  ],
+  "pts": 1,
+  "roster": {
+   "PIT_20262027": "RW"
+  },
+  "statsPos": {
+   "PIT_20262027": "RW"
+  },
+  "a": null,
+  "b": {
+   "team_id": 5,
+   "team": "PIT",
+   "gp": 3,
+   "g": 0,
+   "a": 1,
+   "p": 1,
+   "shots": 6,
+   "sh": 0,
+   "pos_code": "RW",
+   "name": "B. Zonnon"
+  }
+ },
+ {
+  "id": "8485594",
+  "name": "Yegor Borikov",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": null,
+   "20262027": {
+    "team_id": 68,
+    "team": "UTA",
+    "gp": 13,
+    "g": 1,
+    "a": 0,
+    "p": 1,
+    "shots": 20,
+    "sh": 5,
+    "pos_code": "RW",
+    "name": "Yegor Borikov"
+   }
+  },
+  "missing": [
+   "20252026:[\"season_statistics_not_in_catalog\"]"
+  ],
+  "pts": 1,
+  "roster": {
+   "UTA_20262027": "RW"
+  },
+  "statsPos": {
+   "UTA_20262027": "RW"
+  },
+  "a": null,
+  "b": {
+   "team_id": 68,
+   "team": "UTA",
+   "gp": 13,
+   "g": 1,
+   "a": 0,
+   "p": 1,
+   "shots": 20,
+   "sh": 5,
+   "pos_code": "RW",
+   "name": "Yegor Borikov"
+  }
+ },
+ {
+  "id": "8482674",
+  "name": "Tyler Boucher",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": null,
+   "20262027": {
+    "team_id": 9,
+    "team": "OTT",
+    "gp": 2,
+    "g": 1,
+    "a": 0,
+    "p": 1,
+    "shots": 2,
+    "sh": 50,
+    "pos_code": "R",
+    "stat_pos": "R",
+    "roster_pos": "RW",
+    "name": "Tyler Boucher"
+   }
+  },
+  "missing": [
+   "20252026:[\"season_statistics_not_in_catalog\"]"
+  ],
+  "pts": 1,
+  "roster": {
+   "OTT_20252026": "R"
+  },
+  "statsPos": {},
+  "a": null,
+  "b": {
+   "team_id": 9,
+   "team": "OTT",
+   "gp": 2,
+   "g": 1,
+   "a": 0,
+   "p": 1,
+   "shots": 2,
+   "sh": 50,
+   "pos_code": "R",
+   "stat_pos": "R",
+   "roster_pos": "RW",
+   "name": "Tyler Boucher"
+  }
+ },
+ {
+  "id": "8483514",
+  "name": "Matthew Seminoff",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": null,
+   "20262027": {
+    "team_id": 25,
+    "team": "DAL",
+    "gp": 2,
+    "g": 0,
+    "a": 0,
+    "p": 0,
+    "shots": 4,
+    "sh": 0,
+    "pos_code": "RW",
+    "name": "Matthew Seminoff"
+   }
+  },
+  "missing": [
+   "20252026:[\"season_statistics_not_in_catalog\"]"
+  ],
+  "pts": 0,
+  "roster": {
+   "DAL_20262027": "RW"
+  },
+  "statsPos": {
+   "DAL_20262027": "RW"
+  },
+  "a": null,
+  "b": {
+   "team_id": 25,
+   "team": "DAL",
+   "gp": 2,
+   "g": 0,
+   "a": 0,
+   "p": 0,
+   "shots": 4,
+   "sh": 0,
+   "pos_code": "RW",
+   "name": "Matthew Seminoff"
+  }
+ },
+ {
+  "id": "8486130",
+  "name": "Dylan Hryckowian",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": null,
+   "20262027": {
+    "team_id": 25,
+    "team": "DAL",
+    "gp": 2,
+    "g": 0,
+    "a": 0,
+    "p": 0,
+    "shots": 1,
+    "sh": 0,
+    "pos_code": "RW",
+    "name": "Dylan Hryckowian"
+   }
+  },
+  "missing": [
+   "20252026:[\"season_statistics_not_in_catalog\"]"
+  ],
+  "pts": 0,
+  "roster": {
+   "DAL_20262027": "RW"
+  },
+  "statsPos": {
+   "DAL_20262027": "RW"
+  },
+  "a": null,
+  "b": {
+   "team_id": 25,
+   "team": "DAL",
+   "gp": 2,
+   "g": 0,
+   "a": 0,
+   "p": 0,
+   "shots": 1,
+   "sh": 0,
+   "pos_code": "RW",
+   "name": "Dylan Hryckowian"
+  }
+ },
+ {
+  "id": "8479414",
+  "name": "Nathan Bastian",
+  "identPos": "R",
+  "seasons": {
+   "20252026": null,
+   "20262027": null
+  },
+  "missing": [
+   "20252026:[\"season_statistics_not_in_catalog\"]",
+   "20262027:[\"season_statistics_not_in_catalog\"]"
+  ],
+  "pts": 0,
+  "roster": {
+   "DAL_20252026": "R"
+  },
+  "statsPos": {},
+  "a": null,
+  "b": null
+ },
+ {
+  "id": "8477979",
+  "name": "Nicolas Aube-Kubel",
+  "identPos": "R",
+  "seasons": {
+   "20252026": null,
+   "20262027": null
+  },
+  "missing": [
+   "20252026:[\"season_statistics_not_in_catalog\"]",
+   "20262027:[\"season_statistics_not_in_catalog\"]"
+  ],
+  "pts": 0,
+  "roster": {
+   "MIN_20252026": "R"
+  },
+  "statsPos": {},
+  "a": null,
+  "b": null
+ },
+ {
+  "id": "8479339",
+  "name": "Patrik Laine",
+  "identPos": "R",
+  "seasons": {
+   "20252026": null,
+   "20262027": null
+  },
+  "missing": [
+   "20252026:[\"season_statistics_not_in_catalog\"]",
+   "20262027:[\"season_statistics_not_in_catalog\"]"
+  ],
+  "pts": 0,
+  "roster": {
+   "MTL_20252026": "R"
+  },
+  "statsPos": {},
+  "a": null,
+  "b": null
+ },
+ {
+  "id": "8484494",
+  "name": "Aiden Fink",
+  "identPos": "R",
+  "seasons": {
+   "20252026": null,
+   "20262027": null
+  },
+  "missing": [
+   "20252026:[\"season_statistics_not_in_catalog\"]",
+   "20262027:[\"season_statistics_not_in_catalog\"]"
+  ],
+  "pts": 0,
+  "roster": {
+   "NSH_20252026": "R"
+  },
+  "statsPos": {},
+  "a": null,
+  "b": null
+ },
+ {
+  "id": "8481560",
+  "name": "Arthur Kaliyev",
+  "identPos": "RW",
+  "seasons": {
+   "20252026": null,
+   "20262027": null
+  },
+  "missing": [
+   "20252026:[\"season_statistics_not_in_catalog\"]",
+   "20262027:[\"season_statistics_not_in_catalog\"]"
+  ],
+  "pts": 0,
+  "roster": {
+   "OTT_20252026": "R"
+  },
+  "statsPos": {},
+  "a": null,
+  "b": null
+ },
+ {
+  "id": "8481578",
+  "name": "Graeme Clarke",
+  "identPos": "R",
+  "seasons": {
+   "20252026": null,
+   "20262027": null
+  },
+  "missing": [
+   "20252026:[\"season_statistics_not_in_catalog\"]",
+   "20262027:[\"season_statistics_not_in_catalog\"]"
+  ],
+  "pts": 0,
+  "roster": {
+   "OTT_20252026": "R"
+  },
+  "statsPos": {},
+  "a": null,
+  "b": null
+ },
+ {
+  "id": "8483673",
+  "name": "Oskar Pettersson",
+  "identPos": "R",
+  "seasons": {
+   "20252026": null,
+   "20262027": null
+  },
+  "missing": [
+   "20252026:[\"season_statistics_not_in_catalog\"]",
+   "20262027:[\"season_statistics_not_in_catalog\"]"
+  ],
+  "pts": 0,
+  "roster": {
+   "OTT_20252026": "R"
+  },
+  "statsPos": {},
+  "a": null,
+  "b": null
+ },
+ {
+  "id": "8475763",
+  "name": "Kevin Hayes",
+  "identPos": "R",
+  "seasons": {
+   "20252026": null,
+   "20262027": null
+  },
+  "missing": [
+   "20252026:[\"season_statistics_not_in_catalog\"]",
+   "20262027:[\"season_statistics_not_in_catalog\"]"
+  ],
+  "pts": 0,
+  "roster": {
+   "PIT_20252026": "R"
+  },
+  "statsPos": {},
+  "a": null,
+  "b": null
+ },
+ {
+  "id": "8471817",
+  "name": "Ryan Reaves",
+  "identPos": "R",
+  "seasons": {
+   "20252026": null,
+   "20262027": null
+  },
+  "missing": [
+   "20252026:[\"season_statistics_not_in_catalog\"]",
+   "20262027:[\"season_statistics_not_in_catalog\"]"
+  ],
+  "pts": 0,
+  "roster": {
+   "SJS_20252026": "R"
+  },
+  "statsPos": {},
+  "a": null,
+  "b": null
+ },
+ {
+  "id": "8475191",
+  "name": "Reilly Smith",
+  "identPos": "R",
+  "seasons": {
+   "20252026": null,
+   "20262027": null
+  },
+  "missing": [
+   "20252026:[\"season_statistics_not_in_catalog\"]",
+   "20262027:[\"season_statistics_not_in_catalog\"]"
+  ],
+  "pts": 0,
+  "roster": {
+   "VGK_20252026": "R"
+  },
+  "statsPos": {},
+  "a": null,
+  "b": null
+ },
+ {
+  "id": "8474679",
+  "name": "Gustav Nyquist",
+  "identPos": "R",
+  "seasons": {
+   "20252026": null,
+   "20262027": null
+  },
+  "missing": [
+   "20252026:[\"season_statistics_not_in_catalog\"]",
+   "20262027:[\"season_statistics_not_in_catalog\"]"
+  ],
+  "pts": 0,
+  "roster": {
+   "WPG_20252026": "R"
+  },
+  "statsPos": {},
+  "a": null,
+  "b": null
+ },
+ {
+  "id": "8482787",
+  "name": "Nikita Chibrikov",
+  "identPos": "R",
+  "seasons": {
+   "20252026": {
+    "team_id": 52,
+    "team": null,
+    "gp": 11,
+    "g": 0,
+    "a": 0,
+    "p": 0,
+    "shots": 9,
+    "sh": 0,
+    "pos_code": "R",
+    "name": "Nikita Chibrikov"
+   },
+   "20262027": null
+  },
+  "missing": [
+   "20262027:[\"season_statistics_not_in_catalog\"]"
+  ],
+  "pts": 0,
+  "roster": {
+   "WPG_20252026": "R"
+  },
+  "statsPos": {},
+  "a": {
+   "team_id": 52,
+   "team": null,
+   "gp": 11,
+   "g": 0,
+   "a": 0,
+   "p": 0,
+   "shots": 9,
+   "sh": 0,
+   "pos_code": "R",
+   "name": "Nikita Chibrikov"
+  },
+  "b": null
+ }
+]
