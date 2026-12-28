@@ -1,0 +1,805 @@
+{
+ "contract_version": "dig.v1",
+ "capability_id": "dig.team.profile",
+ "request_id": "mcp-82f2369510944fbdbf0fe4cec1c3c6bf",
+ "entities": [
+  {
+   "canonical_id": "team:uta",
+   "kind": "team",
+   "ref": "UTA",
+   "display": "Utah Mammoth",
+   "team_id": 68,
+   "franchise_id": "franchise:uta-ari",
+   "lineage": "current_club",
+   "operations": [
+    "profile",
+    "compare",
+    "schedule_pressure",
+    "matrix"
+   ],
+   "coverage": {
+    "identity": "complete",
+    "statistics": "depends_on_season"
+   },
+   "current_club_team_id": 68,
+   "utah_era_team_id": 59,
+   "inactive_predecessor_team_id": 53,
+   "identity_scope": "current",
+   "lineage_note": "Current club is Utah Mammoth team 68. The 2024-25 Utah Hockey Club is team 59. Arizona Coyotes team 53 is inactive. Franchise lineage is not the current club.",
+   "timeline": [
+    {
+     "season": "20242025",
+     "team_id": 59,
+     "display": "Utah Hockey Club"
+    },
+    {
+     "season": "20252026",
+     "team_id": 68,
+     "display": "Utah Mammoth"
+    },
+    {
+     "season": "20262027",
+     "team_id": 68,
+     "display": "Utah Mammoth"
+    }
+   ]
+  }
+ ],
+ "arguments": {
+  "team": "UTA",
+  "season": "20262027",
+  "population": "current",
+  "executed_season": "20262027"
+ },
+ "result": {
+  "metrics": [
+   {
+    "metric_id": "goals_for_per_game",
+    "label": "Goals/Game",
+    "direction": "higher",
+    "value": 3.24,
+    "display": "3.24",
+    "rank": 15,
+    "team": "UTA",
+    "team_name": "Utah Mammoth",
+    "unit": "goals / game",
+    "precision": {
+     "style": "fixed",
+     "digits": 2
+    },
+    "missing": "omit",
+    "numerator": 123,
+    "denominator": 40,
+    "games_played": 40,
+    "eligible_population": "current",
+    "season": "20262027",
+    "competition_type": "regular",
+    "game_type": "regular",
+    "club_versus_franchise_scope": "club",
+    "temporal_cutoff": "2026-12-27",
+    "cutoff": "2026-12-27",
+    "source_authority": "command_profiles+overlay",
+    "source": "command_profiles+overlay",
+    "revision": "2026-12-27",
+    "freshness": "current",
+    "qualification": "qualified",
+    "formula": "Goals for ÷ games played",
+    "authority": "statistical-authority-v1",
+    "notes": "Standings goals include shootout-deciding team goals. Statistical Reg+OT goals exclude them and are used for SH% and team SV%.",
+    "rank_cohort": {
+     "ranked_clubs": 32,
+     "required_clubs": 8,
+     "sufficient": true
+    }
+   },
+   {
+    "metric_id": "goals_against_per_game",
+    "label": "Goals Against/Game",
+    "direction": "lower",
+    "value": 3.29,
+    "display": "3.29",
+    "rank": 22,
+    "team": "UTA",
+    "team_name": "Utah Mammoth",
+    "unit": "goals against / game",
+    "precision": {
+     "style": "fixed",
+     "digits": 2
+    },
+    "missing": "omit",
+    "numerator": 125,
+    "denominator": 40,
+    "games_played": 40,
+    "eligible_population": "current",
+    "season": "20262027",
+    "competition_type": "regular",
+    "game_type": "regular",
+    "club_versus_franchise_scope": "club",
+    "temporal_cutoff": "2026-12-27",
+    "cutoff": "2026-12-27",
+    "source_authority": "command_profiles+overlay",
+    "source": "command_profiles+overlay",
+    "revision": "2026-12-27",
+    "freshness": "current",
+    "qualification": "qualified",
+    "formula": "Goals against ÷ games played",
+    "authority": "statistical-authority-v1",
+    "notes": "Standings goals include shootout-deciding team goals. Statistical Reg+OT goals exclude them and are used for SH% and team SV%.",
+    "rank_cohort": {
+     "ranked_clubs": 32,
+     "required_clubs": 8,
+     "sufficient": true
+    }
+   },
+   {
+    "metric_id": "shots_for_per_game",
+    "label": "Shots for/game",
+    "direction": "higher",
+    "value": 28.48,
+    "display": "28.48",
+    "rank": 8,
+    "team": "UTA",
+    "team_name": "Utah Mammoth",
+    "unit": "shots / game",
+    "precision": {
+     "style": "fixed",
+     "digits": 2
+    },
+    "missing": "omit",
+    "numerator": 1139,
+    "denominator": 40,
+    "games_played": 40,
+    "eligible_population": "current",
+    "season": "20262027",
+    "competition_type": "regular",
+    "game_type": "regular",
+    "club_versus_franchise_scope": "club",
+    "temporal_cutoff": "2026-12-27",
+    "cutoff": "2026-12-27",
+    "source_authority": "command_profiles+overlay",
+    "source": "command_profiles+overlay",
+    "revision": "2026-12-27",
+    "freshness": "current",
+    "qualification": "qualified",
+    "formula": "Shots for ÷ games played",
+    "authority": "statistical-authority-v1",
+    "notes": null,
+    "rank_cohort": {
+     "ranked_clubs": 32,
+     "required_clubs": 8,
+     "sufficient": true
+    }
+   },
+   {
+    "metric_id": "shots_against_per_game",
+    "label": "Shots against/game",
+    "direction": "lower",
+    "value": 25.62,
+    "display": "25.62",
+    "rank": 7,
+    "team": "UTA",
+    "team_name": "Utah Mammoth",
+    "unit": "shots against / game",
+    "precision": {
+     "style": "fixed",
+     "digits": 2
+    },
+    "missing": "omit",
+    "numerator": 1025,
+    "denominator": 40,
+    "games_played": 40,
+    "eligible_population": "current",
+    "season": "20262027",
+    "competition_type": "regular",
+    "game_type": "regular",
+    "club_versus_franchise_scope": "club",
+    "temporal_cutoff": "2026-12-27",
+    "cutoff": "2026-12-27",
+    "source_authority": "command_profiles+overlay",
+    "source": "command_profiles+overlay",
+    "revision": "2026-12-27",
+    "freshness": "current",
+    "qualification": "qualified",
+    "formula": "Shots against ÷ games played",
+    "authority": "statistical-authority-v1",
+    "notes": null,
+    "rank_cohort": {
+     "ranked_clubs": 32,
+     "required_clubs": 8,
+     "sufficient": true
+    }
+   },
+   {
+    "metric_id": "shooting_pct",
+    "label": "Shooting Pct",
+    "direction": "higher",
+    "value": 10.7,
+    "display": "10.7%",
+    "rank": 26,
+    "team": "UTA",
+    "team_name": "Utah Mammoth",
+    "unit": "shooting percent",
+    "precision": {
+     "style": "fixed",
+     "digits": 1,
+     "suffix": "%"
+    },
+    "missing": "omit",
+    "numerator": 122,
+    "denominator": 1139,
+    "games_played": 40,
+    "eligible_population": "current",
+    "season": "20262027",
+    "competition_type": "regular",
+    "game_type": "regular",
+    "club_versus_franchise_scope": "club",
+    "temporal_cutoff": "2026-12-27",
+    "cutoff": "2026-12-27",
+    "source_authority": "command_profiles+overlay",
+    "source": "command_profiles+overlay",
+    "revision": "2026-12-27",
+    "freshness": "current",
+    "qualification": "qualified",
+    "formula": "Goals for ÷ shots for",
+    "authority": "statistical-authority-v1",
+    "notes": null,
+    "rank_cohort": {
+     "ranked_clubs": 32,
+     "required_clubs": 8,
+     "sufficient": true
+    }
+   },
+   {
+    "metric_id": "power_play_pct",
+    "label": "Power-play %",
+    "direction": "higher",
+    "value": 0.256,
+    "display": "25.6%",
+    "rank": 5,
+    "team": "UTA",
+    "team_name": "Utah Mammoth",
+    "unit": "power-play percent",
+    "precision": {
+     "style": "fixed",
+     "digits": 1,
+     "suffix": "%"
+    },
+    "missing": "omit",
+    "numerator": null,
+    "denominator": null,
+    "games_played": 40,
+    "eligible_population": "current",
+    "season": "20262027",
+    "competition_type": "regular",
+    "game_type": "regular",
+    "club_versus_franchise_scope": "club",
+    "temporal_cutoff": "2026-12-27",
+    "cutoff": "2026-12-27",
+    "source_authority": "command_profiles+overlay",
+    "source": "command_profiles+overlay",
+    "revision": "2026-12-27",
+    "freshness": "current",
+    "qualification": "qualified",
+    "formula": "Power-play goals ÷ power-play opportunities",
+    "authority": "statistical-authority-v1",
+    "notes": null,
+    "rank_cohort": {
+     "ranked_clubs": 32,
+     "required_clubs": 8,
+     "sufficient": true
+    }
+   },
+   {
+    "metric_id": "penalty_kill_pct",
+    "label": "Penalty-kill %",
+    "direction": "higher",
+    "value": 0.746,
+    "display": "74.6%",
+    "rank": 27,
+    "team": "UTA",
+    "team_name": "Utah Mammoth",
+    "unit": "penalty-kill percent",
+    "precision": {
+     "style": "fixed",
+     "digits": 1,
+     "suffix": "%"
+    },
+    "missing": "omit",
+    "numerator": null,
+    "denominator": null,
+    "games_played": 40,
+    "eligible_population": "current",
+    "season": "20262027",
+    "competition_type": "regular",
+    "game_type": "regular",
+    "club_versus_franchise_scope": "club",
+    "temporal_cutoff": "2026-12-27",
+    "cutoff": "2026-12-27",
+    "source_authority": "command_profiles+overlay",
+    "source": "command_profiles+overlay",
+    "revision": "2026-12-27",
+    "freshness": "current",
+    "qualification": "qualified",
+    "formula": "Penalty kills ÷ times shorthanded",
+    "authority": "statistical-authority-v1",
+    "notes": null,
+    "rank_cohort": {
+     "ranked_clubs": 32,
+     "required_clubs": 8,
+     "sufficient": true
+    }
+   },
+   {
+    "metric_id": "shutouts",
+    "label": "Shutouts",
+    "direction": "higher",
+    "value": 3,
+    "display": "3.00",
+    "rank": 8,
+    "team": "UTA",
+    "team_name": "Utah Mammoth",
+    "unit": "games",
+    "precision": {
+     "style": "tenths"
+    },
+    "missing": "omit",
+    "numerator": null,
+    "denominator": null,
+    "games_played": 40,
+    "eligible_population": "current",
+    "season": "20262027",
+    "competition_type": "regular",
+    "game_type": "regular",
+    "club_versus_franchise_scope": "club",
+    "temporal_cutoff": "2026-12-27",
+    "cutoff": "2026-12-27",
+    "source_authority": "command_profiles+overlay",
+    "source": "command_profiles+overlay",
+    "revision": "2026-12-27",
+    "freshness": "current",
+    "qualification": "qualified",
+    "formula": "Count of team shutout wins (opponent final score 0)",
+    "authority": "statistical-authority-v1",
+    "notes": null,
+    "rank_cohort": {
+     "ranked_clubs": 32,
+     "required_clubs": 8,
+     "sufficient": true
+    }
+   },
+   {
+    "metric_id": "team_save_percentage",
+    "label": "Team Save Percentage",
+    "direction": "higher",
+    "value": 0.8712,
+    "display": ".871",
+    "rank": 29,
+    "team": "UTA",
+    "team_name": "Utah Mammoth",
+    "unit": "save percentage",
+    "precision": {
+     "style": "save_pct",
+     "digits": 3
+    },
+    "missing": "omit",
+    "numerator": 893,
+    "denominator": 1025,
+    "games_played": 40,
+    "eligible_population": "current",
+    "season": "20262027",
+    "competition_type": "regular",
+    "game_type": "regular",
+    "club_versus_franchise_scope": "club",
+    "temporal_cutoff": "2026-12-27",
+    "cutoff": "2026-12-27",
+    "source_authority": "command_profiles+overlay",
+    "source": "command_profiles+overlay",
+    "revision": "2026-12-27",
+    "freshness": "current",
+    "qualification": "qualified",
+    "formula": "Saves ÷ shots against",
+    "authority": "statistical-authority-v1",
+    "notes": null,
+    "rank_cohort": {
+     "ranked_clubs": 32,
+     "required_clubs": 8,
+     "sufficient": true
+    }
+   },
+   {
+    "metric_id": "travel_miles",
+    "label": "Travel Miles",
+    "direction": "lower",
+    "value": 23913.5,
+    "display": "23914",
+    "rank": 22,
+    "team": "UTA",
+    "team_name": "Utah Mammoth",
+    "unit": "miles",
+    "precision": {
+     "style": "integer",
+     "locale": true,
+     "suffix": " mi"
+    },
+    "missing": "omit",
+    "numerator": null,
+    "denominator": null,
+    "games_played": 40,
+    "eligible_population": "current",
+    "season": "20262027",
+    "competition_type": "regular",
+    "game_type": "regular",
+    "club_versus_franchise_scope": "club",
+    "temporal_cutoff": "2026-12-27",
+    "cutoff": "2026-12-27",
+    "source_authority": "command_profiles+overlay",
+    "source": "command_profiles+overlay",
+    "revision": "2026-12-27",
+    "freshness": "current",
+    "qualification": "qualified",
+    "formula": "Sum of venue-to-venue miles in the schedule window",
+    "authority": "statistical-authority-v1",
+    "notes": null,
+    "rank_cohort": {
+     "ranked_clubs": 32,
+     "required_clubs": 8,
+     "sufficient": true
+    }
+   },
+   {
+    "metric_id": "back_to_backs",
+    "label": "Back To Backs",
+    "direction": "lower",
+    "value": 5,
+    "display": "5.00",
+    "rank": 15,
+    "team": "UTA",
+    "team_name": "Utah Mammoth",
+    "unit": "games",
+    "precision": {
+     "style": "tenths"
+    },
+    "missing": "omit",
+    "numerator": null,
+    "denominator": null,
+    "games_played": 40,
+    "eligible_population": "current",
+    "season": "20262027",
+    "competition_type": "regular",
+    "game_type": "regular",
+    "club_versus_franchise_scope": "club",
+    "temporal_cutoff": "2026-12-27",
+    "cutoff": "2026-12-27",
+    "source_authority": "command_profiles+overlay",
+    "source": "command_profiles+overlay",
+    "revision": "2026-12-27",
+    "freshness": "current",
+    "qualification": "qualified",
+    "formula": "Count of back-to-back games",
+    "authority": "statistical-authority-v1",
+    "notes": null,
+    "rank_cohort": {
+     "ranked_clubs": 32,
+     "required_clubs": 8,
+     "sufficient": true
+    }
+   },
+   {
+    "metric_id": "median_recovery_hours",
+    "label": "Median Recovery Hours",
+    "direction": "higher",
+    "value": 43.72,
+    "display": "43.72",
+    "rank": 25,
+    "team": "UTA",
+    "team_name": "Utah Mammoth",
+    "unit": "hours",
+    "precision": {
+     "style": "fixed",
+     "digits": 1,
+     "suffix": "h"
+    },
+    "missing": "omit",
+    "numerator": null,
+    "denominator": null,
+    "games_played": 40,
+    "eligible_population": "current",
+    "season": "20262027",
+    "competition_type": "regular",
+    "game_type": "regular",
+    "club_versus_franchise_scope": "club",
+    "temporal_cutoff": "2026-12-27",
+    "cutoff": "2026-12-27",
+    "source_authority": "command_profiles+overlay",
+    "source": "command_profiles+overlay",
+    "revision": "2026-12-27",
+    "freshness": "current",
+    "qualification": "qualified",
+    "formula": "Median recovery hours between games",
+    "authority": "statistical-authority-v1",
+    "notes": null,
+    "rank_cohort": {
+     "ranked_clubs": 32,
+     "required_clubs": 8,
+     "sufficient": true
+    }
+   },
+   {
+    "metric_id": "rest_disadvantages",
+    "label": "Rest Disadvantages",
+    "direction": "lower",
+    "value": 18,
+    "display": "18.00",
+    "rank": 31,
+    "team": "UTA",
+    "team_name": "Utah Mammoth",
+    "unit": "games",
+    "precision": {
+     "style": "tenths"
+    },
+    "missing": "omit",
+    "numerator": null,
+    "denominator": null,
+    "games_played": 40,
+    "eligible_population": "current",
+    "season": "20262027",
+    "competition_type": "regular",
+    "game_type": "regular",
+    "club_versus_franchise_scope": "club",
+    "temporal_cutoff": "2026-12-27",
+    "cutoff": "2026-12-27",
+    "source_authority": "command_profiles+overlay",
+    "source": "command_profiles+overlay",
+    "revision": "2026-12-27",
+    "freshness": "current",
+    "qualification": "qualified",
+    "formula": "Count of games with a rest edge of −3 hours or worse",
+    "authority": "statistical-authority-v1",
+    "notes": null,
+    "rank_cohort": {
+     "ranked_clubs": 32,
+     "required_clubs": 8,
+     "sufficient": true
+    }
+   }
+  ],
+  "team_name": "Utah Mammoth",
+  "games_played": 40,
+  "goal_population": {
+   "standings_includes_shootout_deciding_goals": true,
+   "statistical_excludes_shootout_deciding_goals": true,
+   "note": "GF/G and GA/G follow standings. SH% and team SV% use statistical Reg+OT goals when available."
+  },
+  "shutout_definition": "team_shutout_wins",
+  "save_percentage_population": "team_all_shot_sv",
+  "population": "team_all_shot_sv",
+  "goalie_population": "goalie_only_sv",
+  "answer_ref": "DIG-20261227-4dd29430de76"
+ },
+ "coverage": {
+  "metrics": {
+   "goals_for_per_game": {
+    "status": "published"
+   },
+   "goals_against_per_game": {
+    "status": "published"
+   },
+   "shots_for_per_game": {
+    "status": "published"
+   },
+   "shots_against_per_game": {
+    "status": "published"
+   },
+   "shooting_pct": {
+    "status": "published"
+   },
+   "power_play_pct": {
+    "status": "published"
+   },
+   "penalty_kill_pct": {
+    "status": "published"
+   },
+   "shutouts": {
+    "status": "published"
+   },
+   "team_save_percentage": {
+    "status": "published"
+   },
+   "travel_miles": {
+    "status": "published"
+   },
+   "back_to_backs": {
+    "status": "published"
+   },
+   "median_recovery_hours": {
+    "status": "published"
+   },
+   "rest_disadvantages": {
+    "status": "published"
+   }
+  },
+  "status": "complete",
+  "distinguish": {
+   "verified_zero": false,
+   "unavailable": false,
+   "partial_coverage": false,
+   "insufficient_comparison_cohort": false,
+   "small_sample_descriptive": false,
+   "unqualified_comparative_conclusion": false
+  }
+ },
+ "freshness": {
+  "as_of": "2026-12-27T15:00:37.776451+00:00",
+  "source": "command_profiles",
+  "stale": false,
+  "known": true,
+  "partial": false,
+  "request_at": "2026-12-27T15:46:03.042933+00:00",
+  "computed_at": "2026-12-27T15:46:03.811310+00:00",
+  "source_as_of": "2026-12-27T15:00:37.776451+00:00",
+  "cache_hit": true,
+  "sources": [
+   {
+    "table": "command_profiles",
+    "as_of": "2026-12-27T15:00:37.776451+00:00",
+    "known": true
+   }
+  ]
+ },
+ "computation_version": "dig-computation-v1",
+ "methodology": {
+  "ref": "metric-authority-v1",
+  "metrics": [
+   {
+    "key": "goals_for_per_game",
+    "label": "Goals For / Game",
+    "unit": "goals / game",
+    "direction": "high",
+    "formula": "Goals for ÷ games played",
+    "missing": "omit",
+    "caveat": "Season scoring rate. An outcome, not shot or chance quality."
+   },
+   {
+    "key": "goals_against_per_game",
+    "label": "Goals Against / Game",
+    "unit": "goals against / game",
+    "direction": "low",
+    "formula": "Goals against ÷ games played",
+    "missing": "omit",
+    "caveat": "Mixes team defense and goaltending. Prevention outcome, not a save metric."
+   },
+   {
+    "key": "shots_for_per_game",
+    "label": "Shots For / Game",
+    "unit": "shots / game",
+    "direction": "high",
+    "formula": "Shots for ÷ games played",
+    "missing": "omit",
+    "caveat": "Shot volume generated, not chance quality. Process signal for generation; not expected goals."
+   },
+   {
+    "key": "shots_against_per_game",
+    "label": "Shots Against / Game",
+    "unit": "shots against / game",
+    "direction": "low",
+    "formula": "Shots against ÷ games played",
+    "missing": "omit",
+    "caveat": "Shot volume allowed, not chance quality. Process signal for suppression; not expected goals."
+   },
+   {
+    "key": "shooting_pct",
+    "label": "Shooting %",
+    "unit": "shooting percent",
+    "direction": "high",
+    "formula": "Goals for ÷ shots for",
+    "missing": "omit",
+    "caveat": "Team finishing rate. Outcome of shot volume and conversion, not chance quality."
+   },
+   {
+    "key": "power_play_pct",
+    "label": "Power Play %",
+    "unit": "power-play percent",
+    "direction": "high",
+    "formula": "Power-play goals ÷ power-play opportunities",
+    "missing": "omit",
+    "caveat": "Special-teams conversion. Supporting evidence for offense, not even-strength process."
+   },
+   {
+    "key": "penalty_kill_pct",
+    "label": "Penalty Kill %",
+    "unit": "penalty-kill percent",
+    "direction": "high",
+    "formula": "Penalty kills ÷ times shorthanded",
+    "missing": "omit",
+    "caveat": "Special-teams prevention. Supporting evidence for defense, not the defining suppression metric."
+   },
+   {
+    "key": "shutouts",
+    "label": "Shutouts",
+    "unit": "games",
+    "direction": "high",
+    "formula": "Count of team shutout wins (opponent final score 0)",
+    "missing": "omit",
+    "caveat": "Team shutout wins, not goalie shutout totals. Sparse and volatile; supporting evidence for goaltending, not the rate."
+   },
+   {
+    "key": "team_save_percentage",
+    "label": "Save Percentage",
+    "unit": "save percentage",
+    "direction": "high",
+    "formula": "Saves ÷ shots against",
+    "missing": "omit",
+    "caveat": "Team result. Influenced by goalie usage and defensive environment. Not 5-on-5 or high-danger save percentage."
+   },
+   {
+    "key": "travel_miles",
+    "label": "Travel",
+    "unit": "miles",
+    "direction": "low",
+    "formula": "Sum of venue-to-venue miles in the schedule window",
+    "missing": "omit",
+    "caveat": "Schedule burden, not team quality. Lower miles is a lighter load, not a better club."
+   },
+   {
+    "key": "back_to_backs",
+    "label": "Back-to-backs",
+    "unit": "games",
+    "direction": "low",
+    "formula": "Count of back-to-back games",
+    "missing": "omit",
+    "caveat": "Schedule burden. Consecutive-night density, not performance."
+   },
+   {
+    "key": "median_recovery_hours",
+    "label": "Median recovery",
+    "unit": "hours",
+    "direction": "high",
+    "formula": "Median recovery hours between games",
+    "missing": "omit",
+    "caveat": "Higher median rest is a lighter burden, not a quality ranking."
+   },
+   {
+    "key": "rest_disadvantages",
+    "label": "Rest disadvantages",
+    "unit": "games",
+    "direction": "low",
+    "formula": "Count of games with a rest edge of −3 hours or worse",
+    "missing": "omit",
+    "caveat": "Schedule burden versus the opponent's rest. Contextual, not a playing metric."
+   }
+  ],
+  "sources": [
+   "command_profiles",
+   "team_stat_summaries",
+   "boxscore_snapshots",
+   "goalie_season_summaries",
+   "team_stats",
+   "standings_snapshots",
+   "raw_nhl_game_right_rails",
+   "schedule_pressure"
+  ],
+  "source_authority": "command_profiles",
+  "schedule_window": "season_to_date",
+  "travel": "estimate",
+  "observed_or_derived": "observed",
+  "population": "current",
+  "shutouts": "team_shutout_wins",
+  "goals": {
+   "standings": "includes_shootout_deciding_goals",
+   "statistical": "excludes_shootout_deciding_goals"
+  }
+ },
+ "evidence": [
+  {
+   "id": "team:uta",
+   "kind": "team",
+   "title": "UTA",
+   "season": "20262027",
+   "source_authority": "command_profiles+overlay",
+   "observed_or_derived": "observed"
+  }
+ ],
+ "warnings": [],
+ "omissions": [],
+ "answer_ref": "DIG-20261227-4dd29430de76"
+}

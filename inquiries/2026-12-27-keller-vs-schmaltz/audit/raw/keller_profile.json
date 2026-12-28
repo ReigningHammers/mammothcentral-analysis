@@ -1,0 +1,168 @@
+{
+ "contract_version": "dig.v1",
+ "capability_id": "dig.player.profile",
+ "request_id": "mcp-e2c10be9f0ae4da383a2b4155996c812",
+ "entities": [
+  {
+   "canonical_id": "player:8479343",
+   "kind": "player",
+   "ref": "8479343",
+   "display": "Clayton Keller",
+   "position": "RW",
+   "position_group": "skater",
+   "current_team": "UTA",
+   "historical_teams": [],
+   "operations": [
+    "profile"
+   ],
+   "coverage": {
+    "identity": "complete",
+    "statistics": "available"
+   },
+   "source": "seed+db"
+  }
+ ],
+ "arguments": {
+  "player_id": 8479343,
+  "season": "20262027",
+  "position": "RW"
+ },
+ "result": {
+  "identity": {
+   "canonical_id": "player:8479343",
+   "kind": "player",
+   "ref": "8479343",
+   "display": "Clayton Keller",
+   "position": "RW",
+   "position_group": "skater",
+   "current_team": "UTA",
+   "historical_teams": [],
+   "operations": [
+    "profile"
+   ],
+   "coverage": {
+    "identity": "complete",
+    "statistics": "available"
+   },
+   "source": "seed+db"
+  },
+  "statistics": {
+   "player_id": 8479343,
+   "team_id": 68,
+   "team_abbrev": "UTA",
+   "season": "20262027",
+   "games_played": 39,
+   "goals": 8,
+   "assists": 31,
+   "points": 39,
+   "shots": 88,
+   "toi_seconds": null,
+   "player_name": "Clayton Keller",
+   "position_code": "R",
+   "game_type": "regular",
+   "save_percentage": null,
+   "saves": null,
+   "shots_against": null,
+   "goals_against": null,
+   "starts": null,
+   "shooting_pct": 9.1,
+   "updated_at": "2026-12-27T11:40:37.615865+00:00",
+   "source_table": "player_stat_summaries",
+   "population": "skater_season",
+   "goalie_population": "not_applicable",
+   "metric_units": {
+    "save_percentage": "ratio_0_1",
+    "shooting_pct": "percent_0_100",
+    "toi_seconds": "seconds"
+   },
+   "statistical_position": "R",
+   "roster_position": "RW"
+  },
+  "position": "RW"
+ },
+ "coverage": {
+  "metrics": {
+   "saves": {
+    "status": "not_applicable"
+   },
+   "shots_against": {
+    "status": "not_applicable"
+   },
+   "goals_against": {
+    "status": "not_applicable"
+   },
+   "save_percentage": {
+    "status": "not_applicable"
+   },
+   "starts": {
+    "status": "not_applicable"
+   },
+   "games_started": {
+    "status": "not_applicable"
+   },
+   "goals": {
+    "status": "published",
+    "value": 8
+   },
+   "assists": {
+    "status": "published",
+    "value": 31
+   },
+   "points": {
+    "status": "published",
+    "value": 39
+   },
+   "shots": {
+    "status": "published",
+    "value": 88
+   },
+   "position": {
+    "status": "partial"
+   }
+  },
+  "status": "partial",
+  "distinguish": {
+   "verified_zero": false,
+   "unavailable": false,
+   "partial_coverage": true,
+   "insufficient_comparison_cohort": false,
+   "small_sample_descriptive": false,
+   "unqualified_comparative_conclusion": false
+  }
+ },
+ "freshness": {
+  "as_of": "2026-12-27T11:40:37.615865+00:00",
+  "source": "player_stat_summaries",
+  "stale": null,
+  "known": true,
+  "partial": false,
+  "request_at": "2026-12-27T15:44:50.692636+00:00",
+  "computed_at": "2026-12-27T15:44:50.692636+00:00",
+  "source_as_of": "2026-12-27T11:40:37.615865+00:00",
+  "cache_hit": false,
+  "sources": [
+   {
+    "table": "player_stat_summaries",
+    "as_of": "2026-12-27T11:40:37.615865+00:00",
+    "known": true
+   }
+  ]
+ },
+ "computation_version": "dig-computation-v1",
+ "methodology": {
+  "ref": "player-season-v1",
+  "sources": [
+   "player_stats",
+   "player_stat_summaries"
+  ]
+ },
+ "evidence": [
+  {
+   "source": "player_season",
+   "player_id": 8479343,
+   "season": "20262027"
+  }
+ ],
+ "warnings": [],
+ "omissions": []
+}

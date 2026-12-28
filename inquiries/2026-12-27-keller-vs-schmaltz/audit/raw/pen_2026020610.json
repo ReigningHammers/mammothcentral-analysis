@@ -1,0 +1,1117 @@
+{
+ "contract_version": "dig.v1",
+ "capability_id": "dig.penalty.game",
+ "request_id": "mcp-5605eea4e8fe47488e9756ab14dd31bd",
+ "entities": [
+  {
+   "canonical_id": "game:2026020610",
+   "kind": "game",
+   "ref": "2026020610",
+   "operations": [
+    "summary",
+    "events"
+   ],
+   "coverage": {
+    "identity": "complete",
+    "record": "not_loaded"
+   }
+  }
+ ],
+ "arguments": {
+  "game_id": 2026020610,
+  "season": "20262027",
+  "desc_key": null,
+  "infraction_type": null
+ },
+ "result": {
+  "available": true,
+  "game_id": 2026020610,
+  "season": "20262027",
+  "home_abbrev": "LAK",
+  "away_abbrev": "UTA",
+  "status": "FINAL",
+  "lifecycle": "final",
+  "crew": [
+   {
+    "official_id": "name:referee:trevor-hanson",
+    "role": "REFEREE",
+    "full_name": "Trevor Hanson",
+    "sweater_number": 14,
+    "crew_slot": 1,
+    "publication": {
+     "status": "descriptive_observational",
+     "personal_call_attribution": false,
+     "context_adjusted_models": "unpublished",
+     "causal_bias_scoring": "unpublished"
+    },
+    "personal_call_attribution": false
+   },
+   {
+    "official_id": "name:referee:brandon-schrader",
+    "role": "REFEREE",
+    "full_name": "Brandon Schrader",
+    "sweater_number": 34,
+    "crew_slot": 2,
+    "publication": {
+     "status": "descriptive_observational",
+     "personal_call_attribution": false,
+     "context_adjusted_models": "unpublished",
+     "causal_bias_scoring": "unpublished"
+    },
+    "personal_call_attribution": false
+   },
+   {
+    "official_id": "name:linesman:ryan-gibbons",
+    "role": "LINESMAN",
+    "full_name": "Ryan Gibbons",
+    "sweater_number": 58,
+    "crew_slot": 1,
+    "publication": {
+     "status": "descriptive_observational",
+     "personal_call_attribution": false,
+     "context_adjusted_models": "unpublished",
+     "causal_bias_scoring": "unpublished"
+    },
+    "personal_call_attribution": false
+   },
+   {
+    "official_id": "name:linesman:brandon-gawryletz",
+    "role": "LINESMAN",
+    "full_name": "Brandon Gawryletz",
+    "sweater_number": 64,
+    "crew_slot": 2,
+    "publication": {
+     "status": "descriptive_observational",
+     "personal_call_attribution": false,
+     "context_adjusted_models": "unpublished",
+     "causal_bias_scoring": "unpublished"
+    },
+    "personal_call_attribution": false
+   }
+  ],
+  "intelligence": {
+   "version": "penalty_intelligence_v1",
+   "personal_call_attribution": false,
+   "lifecycle": "final",
+   "kpis": {
+    "assessed_penalties": 8,
+    "assessed_pim": 22,
+    "pim_complete": true,
+    "minors": 6,
+    "double_minors": 0,
+    "majors": 2,
+    "misconducts": 0,
+    "pp_opportunities": {
+     "available": false,
+     "home": null,
+     "away": null,
+     "total": null,
+     "source": "unavailable",
+     "methodology": "Published box-score PP opportunities required; penalty counts are not PP opportunities.",
+     "publication": {
+      "status": "descriptive_observational",
+      "personal_call_attribution": false,
+      "context_adjusted_models": "unpublished",
+      "causal_bias_scoring": "unpublished"
+     },
+     "personal_call_attribution": false
+    },
+    "recorded_special_teams_goals": 0,
+    "rates_publishable": true,
+    "publication": {
+     "status": "descriptive_observational",
+     "personal_call_attribution": false,
+     "context_adjusted_models": "unpublished",
+     "causal_bias_scoring": "unpublished"
+    },
+    "personal_call_attribution": false
+   },
+   "team_comparison": {
+    "home": {
+     "abbrev": "LAK",
+     "assessed": 3,
+     "pim": 9,
+     "pim_complete": true,
+     "publication": {
+      "status": "descriptive_observational",
+      "personal_call_attribution": false,
+      "context_adjusted_models": "unpublished",
+      "causal_bias_scoring": "unpublished"
+     },
+     "personal_call_attribution": false
+    },
+    "away": {
+     "abbrev": "UTA",
+     "assessed": 5,
+     "pim": 13,
+     "pim_complete": true,
+     "publication": {
+      "status": "descriptive_observational",
+      "personal_call_attribution": false,
+      "context_adjusted_models": "unpublished",
+      "causal_bias_scoring": "unpublished"
+     },
+     "personal_call_attribution": false
+    },
+    "unknown_owner": 0,
+    "by_period": {
+     "P1": {
+      "home": 3,
+      "away": 3,
+      "unknown": 0,
+      "publication": {
+       "status": "descriptive_observational",
+       "personal_call_attribution": false,
+       "context_adjusted_models": "unpublished",
+       "causal_bias_scoring": "unpublished"
+      },
+      "personal_call_attribution": false
+     },
+     "P3": {
+      "home": 0,
+      "away": 2,
+      "unknown": 0,
+      "publication": {
+       "status": "descriptive_observational",
+       "personal_call_attribution": false,
+       "context_adjusted_models": "unpublished",
+       "causal_bias_scoring": "unpublished"
+      },
+      "personal_call_attribution": false
+     },
+     "publication": {
+      "status": "descriptive_observational",
+      "personal_call_attribution": false,
+      "context_adjusted_models": "unpublished",
+      "causal_bias_scoring": "unpublished"
+     },
+     "personal_call_attribution": false
+    },
+    "infraction_matrix": {
+     "hooking": {
+      "home": 1,
+      "away": 0,
+      "unknown": 0,
+      "publication": {
+       "status": "descriptive_observational",
+       "personal_call_attribution": false,
+       "context_adjusted_models": "unpublished",
+       "causal_bias_scoring": "unpublished"
+      },
+      "personal_call_attribution": false
+     },
+     "too-many-men-on-the-ice": {
+      "home": 0,
+      "away": 1,
+      "unknown": 0,
+      "publication": {
+       "status": "descriptive_observational",
+       "personal_call_attribution": false,
+       "context_adjusted_models": "unpublished",
+       "causal_bias_scoring": "unpublished"
+      },
+      "personal_call_attribution": false
+     },
+     "fighting": {
+      "home": 1,
+      "away": 1,
+      "unknown": 0,
+      "publication": {
+       "status": "descriptive_observational",
+       "personal_call_attribution": false,
+       "context_adjusted_models": "unpublished",
+       "causal_bias_scoring": "unpublished"
+      },
+      "personal_call_attribution": false
+     },
+     "tripping": {
+      "home": 0,
+      "away": 2,
+      "unknown": 0,
+      "publication": {
+       "status": "descriptive_observational",
+       "personal_call_attribution": false,
+       "context_adjusted_models": "unpublished",
+       "causal_bias_scoring": "unpublished"
+      },
+      "personal_call_attribution": false
+     },
+     "embellishment": {
+      "home": 1,
+      "away": 0,
+      "unknown": 0,
+      "publication": {
+       "status": "descriptive_observational",
+       "personal_call_attribution": false,
+       "context_adjusted_models": "unpublished",
+       "causal_bias_scoring": "unpublished"
+      },
+      "personal_call_attribution": false
+     },
+     "delaying-game-puck-over-glass": {
+      "home": 0,
+      "away": 1,
+      "unknown": 0,
+      "publication": {
+       "status": "descriptive_observational",
+       "personal_call_attribution": false,
+       "context_adjusted_models": "unpublished",
+       "causal_bias_scoring": "unpublished"
+      },
+      "personal_call_attribution": false
+     },
+     "publication": {
+      "status": "descriptive_observational",
+      "personal_call_attribution": false,
+      "context_adjusted_models": "unpublished",
+      "causal_bias_scoring": "unpublished"
+     },
+     "personal_call_attribution": false
+    },
+    "classification_counts": {
+     "minor": 5,
+     "bench_minor": 1,
+     "major": 2,
+     "publication": {
+      "status": "descriptive_observational",
+      "personal_call_attribution": false,
+      "context_adjusted_models": "unpublished",
+      "causal_bias_scoring": "unpublished"
+     },
+     "personal_call_attribution": false
+    },
+    "publication": {
+     "status": "descriptive_observational",
+     "personal_call_attribution": false,
+     "context_adjusted_models": "unpublished",
+     "causal_bias_scoring": "unpublished"
+    },
+    "personal_call_attribution": false
+   },
+   "player_discipline": [
+    {
+     "player_id": "8476441",
+     "team_abbrev": "LAK",
+     "team_side": "home",
+     "committed": 1,
+     "drawn": 1,
+     "served": 0,
+     "assessed_pim": 5,
+     "pim_complete": true,
+     "differential": 0,
+     "infractions_committed": {
+      "fighting": 1,
+      "publication": {
+       "status": "descriptive_observational",
+       "personal_call_attribution": false,
+       "context_adjusted_models": "unpublished",
+       "causal_bias_scoring": "unpublished"
+      },
+      "personal_call_attribution": false
+     },
+     "infractions_drawn": {
+      "fighting": 1,
+      "publication": {
+       "status": "descriptive_observational",
+       "personal_call_attribution": false,
+       "context_adjusted_models": "unpublished",
+       "causal_bias_scoring": "unpublished"
+      },
+      "personal_call_attribution": false
+     },
+     "player_name": "Joel Edmundson",
+     "sweater_number": 6,
+     "publication": {
+      "status": "descriptive_observational",
+      "personal_call_attribution": false,
+      "context_adjusted_models": "unpublished",
+      "causal_bias_scoring": "unpublished"
+     },
+     "personal_call_attribution": false
+    },
+    {
+     "player_id": "8477960",
+     "team_abbrev": "LAK",
+     "team_side": "home",
+     "committed": 1,
+     "drawn": 1,
+     "served": 0,
+     "assessed_pim": 2,
+     "pim_complete": true,
+     "differential": 0,
+     "infractions_committed": {
+      "embellishment": 1,
+      "publication": {
+       "status": "descriptive_observational",
+       "personal_call_attribution": false,
+       "context_adjusted_models": "unpublished",
+       "causal_bias_scoring": "unpublished"
+      },
+      "personal_call_attribution": false
+     },
+     "infractions_drawn": {
+      "tripping": 1,
+      "publication": {
+       "status": "descriptive_observational",
+       "personal_call_attribution": false,
+       "context_adjusted_models": "unpublished",
+       "causal_bias_scoring": "unpublished"
+      },
+      "personal_call_attribution": false
+     },
+     "player_name": "Adrian Kempe",
+     "sweater_number": 9,
+     "publication": {
+      "status": "descriptive_observational",
+      "personal_call_attribution": false,
+      "context_adjusted_models": "unpublished",
+      "causal_bias_scoring": "unpublished"
+     },
+     "personal_call_attribution": false
+    },
+    {
+     "player_id": "8480855",
+     "team_abbrev": "UTA",
+     "team_side": "away",
+     "committed": 1,
+     "drawn": 1,
+     "served": 0,
+     "assessed_pim": 5,
+     "pim_complete": true,
+     "differential": 0,
+     "infractions_committed": {
+      "fighting": 1,
+      "publication": {
+       "status": "descriptive_observational",
+       "personal_call_attribution": false,
+       "context_adjusted_models": "unpublished",
+       "causal_bias_scoring": "unpublished"
+      },
+      "personal_call_attribution": false
+     },
+     "infractions_drawn": {
+      "fighting": 1,
+      "publication": {
+       "status": "descriptive_observational",
+       "personal_call_attribution": false,
+       "context_adjusted_models": "unpublished",
+       "causal_bias_scoring": "unpublished"
+      },
+      "personal_call_attribution": false
+     },
+     "player_name": "Jack McBain",
+     "sweater_number": 22,
+     "publication": {
+      "status": "descriptive_observational",
+      "personal_call_attribution": false,
+      "context_adjusted_models": "unpublished",
+      "causal_bias_scoring": "unpublished"
+     },
+     "personal_call_attribution": false
+    },
+    {
+     "player_id": "8477346",
+     "team_abbrev": "UTA",
+     "team_side": "away",
+     "committed": 1,
+     "drawn": 0,
+     "served": 0,
+     "assessed_pim": 2,
+     "pim_complete": true,
+     "differential": -1,
+     "infractions_committed": {
+      "tripping": 1,
+      "publication": {
+       "status": "descriptive_observational",
+       "personal_call_attribution": false,
+       "context_adjusted_models": "unpublished",
+       "causal_bias_scoring": "unpublished"
+      },
+      "personal_call_attribution": false
+     },
+     "infractions_drawn": {
+      "publication": {
+       "status": "descriptive_observational",
+       "personal_call_attribution": false,
+       "context_adjusted_models": "unpublished",
+       "causal_bias_scoring": "unpublished"
+      },
+      "personal_call_attribution": false
+     },
+     "player_name": "MacKenzie Weegar",
+     "sweater_number": 52,
+     "publication": {
+      "status": "descriptive_observational",
+      "personal_call_attribution": false,
+      "context_adjusted_models": "unpublished",
+      "causal_bias_scoring": "unpublished"
+     },
+     "personal_call_attribution": false
+    },
+    {
+     "player_id": "8477942",
+     "team_abbrev": null,
+     "team_side": null,
+     "committed": 0,
+     "drawn": 1,
+     "served": 0,
+     "assessed_pim": null,
+     "pim_complete": true,
+     "differential": 1,
+     "infractions_committed": {
+      "publication": {
+       "status": "descriptive_observational",
+       "personal_call_attribution": false,
+       "context_adjusted_models": "unpublished",
+       "causal_bias_scoring": "unpublished"
+      },
+      "personal_call_attribution": false
+     },
+     "infractions_drawn": {
+      "tripping": 1,
+      "publication": {
+       "status": "descriptive_observational",
+       "personal_call_attribution": false,
+       "context_adjusted_models": "unpublished",
+       "causal_bias_scoring": "unpublished"
+      },
+      "personal_call_attribution": false
+     },
+     "player_name": "Kevin Fiala",
+     "sweater_number": 22,
+     "publication": {
+      "status": "descriptive_observational",
+      "personal_call_attribution": false,
+      "context_adjusted_models": "unpublished",
+      "causal_bias_scoring": "unpublished"
+     },
+     "personal_call_attribution": false
+    },
+    {
+     "player_id": "8478872",
+     "team_abbrev": "UTA",
+     "team_side": "away",
+     "committed": 1,
+     "drawn": 0,
+     "served": 0,
+     "assessed_pim": 2,
+     "pim_complete": true,
+     "differential": -1,
+     "infractions_committed": {
+      "delaying-game-puck-over-glass": 1,
+      "publication": {
+       "status": "descriptive_observational",
+       "personal_call_attribution": false,
+       "context_adjusted_models": "unpublished",
+       "causal_bias_scoring": "unpublished"
+      },
+      "personal_call_attribution": false
+     },
+     "infractions_drawn": {
+      "publication": {
+       "status": "descriptive_observational",
+       "personal_call_attribution": false,
+       "context_adjusted_models": "unpublished",
+       "causal_bias_scoring": "unpublished"
+      },
+      "personal_call_attribution": false
+     },
+     "player_name": "Karel Vejmelka",
+     "sweater_number": 70,
+     "publication": {
+      "status": "descriptive_observational",
+      "personal_call_attribution": false,
+      "context_adjusted_models": "unpublished",
+      "causal_bias_scoring": "unpublished"
+     },
+     "personal_call_attribution": false
+    },
+    {
+     "player_id": "8479343",
+     "team_abbrev": null,
+     "team_side": null,
+     "committed": 0,
+     "drawn": 1,
+     "served": 0,
+     "assessed_pim": null,
+     "pim_complete": true,
+     "differential": 1,
+     "infractions_committed": {
+      "publication": {
+       "status": "descriptive_observational",
+       "personal_call_attribution": false,
+       "context_adjusted_models": "unpublished",
+       "causal_bias_scoring": "unpublished"
+      },
+      "personal_call_attribution": false
+     },
+     "infractions_drawn": {
+      "hooking": 1,
+      "publication": {
+       "status": "descriptive_observational",
+       "personal_call_attribution": false,
+       "context_adjusted_models": "unpublished",
+       "causal_bias_scoring": "unpublished"
+      },
+      "personal_call_attribution": false
+     },
+     "player_name": "Clayton Keller",
+     "sweater_number": 9,
+     "publication": {
+      "status": "descriptive_observational",
+      "personal_call_attribution": false,
+      "context_adjusted_models": "unpublished",
+      "causal_bias_scoring": "unpublished"
+     },
+     "personal_call_attribution": false
+    },
+    {
+     "player_id": "8479977",
+     "team_abbrev": "UTA",
+     "team_side": "away",
+     "committed": 1,
+     "drawn": 0,
+     "served": 0,
+     "assessed_pim": 2,
+     "pim_complete": true,
+     "differential": -1,
+     "infractions_committed": {
+      "tripping": 1,
+      "publication": {
+       "status": "descriptive_observational",
+       "personal_call_attribution": false,
+       "context_adjusted_models": "unpublished",
+       "causal_bias_scoring": "unpublished"
+      },
+      "personal_call_attribution": false
+     },
+     "infractions_drawn": {
+      "publication": {
+       "status": "descriptive_observational",
+       "personal_call_attribution": false,
+       "context_adjusted_models": "unpublished",
+       "causal_bias_scoring": "unpublished"
+      },
+      "personal_call_attribution": false
+     },
+     "player_name": "Kailer Yamamoto",
+     "sweater_number": 56,
+     "publication": {
+      "status": "descriptive_observational",
+      "personal_call_attribution": false,
+      "context_adjusted_models": "unpublished",
+      "causal_bias_scoring": "unpublished"
+     },
+     "personal_call_attribution": false
+    },
+    {
+     "player_id": "8482124",
+     "team_abbrev": "LAK",
+     "team_side": "home",
+     "committed": 1,
+     "drawn": 0,
+     "served": 0,
+     "assessed_pim": 2,
+     "pim_complete": true,
+     "differential": -1,
+     "infractions_committed": {
+      "hooking": 1,
+      "publication": {
+       "status": "descriptive_observational",
+       "personal_call_attribution": false,
+       "context_adjusted_models": "unpublished",
+       "causal_bias_scoring": "unpublished"
+      },
+      "personal_call_attribution": false
+     },
+     "infractions_drawn": {
+      "publication": {
+       "status": "descriptive_observational",
+       "personal_call_attribution": false,
+       "context_adjusted_models": "unpublished",
+       "causal_bias_scoring": "unpublished"
+      },
+      "personal_call_attribution": false
+     },
+     "player_name": "Quinton Byfield",
+     "sweater_number": 55,
+     "publication": {
+      "status": "descriptive_observational",
+      "personal_call_attribution": false,
+      "context_adjusted_models": "unpublished",
+      "causal_bias_scoring": "unpublished"
+     },
+     "personal_call_attribution": false
+    },
+    {
+     "player_id": "8477951",
+     "team_abbrev": null,
+     "team_side": null,
+     "committed": 0,
+     "drawn": 0,
+     "served": 1,
+     "assessed_pim": null,
+     "pim_complete": true,
+     "differential": 0,
+     "infractions_committed": {
+      "publication": {
+       "status": "descriptive_observational",
+       "personal_call_attribution": false,
+       "context_adjusted_models": "unpublished",
+       "causal_bias_scoring": "unpublished"
+      },
+      "personal_call_attribution": false
+     },
+     "infractions_drawn": {
+      "publication": {
+       "status": "descriptive_observational",
+       "personal_call_attribution": false,
+       "context_adjusted_models": "unpublished",
+       "causal_bias_scoring": "unpublished"
+      },
+      "personal_call_attribution": false
+     },
+     "player_name": "Nick Schmaltz",
+     "sweater_number": 8,
+     "publication": {
+      "status": "descriptive_observational",
+      "personal_call_attribution": false,
+      "context_adjusted_models": "unpublished",
+      "causal_bias_scoring": "unpublished"
+     },
+     "personal_call_attribution": false
+    },
+    {
+     "player_id": "8485594",
+     "team_abbrev": null,
+     "team_side": null,
+     "committed": 0,
+     "drawn": 0,
+     "served": 1,
+     "assessed_pim": null,
+     "pim_complete": true,
+     "differential": 0,
+     "infractions_committed": {
+      "publication": {
+       "status": "descriptive_observational",
+       "personal_call_attribution": false,
+       "context_adjusted_models": "unpublished",
+       "causal_bias_scoring": "unpublished"
+      },
+      "personal_call_attribution": false
+     },
+     "infractions_drawn": {
+      "publication": {
+       "status": "descriptive_observational",
+       "personal_call_attribution": false,
+       "context_adjusted_models": "unpublished",
+       "causal_bias_scoring": "unpublished"
+      },
+      "personal_call_attribution": false
+     },
+     "player_name": "Yegor Borikov",
+     "sweater_number": 65,
+     "publication": {
+      "status": "descriptive_observational",
+      "personal_call_attribution": false,
+      "context_adjusted_models": "unpublished",
+      "causal_bias_scoring": "unpublished"
+     },
+     "personal_call_attribution": false
+    }
+   ],
+   "consequences": {
+    "pp_opportunities": {
+     "available": false,
+     "home": null,
+     "away": null,
+     "total": null,
+     "source": "unavailable",
+     "methodology": "Published box-score PP opportunities required; penalty counts are not PP opportunities.",
+     "publication": {
+      "status": "descriptive_observational",
+      "personal_call_attribution": false,
+      "context_adjusted_models": "unpublished",
+      "causal_bias_scoring": "unpublished"
+     },
+     "personal_call_attribution": false
+    },
+    "recorded_pp_goals": 0,
+    "coincidental_or_offsetting": 0,
+    "manpower_advantage_intervals": null,
+    "manpower_disadvantage_time": null,
+    "note": "Power-play opportunities use published box-score totals when available. Positive penalty duration alone does not establish a manpower advantage.",
+    "invented_from_duration": false,
+    "publication": {
+     "status": "descriptive_observational",
+     "personal_call_attribution": false,
+     "context_adjusted_models": "unpublished",
+     "causal_bias_scoring": "unpublished"
+    },
+    "personal_call_attribution": false
+   },
+   "coverage": {
+    "status": "complete",
+    "verified_zero_penalties": false,
+    "event_coverage_complete": true,
+    "events_readable": true,
+    "rates_publishable": true,
+    "note": null,
+    "publication": {
+     "status": "descriptive_observational",
+     "personal_call_attribution": false,
+     "context_adjusted_models": "unpublished",
+     "causal_bias_scoring": "unpublished"
+    },
+    "personal_call_attribution": false
+   },
+   "events": [
+    {
+     "type_code": "MIN",
+     "duration": 2,
+     "duration_available": true,
+     "desc_key": "hooking",
+     "classification": "minor",
+     "is_minor": true,
+     "is_double_minor": false,
+     "is_major": false,
+     "is_misconduct": false,
+     "is_unknown": false,
+     "coincidental": false,
+     "owner_raw": "LAK",
+     "committed_by_player_id": 8482124,
+     "drawn_by_player_id": 8479343,
+     "served_by_player_id": null,
+     "official_id": null,
+     "period": 1,
+     "period_type": "REG",
+     "time_remaining": "18:03",
+     "time_in_period": "01:57",
+     "game_id": 2026020610,
+     "event_id": "35",
+     "publication": {
+      "status": "descriptive_observational",
+      "personal_call_attribution": false,
+      "context_adjusted_models": "unpublished",
+      "causal_bias_scoring": "unpublished"
+     },
+     "personal_call_attribution": false
+    },
+    {
+     "type_code": "BEN",
+     "duration": 2,
+     "duration_available": true,
+     "desc_key": "too-many-men-on-the-ice",
+     "classification": "bench_minor",
+     "is_minor": true,
+     "is_double_minor": false,
+     "is_major": false,
+     "is_misconduct": false,
+     "is_unknown": false,
+     "coincidental": false,
+     "owner_raw": "UTA",
+     "committed_by_player_id": null,
+     "drawn_by_player_id": null,
+     "served_by_player_id": 8485594,
+     "official_id": null,
+     "period": 1,
+     "period_type": "REG",
+     "time_remaining": "14:16",
+     "time_in_period": "05:44",
+     "game_id": 2026020610,
+     "event_id": "79",
+     "publication": {
+      "status": "descriptive_observational",
+      "personal_call_attribution": false,
+      "context_adjusted_models": "unpublished",
+      "causal_bias_scoring": "unpublished"
+     },
+     "personal_call_attribution": false
+    },
+    {
+     "type_code": "MAJ",
+     "duration": 5,
+     "duration_available": true,
+     "desc_key": "fighting",
+     "classification": "major",
+     "is_minor": false,
+     "is_double_minor": false,
+     "is_major": true,
+     "is_misconduct": false,
+     "is_unknown": false,
+     "coincidental": false,
+     "owner_raw": "LAK",
+     "committed_by_player_id": 8476441,
+     "drawn_by_player_id": 8480855,
+     "served_by_player_id": null,
+     "official_id": null,
+     "period": 1,
+     "period_type": "REG",
+     "time_remaining": "10:30",
+     "time_in_period": "09:30",
+     "game_id": 2026020610,
+     "event_id": "132",
+     "publication": {
+      "status": "descriptive_observational",
+      "personal_call_attribution": false,
+      "context_adjusted_models": "unpublished",
+      "causal_bias_scoring": "unpublished"
+     },
+     "personal_call_attribution": false
+    },
+    {
+     "type_code": "MAJ",
+     "duration": 5,
+     "duration_available": true,
+     "desc_key": "fighting",
+     "classification": "major",
+     "is_minor": false,
+     "is_double_minor": false,
+     "is_major": true,
+     "is_misconduct": false,
+     "is_unknown": false,
+     "coincidental": false,
+     "owner_raw": "UTA",
+     "committed_by_player_id": 8480855,
+     "drawn_by_player_id": 8476441,
+     "served_by_player_id": null,
+     "official_id": null,
+     "period": 1,
+     "period_type": "REG",
+     "time_remaining": "10:30",
+     "time_in_period": "09:30",
+     "game_id": 2026020610,
+     "event_id": "134",
+     "publication": {
+      "status": "descriptive_observational",
+      "personal_call_attribution": false,
+      "context_adjusted_models": "unpublished",
+      "causal_bias_scoring": "unpublished"
+     },
+     "personal_call_attribution": false
+    },
+    {
+     "type_code": "MIN",
+     "duration": 2,
+     "duration_available": true,
+     "desc_key": "tripping",
+     "classification": "minor",
+     "is_minor": true,
+     "is_double_minor": false,
+     "is_major": false,
+     "is_misconduct": false,
+     "is_unknown": false,
+     "coincidental": false,
+     "owner_raw": "UTA",
+     "committed_by_player_id": 8479977,
+     "drawn_by_player_id": 8477960,
+     "served_by_player_id": null,
+     "official_id": null,
+     "period": 1,
+     "period_type": "REG",
+     "time_remaining": "02:45",
+     "time_in_period": "17:15",
+     "game_id": 2026020610,
+     "event_id": "248",
+     "publication": {
+      "status": "descriptive_observational",
+      "personal_call_attribution": false,
+      "context_adjusted_models": "unpublished",
+      "causal_bias_scoring": "unpublished"
+     },
+     "personal_call_attribution": false
+    },
+    {
+     "type_code": "MIN",
+     "duration": 2,
+     "duration_available": true,
+     "desc_key": "embellishment",
+     "classification": "minor",
+     "is_minor": true,
+     "is_double_minor": false,
+     "is_major": false,
+     "is_misconduct": false,
+     "is_unknown": false,
+     "coincidental": false,
+     "owner_raw": "LAK",
+     "committed_by_player_id": 8477960,
+     "drawn_by_player_id": null,
+     "served_by_player_id": null,
+     "official_id": null,
+     "period": 1,
+     "period_type": "REG",
+     "time_remaining": "02:45",
+     "time_in_period": "17:15",
+     "game_id": 2026020610,
+     "event_id": "252",
+     "publication": {
+      "status": "descriptive_observational",
+      "personal_call_attribution": false,
+      "context_adjusted_models": "unpublished",
+      "causal_bias_scoring": "unpublished"
+     },
+     "personal_call_attribution": false
+    },
+    {
+     "type_code": "MIN",
+     "duration": 2,
+     "duration_available": true,
+     "desc_key": "delaying-game-puck-over-glass",
+     "classification": "minor",
+     "is_minor": true,
+     "is_double_minor": false,
+     "is_major": false,
+     "is_misconduct": false,
+     "is_unknown": false,
+     "coincidental": false,
+     "owner_raw": "UTA",
+     "committed_by_player_id": 8478872,
+     "drawn_by_player_id": null,
+     "served_by_player_id": 8477951,
+     "official_id": null,
+     "period": 3,
+     "period_type": "REG",
+     "time_remaining": "14:33",
+     "time_in_period": "05:27",
+     "game_id": 2026020610,
+     "event_id": "654",
+     "publication": {
+      "status": "descriptive_observational",
+      "personal_call_attribution": false,
+      "context_adjusted_models": "unpublished",
+      "causal_bias_scoring": "unpublished"
+     },
+     "personal_call_attribution": false
+    },
+    {
+     "type_code": "MIN",
+     "duration": 2,
+     "duration_available": true,
+     "desc_key": "tripping",
+     "classification": "minor",
+     "is_minor": true,
+     "is_double_minor": false,
+     "is_major": false,
+     "is_misconduct": false,
+     "is_unknown": false,
+     "coincidental": false,
+     "owner_raw": "UTA",
+     "committed_by_player_id": 8477346,
+     "drawn_by_player_id": 8477942,
+     "served_by_player_id": null,
+     "official_id": null,
+     "period": 3,
+     "period_type": "REG",
+     "time_remaining": "12:25",
+     "time_in_period": "07:35",
+     "game_id": 2026020610,
+     "event_id": "672",
+     "publication": {
+      "status": "descriptive_observational",
+      "personal_call_attribution": false,
+      "context_adjusted_models": "unpublished",
+      "causal_bias_scoring": "unpublished"
+     },
+     "personal_call_attribution": false
+    }
+   ],
+   "computation_version": "officiating_penalty_authority_v2",
+   "publication": {
+    "status": "descriptive_observational",
+    "personal_call_attribution": false,
+    "context_adjusted_models": "unpublished",
+    "causal_bias_scoring": "unpublished"
+   }
+  },
+  "desc_key_filter": null,
+  "infraction_type_filter": null,
+  "unfiltered_penalty_rows": 8,
+  "filtered_penalty_rows": 8,
+  "officiating_href": "/games/2026020610?tab=officiating",
+  "personal_call_attribution": false,
+  "version": "penalty_intelligence_v1",
+  "trust": {
+   "status": "VERIFIED",
+   "coverage": "COMPLETE",
+   "freshness": "FRESH",
+   "sources": [
+    {
+     "name": "game_events",
+     "type": "CANONICAL",
+     "note": "Canonical game-event penalties; missing≠0; no personal call attribution.",
+     "publication": {
+      "status": "descriptive_observational",
+      "personal_call_attribution": false,
+      "context_adjusted_models": "unpublished",
+      "causal_bias_scoring": "unpublished"
+     },
+     "personal_call_attribution": false
+    }
+   ],
+   "publication": {
+    "status": "descriptive_observational",
+    "personal_call_attribution": false,
+    "context_adjusted_models": "unpublished",
+    "causal_bias_scoring": "unpublished"
+   },
+   "personal_call_attribution": false
+  },
+  "meta": {
+   "season": "2026–27",
+   "season_id": "20262027",
+   "generated_at": "2026-12-27T15:47:08.047180+00:00",
+   "last_refresh": "2026-12-27T15:47:08.047180+00:00",
+   "request_id": "1f11c63cca2f46b6b92d441a91693496",
+   "publication": {
+    "status": "descriptive_observational",
+    "personal_call_attribution": false,
+    "context_adjusted_models": "unpublished",
+    "causal_bias_scoring": "unpublished"
+   },
+   "personal_call_attribution": false
+  },
+  "publication": {
+   "status": "descriptive_observational",
+   "personal_call_attribution": false,
+   "context_adjusted_models": "unpublished",
+   "causal_bias_scoring": "unpublished"
+  }
+ },
+ "coverage": {
+  "status": "complete"
+ },
+ "freshness": {
+  "as_of": null,
+  "source": "penalty_intelligence",
+  "stale": null,
+  "known": false,
+  "partial": false,
+  "request_at": null,
+  "computed_at": null,
+  "source_as_of": null,
+  "cache_hit": null,
+  "sources": [
+   {
+    "table": "penalty_intelligence",
+    "as_of": null,
+    "known": false
+   }
+  ]
+ },
+ "computation_version": "dig-officiating-contracts-v1",
+ "methodology": {
+  "ref": "penalty-intelligence-v1",
+  "note": "Reuses penalty_authority / penalty_intelligence. Unknown is not zero."
+ },
+ "evidence": [
+  {
+   "kind": "game",
+   "id": "game:2026020610",
+   "source": "game_penalties"
+  }
+ ],
+ "warnings": [
+  "Crew association is not personal call attribution."
+ ],
+ "omissions": []
+}

@@ -1,0 +1,182 @@
+{
+ "contract_version": "dig.v1",
+ "capability_id": "dig.schedule.pressure",
+ "request_id": "mcp-c27dccaad08d4ad481a0e2cf30384c6f",
+ "entities": [
+  {
+   "canonical_id": "team:uta",
+   "kind": "team",
+   "ref": "UTA",
+   "display": "Utah Mammoth",
+   "team_id": 68,
+   "franchise_id": "franchise:uta-ari",
+   "lineage": "current_club",
+   "operations": [
+    "profile",
+    "compare",
+    "schedule_pressure",
+    "matrix"
+   ],
+   "coverage": {
+    "identity": "complete",
+    "statistics": "depends_on_season"
+   },
+   "current_club_team_id": 68,
+   "utah_era_team_id": 59,
+   "inactive_predecessor_team_id": 53,
+   "identity_scope": "current",
+   "lineage_note": "Current club is Utah Mammoth team 68. The 2024-25 Utah Hockey Club is team 59. Arizona Coyotes team 53 is inactive. Franchise lineage is not the current club.",
+   "timeline": [
+    {
+     "season": "20242025",
+     "team_id": 59,
+     "display": "Utah Hockey Club"
+    },
+    {
+     "season": "20252026",
+     "team_id": 68,
+     "display": "Utah Mammoth"
+    },
+    {
+     "season": "20262027",
+     "team_id": 68,
+     "display": "Utah Mammoth"
+    }
+   ]
+  }
+ ],
+ "arguments": {
+  "team": "UTA",
+  "season": "20262027",
+  "window": 10
+ },
+ "result": {
+  "team_abbrev": "UTA",
+  "team_name": "Utah Mammoth",
+  "window": {
+   "type": "next_games",
+   "count": 10
+  },
+  "requested_window": 10,
+  "executed_window": 10,
+  "game_count": 10,
+  "total_miles": 5972.1,
+  "back_to_back_count": 1,
+  "avg_recovery_hours": 55.41,
+  "pressure_score": 37.5,
+  "score": 37.5,
+  "classification": "Manageable",
+  "answer_mode": "team_summary",
+  "games": [
+   {
+    "game_id": "2026020610",
+    "date": "2026-12-27",
+    "opponent": "LAK",
+    "home_away": "away",
+    "status": "LIVE"
+   },
+   {
+    "game_id": "2026020634",
+    "date": "2026-12-30",
+    "opponent": "NJD",
+    "home_away": "home",
+    "status": "SCHEDULED"
+   },
+   {
+    "game_id": "2026020647",
+    "date": "2026-12-31",
+    "opponent": "COL",
+    "home_away": "home",
+    "status": "SCHEDULED"
+   },
+   {
+    "game_id": "2026020666",
+    "date": "2027-01-03",
+    "opponent": "VAN",
+    "home_away": "home",
+    "status": "SCHEDULED"
+   },
+   {
+    "game_id": "2026020686",
+    "date": "2027-01-06",
+    "opponent": "OTT",
+    "home_away": "home",
+    "status": "SCHEDULED"
+   },
+   {
+    "game_id": "2026020694",
+    "date": "2027-01-08",
+    "opponent": "DET",
+    "home_away": "away",
+    "status": "SCHEDULED"
+   },
+   {
+    "game_id": "2026020716",
+    "date": "2027-01-10",
+    "opponent": "WPG",
+    "home_away": "away",
+    "status": "SCHEDULED"
+   },
+   {
+    "game_id": "2026020732",
+    "date": "2027-01-13",
+    "opponent": "CHI",
+    "home_away": "away",
+    "status": "SCHEDULED"
+   },
+   {
+    "game_id": "2026020740",
+    "date": "2027-01-14",
+    "opponent": "DET",
+    "home_away": "home",
+    "status": "SCHEDULED"
+   },
+   {
+    "game_id": "2026020757",
+    "date": "2027-01-16",
+    "opponent": "LAK",
+    "home_away": "home",
+    "status": "SCHEDULED"
+   }
+  ]
+ },
+ "coverage": {
+  "status": "partial",
+  "distinguish": {
+   "verified_zero": false,
+   "unavailable": false,
+   "partial_coverage": true,
+   "insufficient_comparison_cohort": false,
+   "small_sample_descriptive": false,
+   "unqualified_comparative_conclusion": false
+  }
+ },
+ "freshness": {
+  "as_of": "2026-12-27T15:46:01.408014+00:00",
+  "source": "schedule_pressure",
+  "stale": null,
+  "known": true,
+  "partial": true,
+  "request_at": "2026-12-27T15:46:09.848899+00:00",
+  "computed_at": "2026-12-27T15:46:10.845039+00:00",
+  "source_as_of": "2026-12-27T15:46:01.408014+00:00",
+  "cache_hit": false,
+  "sources": [
+   {
+    "table": "schedule_pressure",
+    "as_of": "2026-12-27T15:46:01.408014+00:00",
+    "known": true
+   }
+  ]
+ },
+ "computation_version": "dig-computation-v1",
+ "methodology": {
+  "ref": "schedule-pressure-v1",
+  "travel": "estimate"
+ },
+ "evidence": [],
+ "warnings": [
+  "Travel miles are estimates, not tracked flights."
+ ],
+ "omissions": []
+}
