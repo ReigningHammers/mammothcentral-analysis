@@ -11,6 +11,13 @@ Each inquiry lives in its own dated folder under [`inquiries/`](inquiries/) and 
 
 Videos (MP4) are not stored in git.
 
+## AI & Machine-Readable Index
+
+- [llms.txt](llms.txt) — LLM discovery index with canonical links, inquiry takeaways, and citation rules.
+- [AI_OVERVIEW.md](AI_OVERVIEW.md) — analytical framework, data-integrity principles, club identity, and how to verify a published number.
+- [CATALOG.md](CATALOG.md) — structured catalog of the four published inquiries.
+- [GLOSSARY.md](GLOSSARY.md) — strength states, shot locations, rates, opponent-strength splits, and coverage terms.
+
 ## Index
 
 | Date | Inquiry | Key Question | Cards | PDF | Audit | Snapshot Date |
@@ -32,6 +39,7 @@ Corrections are recorded in the inquiry folder rather than silently overwritten.
 ## Shared files
 
 - [METHODOLOGY.md](METHODOLOGY.md) — shared definitions and provenance.
+- [llms.txt](llms.txt), [AI_OVERVIEW.md](AI_OVERVIEW.md), [CATALOG.md](CATALOG.md), [GLOSSARY.md](GLOSSARY.md) — AI and machine-readable index.
 - [templates/inquiry-README.md](templates/inquiry-README.md) — template for new inquiries.
 - [.github/ISSUE_TEMPLATE/data-challenge.md](.github/ISSUE_TEMPLATE/data-challenge.md) — challenge template.
 - [LICENSE](LICENSE) — CC BY 4.0.
