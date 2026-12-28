@@ -1,0 +1,1990 @@
+[
+  {
+    "season": "20242025",
+    "ok": true,
+    "r": {
+      "contract_version": "dig.v1",
+      "capability_id": "dig.team.profile",
+      "request_id": "mcp-b9239dcaa55f4c37b0d047a6a9107788",
+      "entities": [
+        {
+          "canonical_id": "team:tor",
+          "kind": "team",
+          "ref": "TOR",
+          "display": "Toronto Maple Leafs",
+          "team_id": 10,
+          "franchise_id": null,
+          "lineage": "current_club",
+          "operations": [
+            "profile",
+            "compare",
+            "schedule_pressure",
+            "matrix"
+          ],
+          "coverage": {
+            "identity": "complete",
+            "statistics": "depends_on_season"
+          }
+        }
+      ],
+      "arguments": {
+        "team": "TOR",
+        "season": "20242025",
+        "population": "current",
+        "executed_season": "20242025"
+      },
+      "result": {
+        "metrics": [
+          {
+            "metric_id": "goals_for_per_game",
+            "label": "Goals/Game",
+            "direction": "higher",
+            "value": 3.27,
+            "display": "3.27",
+            "rank": 9,
+            "team": "TOR",
+            "team_name": "TOR",
+            "unit": "goals / game",
+            "precision": {
+              "style": "fixed",
+              "digits": 2
+            },
+            "missing": "omit",
+            "numerator": 268,
+            "denominator": 82,
+            "games_played": 82,
+            "eligible_population": "current",
+            "season": "20242025",
+            "competition_type": "regular",
+            "game_type": "regular",
+            "club_versus_franchise_scope": "club",
+            "temporal_cutoff": "2026-12-27",
+            "cutoff": "2026-12-27",
+            "source_authority": "command_profiles+overlay",
+            "source": "command_profiles+overlay",
+            "revision": "2026-12-27",
+            "freshness": "current",
+            "qualification": "qualified",
+            "formula": "Goals for ÷ games played",
+            "authority": "statistical-authority-v1",
+            "notes": "Standings goals include shootout-deciding team goals. Statistical Reg+OT goals exclude them and are used for SH% and team SV%.",
+            "rank_cohort": {
+              "ranked_clubs": 32,
+              "required_clubs": 8,
+              "sufficient": true
+            }
+          },
+          {
+            "metric_id": "goals_against_per_game",
+            "label": "Goals Against/Game",
+            "direction": "lower",
+            "value": 2.82,
+            "display": "2.82",
+            "rank": 8,
+            "team": "TOR",
+            "team_name": "TOR",
+            "unit": "goals against / game",
+            "precision": {
+              "style": "fixed",
+              "digits": 2
+            },
+            "missing": "omit",
+            "numerator": 231,
+            "denominator": 82,
+            "games_played": 82,
+            "eligible_population": "current",
+            "season": "20242025",
+            "competition_type": "regular",
+            "game_type": "regular",
+            "club_versus_franchise_scope": "club",
+            "temporal_cutoff": "2026-12-27",
+            "cutoff": "2026-12-27",
+            "source_authority": "command_profiles+overlay",
+            "source": "command_profiles+overlay",
+            "revision": "2026-12-27",
+            "freshness": "current",
+            "qualification": "qualified",
+            "formula": "Goals against ÷ games played",
+            "authority": "statistical-authority-v1",
+            "notes": "Standings goals include shootout-deciding team goals. Statistical Reg+OT goals exclude them and are used for SH% and team SV%.",
+            "rank_cohort": {
+              "ranked_clubs": 32,
+              "required_clubs": 8,
+              "sufficient": true
+            }
+          },
+          {
+            "metric_id": "shutouts",
+            "label": "Shutouts",
+            "direction": "higher",
+            "value": 5,
+            "display": "5.00",
+            "rank": 12,
+            "team": "TOR",
+            "team_name": "TOR",
+            "unit": "games",
+            "precision": {
+              "style": "tenths"
+            },
+            "missing": "omit",
+            "numerator": null,
+            "denominator": null,
+            "games_played": 82,
+            "eligible_population": "current",
+            "season": "20242025",
+            "competition_type": "regular",
+            "game_type": "regular",
+            "club_versus_franchise_scope": "club",
+            "temporal_cutoff": "2026-12-27",
+            "cutoff": "2026-12-27",
+            "source_authority": "command_profiles+overlay",
+            "source": "command_profiles+overlay",
+            "revision": "2026-12-27",
+            "freshness": "current",
+            "qualification": "qualified",
+            "formula": "Count of team shutout wins (opponent final score 0)",
+            "authority": "statistical-authority-v1",
+            "notes": null,
+            "rank_cohort": {
+              "ranked_clubs": 32,
+              "required_clubs": 8,
+              "sufficient": true
+            }
+          },
+          {
+            "metric_id": "travel_miles",
+            "label": "Travel Miles",
+            "direction": "lower",
+            "value": 44724.7,
+            "display": "44725",
+            "rank": 14,
+            "team": "TOR",
+            "team_name": "TOR",
+            "unit": "miles",
+            "precision": {
+              "style": "integer",
+              "locale": true,
+              "suffix": " mi"
+            },
+            "missing": "omit",
+            "numerator": null,
+            "denominator": null,
+            "games_played": 82,
+            "eligible_population": "current",
+            "season": "20242025",
+            "competition_type": "regular",
+            "game_type": "regular",
+            "club_versus_franchise_scope": "club",
+            "temporal_cutoff": "2026-12-27",
+            "cutoff": "2026-12-27",
+            "source_authority": "command_profiles+overlay",
+            "source": "command_profiles+overlay",
+            "revision": "2026-12-27",
+            "freshness": "current",
+            "qualification": "qualified",
+            "formula": "Sum of venue-to-venue miles in the schedule window",
+            "authority": "statistical-authority-v1",
+            "notes": null,
+            "rank_cohort": {
+              "ranked_clubs": 31,
+              "required_clubs": 8,
+              "sufficient": true
+            }
+          },
+          {
+            "metric_id": "back_to_backs",
+            "label": "Back To Backs",
+            "direction": "lower",
+            "value": 16,
+            "display": "16.00",
+            "rank": 31,
+            "team": "TOR",
+            "team_name": "TOR",
+            "unit": "games",
+            "precision": {
+              "style": "tenths"
+            },
+            "missing": "omit",
+            "numerator": null,
+            "denominator": null,
+            "games_played": 82,
+            "eligible_population": "current",
+            "season": "20242025",
+            "competition_type": "regular",
+            "game_type": "regular",
+            "club_versus_franchise_scope": "club",
+            "temporal_cutoff": "2026-12-27",
+            "cutoff": "2026-12-27",
+            "source_authority": "command_profiles+overlay",
+            "source": "command_profiles+overlay",
+            "revision": "2026-12-27",
+            "freshness": "current",
+            "qualification": "qualified",
+            "formula": "Count of back-to-back games",
+            "authority": "statistical-authority-v1",
+            "notes": null,
+            "rank_cohort": {
+              "ranked_clubs": 32,
+              "required_clubs": 8,
+              "sufficient": true
+            }
+          }
+        ],
+        "team_name": "TOR",
+        "games_played": 82,
+        "goal_population": {
+          "standings_includes_shootout_deciding_goals": true,
+          "statistical_excludes_shootout_deciding_goals": true,
+          "note": "GF/G and GA/G follow standings. SH% and team SV% use statistical Reg+OT goals when available."
+        },
+        "shutout_definition": "team_shutout_wins",
+        "save_percentage_population": "team_all_shot_sv",
+        "population": "team_all_shot_sv",
+        "goalie_population": "goalie_only_sv",
+        "answer_ref": "DIG-20261227-f0ccbbb4308a"
+      },
+      "coverage": {
+        "metrics": {
+          "goals_for_per_game": {
+            "status": "published"
+          },
+          "goals_against_per_game": {
+            "status": "published"
+          },
+          "shots_for_per_game": {
+            "status": "unavailable"
+          },
+          "shots_against_per_game": {
+            "status": "unavailable"
+          },
+          "shooting_pct": {
+            "status": "unavailable"
+          },
+          "power_play_pct": {
+            "status": "unavailable"
+          },
+          "penalty_kill_pct": {
+            "status": "unavailable"
+          },
+          "shutouts": {
+            "status": "published"
+          },
+          "team_save_percentage": {
+            "status": "unavailable"
+          },
+          "travel_miles": {
+            "status": "published"
+          },
+          "back_to_backs": {
+            "status": "published"
+          },
+          "median_recovery_hours": {
+            "status": "unavailable"
+          },
+          "rest_disadvantages": {
+            "status": "unavailable"
+          }
+        },
+        "status": "partial",
+        "distinguish": {
+          "verified_zero": false,
+          "unavailable": true,
+          "partial_coverage": true,
+          "insufficient_comparison_cohort": false,
+          "small_sample_descriptive": false,
+          "unqualified_comparative_conclusion": false
+        }
+      },
+      "freshness": {
+        "as_of": "2026-12-27T06:25:06.024410+00:00",
+        "source": "command_profiles",
+        "stale": false,
+        "known": true,
+        "partial": true,
+        "request_at": "2026-12-27T17:00:36.392803+00:00",
+        "computed_at": "2026-12-27T17:00:50.031258+00:00",
+        "source_as_of": "2026-12-27T06:25:06.024410+00:00",
+        "cache_hit": false,
+        "sources": [
+          {
+            "table": "command_profiles",
+            "as_of": "2026-12-27T06:25:06.024410+00:00",
+            "known": true
+          }
+        ]
+      },
+      "computation_version": "dig-computation-v1",
+      "methodology": {
+        "ref": "metric-authority-v1",
+        "metrics": [
+          {
+            "key": "goals_for_per_game",
+            "label": "Goals For / Game",
+            "unit": "goals / game",
+            "direction": "high",
+            "formula": "Goals for ÷ games played",
+            "missing": "omit",
+            "caveat": "Season scoring rate. An outcome, not shot or chance quality."
+          },
+          {
+            "key": "goals_against_per_game",
+            "label": "Goals Against / Game",
+            "unit": "goals against / game",
+            "direction": "low",
+            "formula": "Goals against ÷ games played",
+            "missing": "omit",
+            "caveat": "Mixes team defense and goaltending. Prevention outcome, not a save metric."
+          },
+          {
+            "key": "shutouts",
+            "label": "Shutouts",
+            "unit": "games",
+            "direction": "high",
+            "formula": "Count of team shutout wins (opponent final score 0)",
+            "missing": "omit",
+            "caveat": "Team shutout wins, not goalie shutout totals. Sparse and volatile; supporting evidence for goaltending, not the rate."
+          },
+          {
+            "key": "travel_miles",
+            "label": "Travel",
+            "unit": "miles",
+            "direction": "low",
+            "formula": "Sum of venue-to-venue miles in the schedule window",
+            "missing": "omit",
+            "caveat": "Schedule burden, not team quality. Lower miles is a lighter load, not a better club."
+          },
+          {
+            "key": "back_to_backs",
+            "label": "Back-to-backs",
+            "unit": "games",
+            "direction": "low",
+            "formula": "Count of back-to-back games",
+            "missing": "omit",
+            "caveat": "Schedule burden. Consecutive-night density, not performance."
+          }
+        ],
+        "sources": [
+          "command_profiles",
+          "team_stat_summaries",
+          "boxscore_snapshots",
+          "goalie_season_summaries",
+          "team_stats",
+          "standings_snapshots",
+          "raw_nhl_game_right_rails",
+          "schedule_pressure"
+        ],
+        "source_authority": "command_profiles",
+        "schedule_window": "season_to_date",
+        "travel": "estimate",
+        "observed_or_derived": "observed",
+        "population": "current",
+        "shutouts": "team_shutout_wins",
+        "goals": {
+          "standings": "includes_shootout_deciding_goals",
+          "statistical": "excludes_shootout_deciding_goals"
+        }
+      },
+      "evidence": [
+        {
+          "id": "team:tor",
+          "kind": "team",
+          "title": "TOR",
+          "season": "20242025",
+          "source_authority": "command_profiles+overlay",
+          "observed_or_derived": "observed"
+        }
+      ],
+      "warnings": [
+        "Omitted metrics are unavailable under the statistical authority, not zero. shots_for_per_game, shots_against_per_game, shooting_pct, power_play_pct, penalty_kill_pct, team_save_percentage, median_recovery_hours, rest_disadvantages",
+        "Derived summaries are stale. Published metrics use qualified recovered sources; metric freshness follows qualification, not the derived-summary clock."
+      ],
+      "omissions": [
+        "shots_for_per_game",
+        "shots_against_per_game",
+        "shooting_pct",
+        "power_play_pct",
+        "penalty_kill_pct",
+        "team_save_percentage",
+        "median_recovery_hours",
+        "rest_disadvantages"
+      ],
+      "answer_ref": "DIG-20261227-f0ccbbb4308a"
+    }
+  },
+  {
+    "season": "20252026",
+    "ok": true,
+    "r": {
+      "contract_version": "dig.v1",
+      "capability_id": "dig.team.profile",
+      "request_id": "mcp-f782bf5cdcee4f8d84b9d1273ebfada1",
+      "entities": [
+        {
+          "canonical_id": "team:tor",
+          "kind": "team",
+          "ref": "TOR",
+          "display": "Toronto Maple Leafs",
+          "team_id": 10,
+          "franchise_id": null,
+          "lineage": "current_club",
+          "operations": [
+            "profile",
+            "compare",
+            "schedule_pressure",
+            "matrix"
+          ],
+          "coverage": {
+            "identity": "complete",
+            "statistics": "depends_on_season"
+          }
+        }
+      ],
+      "arguments": {
+        "team": "TOR",
+        "season": "20252026",
+        "population": "current",
+        "executed_season": "20252026"
+      },
+      "result": {
+        "metrics": [
+          {
+            "metric_id": "goals_for_per_game",
+            "label": "Goals/Game",
+            "direction": "higher",
+            "value": 3.09,
+            "display": "3.09",
+            "rank": 16,
+            "team": "TOR",
+            "team_name": "TOR",
+            "unit": "goals / game",
+            "precision": {
+              "style": "fixed",
+              "digits": 2
+            },
+            "missing": "omit",
+            "numerator": 253,
+            "denominator": 82,
+            "games_played": 82,
+            "eligible_population": "current",
+            "season": "20252026",
+            "competition_type": "regular",
+            "game_type": "regular",
+            "club_versus_franchise_scope": "club",
+            "temporal_cutoff": "2026-12-27",
+            "cutoff": "2026-12-27",
+            "source_authority": "command_profiles+overlay",
+            "source": "command_profiles+overlay",
+            "revision": "2026-12-27",
+            "freshness": "current",
+            "qualification": "qualified",
+            "formula": "Goals for ÷ games played",
+            "authority": "statistical-authority-v1",
+            "notes": "Standings goals include shootout-deciding team goals. Statistical Reg+OT goals exclude them and are used for SH% and team SV%.",
+            "rank_cohort": {
+              "ranked_clubs": 32,
+              "required_clubs": 8,
+              "sufficient": true
+            }
+          },
+          {
+            "metric_id": "goals_against_per_game",
+            "label": "Goals Against/Game",
+            "direction": "lower",
+            "value": 3.65,
+            "display": "3.65",
+            "rank": 31,
+            "team": "TOR",
+            "team_name": "TOR",
+            "unit": "goals against / game",
+            "precision": {
+              "style": "fixed",
+              "digits": 2
+            },
+            "missing": "omit",
+            "numerator": 299,
+            "denominator": 82,
+            "games_played": 82,
+            "eligible_population": "current",
+            "season": "20252026",
+            "competition_type": "regular",
+            "game_type": "regular",
+            "club_versus_franchise_scope": "club",
+            "temporal_cutoff": "2026-12-27",
+            "cutoff": "2026-12-27",
+            "source_authority": "command_profiles+overlay",
+            "source": "command_profiles+overlay",
+            "revision": "2026-12-27",
+            "freshness": "current",
+            "qualification": "qualified",
+            "formula": "Goals against ÷ games played",
+            "authority": "statistical-authority-v1",
+            "notes": "Standings goals include shootout-deciding team goals. Statistical Reg+OT goals exclude them and are used for SH% and team SV%.",
+            "rank_cohort": {
+              "ranked_clubs": 32,
+              "required_clubs": 8,
+              "sufficient": true
+            }
+          },
+          {
+            "metric_id": "shots_for_per_game",
+            "label": "Shots for/game",
+            "direction": "higher",
+            "value": 26.33,
+            "display": "26.33",
+            "rank": 23,
+            "team": "TOR",
+            "team_name": "TOR",
+            "unit": "shots / game",
+            "precision": {
+              "style": "fixed",
+              "digits": 2
+            },
+            "missing": "omit",
+            "numerator": 2159,
+            "denominator": 82,
+            "games_played": 82,
+            "eligible_population": "current",
+            "season": "20252026",
+            "competition_type": "regular",
+            "game_type": "regular",
+            "club_versus_franchise_scope": "club",
+            "temporal_cutoff": "2026-12-27",
+            "cutoff": "2026-12-27",
+            "source_authority": "command_profiles+overlay",
+            "source": "command_profiles+overlay",
+            "revision": "2026-12-27",
+            "freshness": "current",
+            "qualification": "qualified",
+            "formula": "Shots for ÷ games played",
+            "authority": "statistical-authority-v1",
+            "notes": null,
+            "rank_cohort": {
+              "ranked_clubs": 32,
+              "required_clubs": 8,
+              "sufficient": true
+            }
+          },
+          {
+            "metric_id": "shots_against_per_game",
+            "label": "Shots against/game",
+            "direction": "lower",
+            "value": 32.44,
+            "display": "32.44",
+            "rank": 32,
+            "team": "TOR",
+            "team_name": "TOR",
+            "unit": "shots against / game",
+            "precision": {
+              "style": "fixed",
+              "digits": 2
+            },
+            "missing": "omit",
+            "numerator": 2660,
+            "denominator": 82,
+            "games_played": 82,
+            "eligible_population": "current",
+            "season": "20252026",
+            "competition_type": "regular",
+            "game_type": "regular",
+            "club_versus_franchise_scope": "club",
+            "temporal_cutoff": "2026-12-27",
+            "cutoff": "2026-12-27",
+            "source_authority": "command_profiles+overlay",
+            "source": "command_profiles+overlay",
+            "revision": "2026-12-27",
+            "freshness": "current",
+            "qualification": "qualified",
+            "formula": "Shots against ÷ games played",
+            "authority": "statistical-authority-v1",
+            "notes": null,
+            "rank_cohort": {
+              "ranked_clubs": 32,
+              "required_clubs": 8,
+              "sufficient": true
+            }
+          },
+          {
+            "metric_id": "shooting_pct",
+            "label": "Shooting Pct",
+            "direction": "higher",
+            "value": 11.7,
+            "display": "11.7%",
+            "rank": 9,
+            "team": "TOR",
+            "team_name": "TOR",
+            "unit": "shooting percent",
+            "precision": {
+              "style": "fixed",
+              "digits": 1,
+              "suffix": "%"
+            },
+            "missing": "omit",
+            "numerator": 252,
+            "denominator": 2159,
+            "games_played": 82,
+            "eligible_population": "current",
+            "season": "20252026",
+            "competition_type": "regular",
+            "game_type": "regular",
+            "club_versus_franchise_scope": "club",
+            "temporal_cutoff": "2026-12-27",
+            "cutoff": "2026-12-27",
+            "source_authority": "command_profiles+overlay",
+            "source": "command_profiles+overlay",
+            "revision": "2026-12-27",
+            "freshness": "current",
+            "qualification": "qualified",
+            "formula": "Goals for ÷ shots for",
+            "authority": "statistical-authority-v1",
+            "notes": null,
+            "rank_cohort": {
+              "ranked_clubs": 32,
+              "required_clubs": 8,
+              "sufficient": true
+            }
+          },
+          {
+            "metric_id": "power_play_pct",
+            "label": "Power-play %",
+            "direction": "higher",
+            "value": 0.213,
+            "display": "21.3%",
+            "rank": 15,
+            "team": "TOR",
+            "team_name": "TOR",
+            "unit": "power-play percent",
+            "precision": {
+              "style": "fixed",
+              "digits": 1,
+              "suffix": "%"
+            },
+            "missing": "omit",
+            "numerator": null,
+            "denominator": null,
+            "games_played": 82,
+            "eligible_population": "current",
+            "season": "20252026",
+            "competition_type": "regular",
+            "game_type": "regular",
+            "club_versus_franchise_scope": "club",
+            "temporal_cutoff": "2026-12-27",
+            "cutoff": "2026-12-27",
+            "source_authority": "command_profiles+overlay",
+            "source": "command_profiles+overlay",
+            "revision": "2026-12-27",
+            "freshness": "current",
+            "qualification": "qualified",
+            "formula": "Power-play goals ÷ power-play opportunities",
+            "authority": "statistical-authority-v1",
+            "notes": null,
+            "rank_cohort": {
+              "ranked_clubs": 32,
+              "required_clubs": 8,
+              "sufficient": true
+            }
+          },
+          {
+            "metric_id": "penalty_kill_pct",
+            "label": "Penalty-kill %",
+            "direction": "higher",
+            "value": 0.812,
+            "display": "81.2%",
+            "rank": 8,
+            "team": "TOR",
+            "team_name": "TOR",
+            "unit": "penalty-kill percent",
+            "precision": {
+              "style": "fixed",
+              "digits": 1,
+              "suffix": "%"
+            },
+            "missing": "omit",
+            "numerator": null,
+            "denominator": null,
+            "games_played": 82,
+            "eligible_population": "current",
+            "season": "20252026",
+            "competition_type": "regular",
+            "game_type": "regular",
+            "club_versus_franchise_scope": "club",
+            "temporal_cutoff": "2026-12-27",
+            "cutoff": "2026-12-27",
+            "source_authority": "command_profiles+overlay",
+            "source": "command_profiles+overlay",
+            "revision": "2026-12-27",
+            "freshness": "current",
+            "qualification": "qualified",
+            "formula": "Penalty kills ÷ times shorthanded",
+            "authority": "statistical-authority-v1",
+            "notes": null,
+            "rank_cohort": {
+              "ranked_clubs": 32,
+              "required_clubs": 8,
+              "sufficient": true
+            }
+          },
+          {
+            "metric_id": "shutouts",
+            "label": "Shutouts",
+            "direction": "higher",
+            "value": 3,
+            "display": "3.00",
+            "rank": 17,
+            "team": "TOR",
+            "team_name": "TOR",
+            "unit": "games",
+            "precision": {
+              "style": "tenths"
+            },
+            "missing": "omit",
+            "numerator": null,
+            "denominator": null,
+            "games_played": 82,
+            "eligible_population": "current",
+            "season": "20252026",
+            "competition_type": "regular",
+            "game_type": "regular",
+            "club_versus_franchise_scope": "club",
+            "temporal_cutoff": "2026-12-27",
+            "cutoff": "2026-12-27",
+            "source_authority": "command_profiles+overlay",
+            "source": "command_profiles+overlay",
+            "revision": "2026-12-27",
+            "freshness": "current",
+            "qualification": "qualified",
+            "formula": "Count of team shutout wins (opponent final score 0)",
+            "authority": "statistical-authority-v1",
+            "notes": null,
+            "rank_cohort": {
+              "ranked_clubs": 32,
+              "required_clubs": 8,
+              "sufficient": true
+            }
+          },
+          {
+            "metric_id": "team_save_percentage",
+            "label": "Team Save Percentage",
+            "direction": "higher",
+            "value": 0.8891,
+            "display": ".889",
+            "rank": 17,
+            "team": "TOR",
+            "team_name": "TOR",
+            "unit": "save percentage",
+            "precision": {
+              "style": "save_pct",
+              "digits": 3
+            },
+            "missing": "omit",
+            "numerator": 2365,
+            "denominator": 2660,
+            "games_played": 82,
+            "eligible_population": "current",
+            "season": "20252026",
+            "competition_type": "regular",
+            "game_type": "regular",
+            "club_versus_franchise_scope": "club",
+            "temporal_cutoff": "2026-12-27",
+            "cutoff": "2026-12-27",
+            "source_authority": "command_profiles+overlay",
+            "source": "command_profiles+overlay",
+            "revision": "2026-12-27",
+            "freshness": "current",
+            "qualification": "qualified",
+            "formula": "Saves ÷ shots against",
+            "authority": "statistical-authority-v1",
+            "notes": null,
+            "rank_cohort": {
+              "ranked_clubs": 32,
+              "required_clubs": 8,
+              "sufficient": true
+            }
+          },
+          {
+            "metric_id": "travel_miles",
+            "label": "Travel Miles",
+            "direction": "lower",
+            "value": 33301.5,
+            "display": "33302",
+            "rank": 2,
+            "team": "TOR",
+            "team_name": "TOR",
+            "unit": "miles",
+            "precision": {
+              "style": "integer",
+              "locale": true,
+              "suffix": " mi"
+            },
+            "missing": "omit",
+            "numerator": null,
+            "denominator": null,
+            "games_played": 82,
+            "eligible_population": "current",
+            "season": "20252026",
+            "competition_type": "regular",
+            "game_type": "regular",
+            "club_versus_franchise_scope": "club",
+            "temporal_cutoff": "2026-12-27",
+            "cutoff": "2026-12-27",
+            "source_authority": "command_profiles+overlay",
+            "source": "command_profiles+overlay",
+            "revision": "2026-12-27",
+            "freshness": "current",
+            "qualification": "qualified",
+            "formula": "Sum of venue-to-venue miles in the schedule window",
+            "authority": "statistical-authority-v1",
+            "notes": null,
+            "rank_cohort": {
+              "ranked_clubs": 32,
+              "required_clubs": 8,
+              "sufficient": true
+            }
+          },
+          {
+            "metric_id": "back_to_backs",
+            "label": "Back To Backs",
+            "direction": "lower",
+            "value": 15,
+            "display": "15.00",
+            "rank": 22,
+            "team": "TOR",
+            "team_name": "TOR",
+            "unit": "games",
+            "precision": {
+              "style": "tenths"
+            },
+            "missing": "omit",
+            "numerator": null,
+            "denominator": null,
+            "games_played": 82,
+            "eligible_population": "current",
+            "season": "20252026",
+            "competition_type": "regular",
+            "game_type": "regular",
+            "club_versus_franchise_scope": "club",
+            "temporal_cutoff": "2026-12-27",
+            "cutoff": "2026-12-27",
+            "source_authority": "command_profiles+overlay",
+            "source": "command_profiles+overlay",
+            "revision": "2026-12-27",
+            "freshness": "current",
+            "qualification": "qualified",
+            "formula": "Count of back-to-back games",
+            "authority": "statistical-authority-v1",
+            "notes": null,
+            "rank_cohort": {
+              "ranked_clubs": 32,
+              "required_clubs": 8,
+              "sufficient": true
+            }
+          },
+          {
+            "metric_id": "median_recovery_hours",
+            "label": "Median Recovery Hours",
+            "direction": "higher",
+            "value": 43.54,
+            "display": "43.54",
+            "rank": 23,
+            "team": "TOR",
+            "team_name": "TOR",
+            "unit": "hours",
+            "precision": {
+              "style": "fixed",
+              "digits": 1,
+              "suffix": "h"
+            },
+            "missing": "omit",
+            "numerator": null,
+            "denominator": null,
+            "games_played": 82,
+            "eligible_population": "current",
+            "season": "20252026",
+            "competition_type": "regular",
+            "game_type": "regular",
+            "club_versus_franchise_scope": "club",
+            "temporal_cutoff": "2026-12-27",
+            "cutoff": "2026-12-27",
+            "source_authority": "command_profiles+overlay",
+            "source": "command_profiles+overlay",
+            "revision": "2026-12-27",
+            "freshness": "current",
+            "qualification": "qualified",
+            "formula": "Median recovery hours between games",
+            "authority": "statistical-authority-v1",
+            "notes": null,
+            "rank_cohort": {
+              "ranked_clubs": 30,
+              "required_clubs": 8,
+              "sufficient": true
+            }
+          },
+          {
+            "metric_id": "rest_disadvantages",
+            "label": "Rest Disadvantages",
+            "direction": "lower",
+            "value": 26,
+            "display": "26.00",
+            "rank": 10,
+            "team": "TOR",
+            "team_name": "TOR",
+            "unit": "games",
+            "precision": {
+              "style": "tenths"
+            },
+            "missing": "omit",
+            "numerator": null,
+            "denominator": null,
+            "games_played": 82,
+            "eligible_population": "current",
+            "season": "20252026",
+            "competition_type": "regular",
+            "game_type": "regular",
+            "club_versus_franchise_scope": "club",
+            "temporal_cutoff": "2026-12-27",
+            "cutoff": "2026-12-27",
+            "source_authority": "command_profiles+overlay",
+            "source": "command_profiles+overlay",
+            "revision": "2026-12-27",
+            "freshness": "current",
+            "qualification": "qualified",
+            "formula": "Count of games with a rest edge of −3 hours or worse",
+            "authority": "statistical-authority-v1",
+            "notes": null,
+            "rank_cohort": {
+              "ranked_clubs": 32,
+              "required_clubs": 8,
+              "sufficient": true
+            }
+          }
+        ],
+        "team_name": "TOR",
+        "games_played": 82,
+        "goal_population": {
+          "standings_includes_shootout_deciding_goals": true,
+          "statistical_excludes_shootout_deciding_goals": true,
+          "note": "GF/G and GA/G follow standings. SH% and team SV% use statistical Reg+OT goals when available."
+        },
+        "shutout_definition": "team_shutout_wins",
+        "save_percentage_population": "team_all_shot_sv",
+        "population": "team_all_shot_sv",
+        "goalie_population": "goalie_only_sv",
+        "answer_ref": "DIG-20261227-ba6c74f57953"
+      },
+      "coverage": {
+        "metrics": {
+          "goals_for_per_game": {
+            "status": "published"
+          },
+          "goals_against_per_game": {
+            "status": "published"
+          },
+          "shots_for_per_game": {
+            "status": "published"
+          },
+          "shots_against_per_game": {
+            "status": "published"
+          },
+          "shooting_pct": {
+            "status": "published"
+          },
+          "power_play_pct": {
+            "status": "published"
+          },
+          "penalty_kill_pct": {
+            "status": "published"
+          },
+          "shutouts": {
+            "status": "published"
+          },
+          "team_save_percentage": {
+            "status": "published"
+          },
+          "travel_miles": {
+            "status": "published"
+          },
+          "back_to_backs": {
+            "status": "published"
+          },
+          "median_recovery_hours": {
+            "status": "published"
+          },
+          "rest_disadvantages": {
+            "status": "published"
+          }
+        },
+        "status": "complete",
+        "distinguish": {
+          "verified_zero": false,
+          "unavailable": false,
+          "partial_coverage": false,
+          "insufficient_comparison_cohort": false,
+          "small_sample_descriptive": false,
+          "unqualified_comparative_conclusion": false
+        }
+      },
+      "freshness": {
+        "as_of": "2026-12-27T06:25:06.024410+00:00",
+        "source": "command_profiles",
+        "stale": false,
+        "known": true,
+        "partial": false,
+        "request_at": "2026-12-27T17:00:50.629895+00:00",
+        "computed_at": "2026-12-27T17:00:58.644011+00:00",
+        "source_as_of": "2026-12-27T06:25:06.024410+00:00",
+        "cache_hit": false,
+        "sources": [
+          {
+            "table": "command_profiles",
+            "as_of": "2026-12-27T06:25:06.024410+00:00",
+            "known": true
+          }
+        ]
+      },
+      "computation_version": "dig-computation-v1",
+      "methodology": {
+        "ref": "metric-authority-v1",
+        "metrics": [
+          {
+            "key": "goals_for_per_game",
+            "label": "Goals For / Game",
+            "unit": "goals / game",
+            "direction": "high",
+            "formula": "Goals for ÷ games played",
+            "missing": "omit",
+            "caveat": "Season scoring rate. An outcome, not shot or chance quality."
+          },
+          {
+            "key": "goals_against_per_game",
+            "label": "Goals Against / Game",
+            "unit": "goals against / game",
+            "direction": "low",
+            "formula": "Goals against ÷ games played",
+            "missing": "omit",
+            "caveat": "Mixes team defense and goaltending. Prevention outcome, not a save metric."
+          },
+          {
+            "key": "shots_for_per_game",
+            "label": "Shots For / Game",
+            "unit": "shots / game",
+            "direction": "high",
+            "formula": "Shots for ÷ games played",
+            "missing": "omit",
+            "caveat": "Shot volume generated, not chance quality. Process signal for generation; not expected goals."
+          },
+          {
+            "key": "shots_against_per_game",
+            "label": "Shots Against / Game",
+            "unit": "shots against / game",
+            "direction": "low",
+            "formula": "Shots against ÷ games played",
+            "missing": "omit",
+            "caveat": "Shot volume allowed, not chance quality. Process signal for suppression; not expected goals."
+          },
+          {
+            "key": "shooting_pct",
+            "label": "Shooting %",
+            "unit": "shooting percent",
+            "direction": "high",
+            "formula": "Goals for ÷ shots for",
+            "missing": "omit",
+            "caveat": "Team finishing rate. Outcome of shot volume and conversion, not chance quality."
+          },
+          {
+            "key": "power_play_pct",
+            "label": "Power Play %",
+            "unit": "power-play percent",
+            "direction": "high",
+            "formula": "Power-play goals ÷ power-play opportunities",
+            "missing": "omit",
+            "caveat": "Special-teams conversion. Supporting evidence for offense, not even-strength process."
+          },
+          {
+            "key": "penalty_kill_pct",
+            "label": "Penalty Kill %",
+            "unit": "penalty-kill percent",
+            "direction": "high",
+            "formula": "Penalty kills ÷ times shorthanded",
+            "missing": "omit",
+            "caveat": "Special-teams prevention. Supporting evidence for defense, not the defining suppression metric."
+          },
+          {
+            "key": "shutouts",
+            "label": "Shutouts",
+            "unit": "games",
+            "direction": "high",
+            "formula": "Count of team shutout wins (opponent final score 0)",
+            "missing": "omit",
+            "caveat": "Team shutout wins, not goalie shutout totals. Sparse and volatile; supporting evidence for goaltending, not the rate."
+          },
+          {
+            "key": "team_save_percentage",
+            "label": "Save Percentage",
+            "unit": "save percentage",
+            "direction": "high",
+            "formula": "Saves ÷ shots against",
+            "missing": "omit",
+            "caveat": "Team result. Influenced by goalie usage and defensive environment. Not 5-on-5 or high-danger save percentage."
+          },
+          {
+            "key": "travel_miles",
+            "label": "Travel",
+            "unit": "miles",
+            "direction": "low",
+            "formula": "Sum of venue-to-venue miles in the schedule window",
+            "missing": "omit",
+            "caveat": "Schedule burden, not team quality. Lower miles is a lighter load, not a better club."
+          },
+          {
+            "key": "back_to_backs",
+            "label": "Back-to-backs",
+            "unit": "games",
+            "direction": "low",
+            "formula": "Count of back-to-back games",
+            "missing": "omit",
+            "caveat": "Schedule burden. Consecutive-night density, not performance."
+          },
+          {
+            "key": "median_recovery_hours",
+            "label": "Median recovery",
+            "unit": "hours",
+            "direction": "high",
+            "formula": "Median recovery hours between games",
+            "missing": "omit",
+            "caveat": "Higher median rest is a lighter burden, not a quality ranking."
+          },
+          {
+            "key": "rest_disadvantages",
+            "label": "Rest disadvantages",
+            "unit": "games",
+            "direction": "low",
+            "formula": "Count of games with a rest edge of −3 hours or worse",
+            "missing": "omit",
+            "caveat": "Schedule burden versus the opponent's rest. Contextual, not a playing metric."
+          }
+        ],
+        "sources": [
+          "command_profiles",
+          "team_stat_summaries",
+          "boxscore_snapshots",
+          "goalie_season_summaries",
+          "team_stats",
+          "standings_snapshots",
+          "raw_nhl_game_right_rails",
+          "schedule_pressure"
+        ],
+        "source_authority": "command_profiles",
+        "schedule_window": "season_to_date",
+        "travel": "estimate",
+        "observed_or_derived": "observed",
+        "population": "current",
+        "shutouts": "team_shutout_wins",
+        "goals": {
+          "standings": "includes_shootout_deciding_goals",
+          "statistical": "excludes_shootout_deciding_goals"
+        }
+      },
+      "evidence": [
+        {
+          "id": "team:tor",
+          "kind": "team",
+          "title": "TOR",
+          "season": "20252026",
+          "source_authority": "command_profiles+overlay",
+          "observed_or_derived": "observed"
+        }
+      ],
+      "warnings": [
+        "Derived summaries are stale. Published metrics use qualified recovered sources; metric freshness follows qualification, not the derived-summary clock."
+      ],
+      "omissions": [],
+      "answer_ref": "DIG-20261227-ba6c74f57953"
+    }
+  },
+  {
+    "season": "20262027",
+    "ok": true,
+    "r": {
+      "contract_version": "dig.v1",
+      "capability_id": "dig.team.profile",
+      "request_id": "mcp-414b980b578e403ab3c07fa3e05f376a",
+      "entities": [
+        {
+          "canonical_id": "team:tor",
+          "kind": "team",
+          "ref": "TOR",
+          "display": "Toronto Maple Leafs",
+          "team_id": 10,
+          "franchise_id": null,
+          "lineage": "current_club",
+          "operations": [
+            "profile",
+            "compare",
+            "schedule_pressure",
+            "matrix"
+          ],
+          "coverage": {
+            "identity": "complete",
+            "statistics": "depends_on_season"
+          }
+        }
+      ],
+      "arguments": {
+        "team": "TOR",
+        "season": "20262027",
+        "population": "current",
+        "executed_season": "20262027"
+      },
+      "result": {
+        "metrics": [
+          {
+            "metric_id": "goals_for_per_game",
+            "label": "Goals/Game",
+            "direction": "higher",
+            "value": 2.84,
+            "display": "2.84",
+            "rank": 25,
+            "team": "TOR",
+            "team_name": "TOR",
+            "unit": "goals / game",
+            "precision": {
+              "style": "fixed",
+              "digits": 2
+            },
+            "missing": "omit",
+            "numerator": 105,
+            "denominator": 40,
+            "games_played": 40,
+            "eligible_population": "current",
+            "season": "20262027",
+            "competition_type": "regular",
+            "game_type": "regular",
+            "club_versus_franchise_scope": "club",
+            "temporal_cutoff": "2026-12-27",
+            "cutoff": "2026-12-27",
+            "source_authority": "command_profiles+overlay",
+            "source": "command_profiles+overlay",
+            "revision": "2026-12-27",
+            "freshness": "current",
+            "qualification": "qualified",
+            "formula": "Goals for ÷ games played",
+            "authority": "statistical-authority-v1",
+            "notes": "Standings goals include shootout-deciding team goals. Statistical Reg+OT goals exclude them and are used for SH% and team SV%.",
+            "rank_cohort": {
+              "ranked_clubs": 32,
+              "required_clubs": 8,
+              "sufficient": true
+            }
+          },
+          {
+            "metric_id": "goals_against_per_game",
+            "label": "Goals Against/Game",
+            "direction": "lower",
+            "value": 3.35,
+            "display": "3.35",
+            "rank": 23,
+            "team": "TOR",
+            "team_name": "TOR",
+            "unit": "goals against / game",
+            "precision": {
+              "style": "fixed",
+              "digits": 2
+            },
+            "missing": "omit",
+            "numerator": 124,
+            "denominator": 40,
+            "games_played": 40,
+            "eligible_population": "current",
+            "season": "20262027",
+            "competition_type": "regular",
+            "game_type": "regular",
+            "club_versus_franchise_scope": "club",
+            "temporal_cutoff": "2026-12-27",
+            "cutoff": "2026-12-27",
+            "source_authority": "command_profiles+overlay",
+            "source": "command_profiles+overlay",
+            "revision": "2026-12-27",
+            "freshness": "current",
+            "qualification": "qualified",
+            "formula": "Goals against ÷ games played",
+            "authority": "statistical-authority-v1",
+            "notes": "Standings goals include shootout-deciding team goals. Statistical Reg+OT goals exclude them and are used for SH% and team SV%.",
+            "rank_cohort": {
+              "ranked_clubs": 32,
+              "required_clubs": 8,
+              "sufficient": true
+            }
+          },
+          {
+            "metric_id": "shots_for_per_game",
+            "label": "Shots for/game",
+            "direction": "higher",
+            "value": 26.77,
+            "display": "26.77",
+            "rank": 22,
+            "team": "TOR",
+            "team_name": "TOR",
+            "unit": "shots / game",
+            "precision": {
+              "style": "fixed",
+              "digits": 2
+            },
+            "missing": "omit",
+            "numerator": 1071,
+            "denominator": 40,
+            "games_played": 40,
+            "eligible_population": "current",
+            "season": "20262027",
+            "competition_type": "regular",
+            "game_type": "regular",
+            "club_versus_franchise_scope": "club",
+            "temporal_cutoff": "2026-12-27",
+            "cutoff": "2026-12-27",
+            "source_authority": "command_profiles+overlay",
+            "source": "command_profiles+overlay",
+            "revision": "2026-12-27",
+            "freshness": "current",
+            "qualification": "qualified",
+            "formula": "Shots for ÷ games played",
+            "authority": "statistical-authority-v1",
+            "notes": null,
+            "rank_cohort": {
+              "ranked_clubs": 32,
+              "required_clubs": 8,
+              "sufficient": true
+            }
+          },
+          {
+            "metric_id": "shots_against_per_game",
+            "label": "Shots against/game",
+            "direction": "lower",
+            "value": 29.5,
+            "display": "29.50",
+            "rank": 26,
+            "team": "TOR",
+            "team_name": "TOR",
+            "unit": "shots against / game",
+            "precision": {
+              "style": "fixed",
+              "digits": 2
+            },
+            "missing": "omit",
+            "numerator": 1180,
+            "denominator": 40,
+            "games_played": 40,
+            "eligible_population": "current",
+            "season": "20262027",
+            "competition_type": "regular",
+            "game_type": "regular",
+            "club_versus_franchise_scope": "club",
+            "temporal_cutoff": "2026-12-27",
+            "cutoff": "2026-12-27",
+            "source_authority": "command_profiles+overlay",
+            "source": "command_profiles+overlay",
+            "revision": "2026-12-27",
+            "freshness": "current",
+            "qualification": "qualified",
+            "formula": "Shots against ÷ games played",
+            "authority": "statistical-authority-v1",
+            "notes": null,
+            "rank_cohort": {
+              "ranked_clubs": 32,
+              "required_clubs": 8,
+              "sufficient": true
+            }
+          },
+          {
+            "metric_id": "shooting_pct",
+            "label": "Shooting Pct",
+            "direction": "higher",
+            "value": 10.3,
+            "display": "10.3%",
+            "rank": 29,
+            "team": "TOR",
+            "team_name": "TOR",
+            "unit": "shooting percent",
+            "precision": {
+              "style": "fixed",
+              "digits": 1,
+              "suffix": "%"
+            },
+            "missing": "omit",
+            "numerator": 110,
+            "denominator": 1071,
+            "games_played": 40,
+            "eligible_population": "current",
+            "season": "20262027",
+            "competition_type": "regular",
+            "game_type": "regular",
+            "club_versus_franchise_scope": "club",
+            "temporal_cutoff": "2026-12-27",
+            "cutoff": "2026-12-27",
+            "source_authority": "command_profiles+overlay",
+            "source": "command_profiles+overlay",
+            "revision": "2026-12-27",
+            "freshness": "current",
+            "qualification": "qualified",
+            "formula": "Goals for ÷ shots for",
+            "authority": "statistical-authority-v1",
+            "notes": null,
+            "rank_cohort": {
+              "ranked_clubs": 32,
+              "required_clubs": 8,
+              "sufficient": true
+            }
+          },
+          {
+            "metric_id": "power_play_pct",
+            "label": "Power-play %",
+            "direction": "higher",
+            "value": 0.232,
+            "display": "23.2%",
+            "rank": 14,
+            "team": "TOR",
+            "team_name": "TOR",
+            "unit": "power-play percent",
+            "precision": {
+              "style": "fixed",
+              "digits": 1,
+              "suffix": "%"
+            },
+            "missing": "omit",
+            "numerator": null,
+            "denominator": null,
+            "games_played": 40,
+            "eligible_population": "current",
+            "season": "20262027",
+            "competition_type": "regular",
+            "game_type": "regular",
+            "club_versus_franchise_scope": "club",
+            "temporal_cutoff": "2026-12-27",
+            "cutoff": "2026-12-27",
+            "source_authority": "command_profiles+overlay",
+            "source": "command_profiles+overlay",
+            "revision": "2026-12-27",
+            "freshness": "current",
+            "qualification": "qualified",
+            "formula": "Power-play goals ÷ power-play opportunities",
+            "authority": "statistical-authority-v1",
+            "notes": null,
+            "rank_cohort": {
+              "ranked_clubs": 32,
+              "required_clubs": 8,
+              "sufficient": true
+            }
+          },
+          {
+            "metric_id": "penalty_kill_pct",
+            "label": "Penalty-kill %",
+            "direction": "higher",
+            "value": 0.7979999999999999,
+            "display": "79.8%",
+            "rank": 13,
+            "team": "TOR",
+            "team_name": "TOR",
+            "unit": "penalty-kill percent",
+            "precision": {
+              "style": "fixed",
+              "digits": 1,
+              "suffix": "%"
+            },
+            "missing": "omit",
+            "numerator": null,
+            "denominator": null,
+            "games_played": 40,
+            "eligible_population": "current",
+            "season": "20262027",
+            "competition_type": "regular",
+            "game_type": "regular",
+            "club_versus_franchise_scope": "club",
+            "temporal_cutoff": "2026-12-27",
+            "cutoff": "2026-12-27",
+            "source_authority": "command_profiles+overlay",
+            "source": "command_profiles+overlay",
+            "revision": "2026-12-27",
+            "freshness": "current",
+            "qualification": "qualified",
+            "formula": "Penalty kills ÷ times shorthanded",
+            "authority": "statistical-authority-v1",
+            "notes": null,
+            "rank_cohort": {
+              "ranked_clubs": 32,
+              "required_clubs": 8,
+              "sufficient": true
+            }
+          },
+          {
+            "metric_id": "shutouts",
+            "label": "Shutouts",
+            "direction": "higher",
+            "value": 0,
+            "display": "0.00",
+            "rank": 23,
+            "team": "TOR",
+            "team_name": "TOR",
+            "unit": "games",
+            "precision": {
+              "style": "tenths"
+            },
+            "missing": "omit",
+            "numerator": null,
+            "denominator": null,
+            "games_played": 40,
+            "eligible_population": "current",
+            "season": "20262027",
+            "competition_type": "regular",
+            "game_type": "regular",
+            "club_versus_franchise_scope": "club",
+            "temporal_cutoff": "2026-12-27",
+            "cutoff": "2026-12-27",
+            "source_authority": "command_profiles+overlay",
+            "source": "command_profiles+overlay",
+            "revision": "2026-12-27",
+            "freshness": "current",
+            "qualification": "qualified",
+            "formula": "Count of team shutout wins (opponent final score 0)",
+            "authority": "statistical-authority-v1",
+            "notes": null,
+            "rank_cohort": {
+              "ranked_clubs": 32,
+              "required_clubs": 8,
+              "sufficient": true
+            }
+          },
+          {
+            "metric_id": "team_save_percentage",
+            "label": "Team Save Percentage",
+            "direction": "higher",
+            "value": 0.8864,
+            "display": ".886",
+            "rank": 17,
+            "team": "TOR",
+            "team_name": "TOR",
+            "unit": "save percentage",
+            "precision": {
+              "style": "save_pct",
+              "digits": 3
+            },
+            "missing": "omit",
+            "numerator": 1046,
+            "denominator": 1180,
+            "games_played": 40,
+            "eligible_population": "current",
+            "season": "20262027",
+            "competition_type": "regular",
+            "game_type": "regular",
+            "club_versus_franchise_scope": "club",
+            "temporal_cutoff": "2026-12-27",
+            "cutoff": "2026-12-27",
+            "source_authority": "command_profiles+overlay",
+            "source": "command_profiles+overlay",
+            "revision": "2026-12-27",
+            "freshness": "current",
+            "qualification": "qualified",
+            "formula": "Saves ÷ shots against",
+            "authority": "statistical-authority-v1",
+            "notes": null,
+            "rank_cohort": {
+              "ranked_clubs": 32,
+              "required_clubs": 8,
+              "sufficient": true
+            }
+          },
+          {
+            "metric_id": "travel_miles",
+            "label": "Travel Miles",
+            "direction": "lower",
+            "value": 18420.9,
+            "display": "18421",
+            "rank": 11,
+            "team": "TOR",
+            "team_name": "TOR",
+            "unit": "miles",
+            "precision": {
+              "style": "integer",
+              "locale": true,
+              "suffix": " mi"
+            },
+            "missing": "omit",
+            "numerator": null,
+            "denominator": null,
+            "games_played": 40,
+            "eligible_population": "current",
+            "season": "20262027",
+            "competition_type": "regular",
+            "game_type": "regular",
+            "club_versus_franchise_scope": "club",
+            "temporal_cutoff": "2026-12-27",
+            "cutoff": "2026-12-27",
+            "source_authority": "command_profiles+overlay",
+            "source": "command_profiles+overlay",
+            "revision": "2026-12-27",
+            "freshness": "current",
+            "qualification": "qualified",
+            "formula": "Sum of venue-to-venue miles in the schedule window",
+            "authority": "statistical-authority-v1",
+            "notes": null,
+            "rank_cohort": {
+              "ranked_clubs": 32,
+              "required_clubs": 8,
+              "sufficient": true
+            }
+          },
+          {
+            "metric_id": "back_to_backs",
+            "label": "Back To Backs",
+            "direction": "lower",
+            "value": 6,
+            "display": "6.00",
+            "rank": 21,
+            "team": "TOR",
+            "team_name": "TOR",
+            "unit": "games",
+            "precision": {
+              "style": "tenths"
+            },
+            "missing": "omit",
+            "numerator": null,
+            "denominator": null,
+            "games_played": 40,
+            "eligible_population": "current",
+            "season": "20262027",
+            "competition_type": "regular",
+            "game_type": "regular",
+            "club_versus_franchise_scope": "club",
+            "temporal_cutoff": "2026-12-27",
+            "cutoff": "2026-12-27",
+            "source_authority": "command_profiles+overlay",
+            "source": "command_profiles+overlay",
+            "revision": "2026-12-27",
+            "freshness": "current",
+            "qualification": "qualified",
+            "formula": "Count of back-to-back games",
+            "authority": "statistical-authority-v1",
+            "notes": null,
+            "rank_cohort": {
+              "ranked_clubs": 32,
+              "required_clubs": 8,
+              "sufficient": true
+            }
+          },
+          {
+            "metric_id": "median_recovery_hours",
+            "label": "Median Recovery Hours",
+            "direction": "higher",
+            "value": 44.62,
+            "display": "44.62",
+            "rank": 10,
+            "team": "TOR",
+            "team_name": "TOR",
+            "unit": "hours",
+            "precision": {
+              "style": "fixed",
+              "digits": 1,
+              "suffix": "h"
+            },
+            "missing": "omit",
+            "numerator": null,
+            "denominator": null,
+            "games_played": 40,
+            "eligible_population": "current",
+            "season": "20262027",
+            "competition_type": "regular",
+            "game_type": "regular",
+            "club_versus_franchise_scope": "club",
+            "temporal_cutoff": "2026-12-27",
+            "cutoff": "2026-12-27",
+            "source_authority": "command_profiles+overlay",
+            "source": "command_profiles+overlay",
+            "revision": "2026-12-27",
+            "freshness": "current",
+            "qualification": "qualified",
+            "formula": "Median recovery hours between games",
+            "authority": "statistical-authority-v1",
+            "notes": null,
+            "rank_cohort": {
+              "ranked_clubs": 32,
+              "required_clubs": 8,
+              "sufficient": true
+            }
+          },
+          {
+            "metric_id": "rest_disadvantages",
+            "label": "Rest Disadvantages",
+            "direction": "lower",
+            "value": 12,
+            "display": "12.00",
+            "rank": 11,
+            "team": "TOR",
+            "team_name": "TOR",
+            "unit": "games",
+            "precision": {
+              "style": "tenths"
+            },
+            "missing": "omit",
+            "numerator": null,
+            "denominator": null,
+            "games_played": 40,
+            "eligible_population": "current",
+            "season": "20262027",
+            "competition_type": "regular",
+            "game_type": "regular",
+            "club_versus_franchise_scope": "club",
+            "temporal_cutoff": "2026-12-27",
+            "cutoff": "2026-12-27",
+            "source_authority": "command_profiles+overlay",
+            "source": "command_profiles+overlay",
+            "revision": "2026-12-27",
+            "freshness": "current",
+            "qualification": "qualified",
+            "formula": "Count of games with a rest edge of −3 hours or worse",
+            "authority": "statistical-authority-v1",
+            "notes": null,
+            "rank_cohort": {
+              "ranked_clubs": 32,
+              "required_clubs": 8,
+              "sufficient": true
+            }
+          }
+        ],
+        "team_name": "TOR",
+        "games_played": 40,
+        "goal_population": {
+          "standings_includes_shootout_deciding_goals": true,
+          "statistical_excludes_shootout_deciding_goals": true,
+          "note": "GF/G and GA/G follow standings. SH% and team SV% use statistical Reg+OT goals when available."
+        },
+        "shutout_definition": "team_shutout_wins",
+        "save_percentage_population": "team_all_shot_sv",
+        "population": "team_all_shot_sv",
+        "goalie_population": "goalie_only_sv",
+        "answer_ref": "DIG-20261227-3076ee35317a"
+      },
+      "coverage": {
+        "metrics": {
+          "goals_for_per_game": {
+            "status": "published"
+          },
+          "goals_against_per_game": {
+            "status": "published"
+          },
+          "shots_for_per_game": {
+            "status": "published"
+          },
+          "shots_against_per_game": {
+            "status": "published"
+          },
+          "shooting_pct": {
+            "status": "published"
+          },
+          "power_play_pct": {
+            "status": "published"
+          },
+          "penalty_kill_pct": {
+            "status": "published"
+          },
+          "shutouts": {
+            "status": "verified_zero"
+          },
+          "team_save_percentage": {
+            "status": "published"
+          },
+          "travel_miles": {
+            "status": "published"
+          },
+          "back_to_backs": {
+            "status": "published"
+          },
+          "median_recovery_hours": {
+            "status": "published"
+          },
+          "rest_disadvantages": {
+            "status": "published"
+          }
+        },
+        "status": "complete",
+        "distinguish": {
+          "verified_zero": true,
+          "unavailable": false,
+          "partial_coverage": false,
+          "insufficient_comparison_cohort": false,
+          "small_sample_descriptive": false,
+          "unqualified_comparative_conclusion": false
+        }
+      },
+      "freshness": {
+        "as_of": "2026-12-27T17:01:05.588186+00:00",
+        "source": "command_profiles",
+        "stale": false,
+        "known": true,
+        "partial": false,
+        "request_at": "2026-12-27T17:00:59.125767+00:00",
+        "computed_at": "2026-12-27T17:01:06.506090+00:00",
+        "source_as_of": "2026-12-27T17:01:05.588186+00:00",
+        "cache_hit": false,
+        "sources": [
+          {
+            "table": "command_profiles",
+            "as_of": "2026-12-27T17:01:05.588186+00:00",
+            "known": true
+          }
+        ]
+      },
+      "computation_version": "dig-computation-v1",
+      "methodology": {
+        "ref": "metric-authority-v1",
+        "metrics": [
+          {
+            "key": "goals_for_per_game",
+            "label": "Goals For / Game",
+            "unit": "goals / game",
+            "direction": "high",
+            "formula": "Goals for ÷ games played",
+            "missing": "omit",
+            "caveat": "Season scoring rate. An outcome, not shot or chance quality."
+          },
+          {
+            "key": "goals_against_per_game",
+            "label": "Goals Against / Game",
+            "unit": "goals against / game",
+            "direction": "low",
+            "formula": "Goals against ÷ games played",
+            "missing": "omit",
+            "caveat": "Mixes team defense and goaltending. Prevention outcome, not a save metric."
+          },
+          {
+            "key": "shots_for_per_game",
+            "label": "Shots For / Game",
+            "unit": "shots / game",
+            "direction": "high",
+            "formula": "Shots for ÷ games played",
+            "missing": "omit",
+            "caveat": "Shot volume generated, not chance quality. Process signal for generation; not expected goals."
+          },
+          {
+            "key": "shots_against_per_game",
+            "label": "Shots Against / Game",
+            "unit": "shots against / game",
+            "direction": "low",
+            "formula": "Shots against ÷ games played",
+            "missing": "omit",
+            "caveat": "Shot volume allowed, not chance quality. Process signal for suppression; not expected goals."
+          },
+          {
+            "key": "shooting_pct",
+            "label": "Shooting %",
+            "unit": "shooting percent",
+            "direction": "high",
+            "formula": "Goals for ÷ shots for",
+            "missing": "omit",
+            "caveat": "Team finishing rate. Outcome of shot volume and conversion, not chance quality."
+          },
+          {
+            "key": "power_play_pct",
+            "label": "Power Play %",
+            "unit": "power-play percent",
+            "direction": "high",
+            "formula": "Power-play goals ÷ power-play opportunities",
+            "missing": "omit",
+            "caveat": "Special-teams conversion. Supporting evidence for offense, not even-strength process."
+          },
+          {
+            "key": "penalty_kill_pct",
+            "label": "Penalty Kill %",
+            "unit": "penalty-kill percent",
+            "direction": "high",
+            "formula": "Penalty kills ÷ times shorthanded",
+            "missing": "omit",
+            "caveat": "Special-teams prevention. Supporting evidence for defense, not the defining suppression metric."
+          },
+          {
+            "key": "shutouts",
+            "label": "Shutouts",
+            "unit": "games",
+            "direction": "high",
+            "formula": "Count of team shutout wins (opponent final score 0)",
+            "missing": "omit",
+            "caveat": "Team shutout wins, not goalie shutout totals. Sparse and volatile; supporting evidence for goaltending, not the rate."
+          },
+          {
+            "key": "team_save_percentage",
+            "label": "Save Percentage",
+            "unit": "save percentage",
+            "direction": "high",
+            "formula": "Saves ÷ shots against",
+            "missing": "omit",
+            "caveat": "Team result. Influenced by goalie usage and defensive environment. Not 5-on-5 or high-danger save percentage."
+          },
+          {
+            "key": "travel_miles",
+            "label": "Travel",
+            "unit": "miles",
+            "direction": "low",
+            "formula": "Sum of venue-to-venue miles in the schedule window",
+            "missing": "omit",
+            "caveat": "Schedule burden, not team quality. Lower miles is a lighter load, not a better club."
+          },
+          {
+            "key": "back_to_backs",
+            "label": "Back-to-backs",
+            "unit": "games",
+            "direction": "low",
+            "formula": "Count of back-to-back games",
+            "missing": "omit",
+            "caveat": "Schedule burden. Consecutive-night density, not performance."
+          },
+          {
+            "key": "median_recovery_hours",
+            "label": "Median recovery",
+            "unit": "hours",
+            "direction": "high",
+            "formula": "Median recovery hours between games",
+            "missing": "omit",
+            "caveat": "Higher median rest is a lighter burden, not a quality ranking."
+          },
+          {
+            "key": "rest_disadvantages",
+            "label": "Rest disadvantages",
+            "unit": "games",
+            "direction": "low",
+            "formula": "Count of games with a rest edge of −3 hours or worse",
+            "missing": "omit",
+            "caveat": "Schedule burden versus the opponent's rest. Contextual, not a playing metric."
+          }
+        ],
+        "sources": [
+          "command_profiles",
+          "team_stat_summaries",
+          "boxscore_snapshots",
+          "goalie_season_summaries",
+          "team_stats",
+          "standings_snapshots",
+          "raw_nhl_game_right_rails",
+          "schedule_pressure"
+        ],
+        "source_authority": "command_profiles",
+        "schedule_window": "season_to_date",
+        "travel": "estimate",
+        "observed_or_derived": "observed",
+        "population": "current",
+        "shutouts": "team_shutout_wins",
+        "goals": {
+          "standings": "includes_shootout_deciding_goals",
+          "statistical": "excludes_shootout_deciding_goals"
+        }
+      },
+      "evidence": [
+        {
+          "id": "team:tor",
+          "kind": "team",
+          "title": "TOR",
+          "season": "20262027",
+          "source_authority": "command_profiles+overlay",
+          "observed_or_derived": "observed"
+        }
+      ],
+      "warnings": [],
+      "omissions": [],
+      "answer_ref": "DIG-20261227-3076ee35317a"
+    }
+  }
+]

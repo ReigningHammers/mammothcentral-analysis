@@ -1,0 +1,314 @@
+[
+  {
+    "query": "Connor McDavid",
+    "total": 1,
+    "results": [
+      {
+        "id": "player:8478402",
+        "display": "Connor McDavid",
+        "pos": "C",
+        "team": "EDM",
+        "match": "exact"
+      }
+    ]
+  },
+  {
+    "query": "Nathan MacKinnon",
+    "total": 1,
+    "results": [
+      {
+        "id": "player:8477492",
+        "display": "Nathan MacKinnon",
+        "pos": "C",
+        "team": "COL",
+        "match": "exact"
+      }
+    ]
+  },
+  {
+    "query": "Leon Draisaitl",
+    "total": 1,
+    "results": [
+      {
+        "id": "player:8477934",
+        "display": "Leon Draisaitl",
+        "pos": "C",
+        "team": "EDM",
+        "match": "exact"
+      }
+    ]
+  },
+  {
+    "query": "Nikita Kucherov",
+    "total": 1,
+    "results": [
+      {
+        "id": "player:8476453",
+        "display": "Nikita Kucherov",
+        "pos": "RW",
+        "team": "TBL",
+        "match": "exact"
+      }
+    ]
+  },
+  {
+    "query": "David Pastrnak",
+    "total": 1,
+    "results": [
+      {
+        "id": "player:8477956",
+        "display": "David Pastrnak",
+        "pos": "RW",
+        "team": "BOS",
+        "match": "exact"
+      }
+    ]
+  },
+  {
+    "query": "Kirill Kaprizov",
+    "total": 1,
+    "results": [
+      {
+        "id": "player:8478864",
+        "display": "Kirill Kaprizov",
+        "pos": "LW",
+        "team": "MIN",
+        "match": "exact"
+      }
+    ]
+  },
+  {
+    "query": "Jack Eichel",
+    "total": 1,
+    "results": [
+      {
+        "id": "player:8478403",
+        "display": "Jack Eichel",
+        "pos": "C",
+        "team": "VGK",
+        "match": "exact"
+      }
+    ]
+  },
+  {
+    "query": "Mitch Marner",
+    "total": 1,
+    "results": [
+      {
+        "id": "player:8478483",
+        "display": "Mitch Marner",
+        "pos": "RW",
+        "team": "VGK",
+        "match": "exact"
+      }
+    ]
+  },
+  {
+    "query": "William Nylander",
+    "total": 1,
+    "results": [
+      {
+        "id": "player:8477939",
+        "display": "William Nylander",
+        "pos": "RW",
+        "team": "TOR",
+        "match": "exact"
+      }
+    ]
+  },
+  {
+    "query": "Mikko Rantanen",
+    "total": 1,
+    "results": [
+      {
+        "id": "player:8478420",
+        "display": "Mikko Rantanen",
+        "pos": "RW",
+        "team": "DAL",
+        "match": "exact"
+      }
+    ]
+  },
+  {
+    "query": "Kyle Connor",
+    "total": 1,
+    "results": [
+      {
+        "id": "player:8478398",
+        "display": "Kyle Connor",
+        "pos": "LW",
+        "team": "WPG",
+        "match": "exact"
+      }
+    ]
+  },
+  {
+    "query": "Sam Reinhart",
+    "total": 1,
+    "results": [
+      {
+        "id": "player:8477933",
+        "display": "Sam Reinhart",
+        "pos": "C",
+        "team": "FLA",
+        "match": "exact"
+      }
+    ]
+  },
+  {
+    "query": "Artemi Panarin",
+    "total": 1,
+    "results": [
+      {
+        "id": "player:8478550",
+        "display": "Artemi Panarin",
+        "pos": "LW",
+        "team": "LAK",
+        "match": "exact"
+      }
+    ]
+  },
+  {
+    "query": "Sidney Crosby",
+    "total": 1,
+    "results": [
+      {
+        "id": "player:8471675",
+        "display": "Sidney Crosby",
+        "pos": "C",
+        "team": "PIT",
+        "match": "exact"
+      }
+    ]
+  },
+  {
+    "query": "Cale Makar",
+    "total": 1,
+    "results": [
+      {
+        "id": "player:8480069",
+        "display": "Cale Makar",
+        "pos": "D",
+        "team": "COL",
+        "match": "exact"
+      }
+    ]
+  },
+  {
+    "query": "Quinn Hughes",
+    "total": 1,
+    "results": [
+      {
+        "id": "player:8480800",
+        "display": "Quinn Hughes",
+        "pos": "D",
+        "team": "MIN",
+        "match": "exact"
+      }
+    ]
+  },
+  {
+    "query": "Zach Werenski",
+    "total": 1,
+    "results": [
+      {
+        "id": "player:8478460",
+        "display": "Zach Werenski",
+        "pos": "D",
+        "team": "CBJ",
+        "match": "exact"
+      }
+    ]
+  },
+  {
+    "query": "Macklin Celebrini",
+    "total": 1,
+    "results": [
+      {
+        "id": "player:8484801",
+        "display": "Macklin Celebrini",
+        "pos": "C",
+        "team": "SJS",
+        "match": "exact"
+      }
+    ]
+  },
+  {
+    "query": "Connor Bedard",
+    "total": 1,
+    "results": [
+      {
+        "id": "player:8484144",
+        "display": "Connor Bedard",
+        "pos": "C",
+        "team": "CHI",
+        "match": "exact"
+      }
+    ]
+  },
+  {
+    "query": "Brayden Point",
+    "total": 1,
+    "results": [
+      {
+        "id": "player:8478010",
+        "display": "Brayden Point",
+        "pos": "C",
+        "team": "TBL",
+        "match": "exact"
+      }
+    ]
+  },
+  {
+    "query": "Jack Hughes",
+    "total": 1,
+    "results": [
+      {
+        "id": "player:8481559",
+        "display": "Jack Hughes",
+        "pos": "C",
+        "team": "NJD",
+        "match": "exact"
+      }
+    ]
+  },
+  {
+    "query": "Martin Necas",
+    "total": 1,
+    "results": [
+      {
+        "id": "player:8480039",
+        "display": "Martin Necas",
+        "pos": "C",
+        "team": "COL",
+        "match": "exact"
+      }
+    ]
+  },
+  {
+    "query": "Mark Scheifele",
+    "total": 1,
+    "results": [
+      {
+        "id": "player:8476460",
+        "display": "Mark Scheifele",
+        "pos": "C",
+        "team": "WPG",
+        "match": "exact"
+      }
+    ]
+  },
+  {
+    "query": "Tage Thompson",
+    "total": 1,
+    "results": [
+      {
+        "id": "player:8479420",
+        "display": "Tage Thompson",
+        "pos": "C",
+        "team": "BUF",
+        "match": "exact"
+      }
+    ]
+  }
+]

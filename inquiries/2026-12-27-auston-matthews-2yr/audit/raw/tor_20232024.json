@@ -1,0 +1,408 @@
+{
+  "contract_version": "dig.v1",
+  "capability_id": "dig.team.profile",
+  "request_id": "mcp-6fbc97fe35b74fe9a5209c7f1226efb1",
+  "entities": [
+    {
+      "canonical_id": "team:tor",
+      "kind": "team",
+      "ref": "TOR",
+      "display": "Toronto Maple Leafs",
+      "team_id": 10,
+      "franchise_id": null,
+      "lineage": "current_club",
+      "operations": [
+        "profile",
+        "compare",
+        "schedule_pressure",
+        "matrix"
+      ],
+      "coverage": {
+        "identity": "complete",
+        "statistics": "depends_on_season"
+      }
+    }
+  ],
+  "arguments": {
+    "team": "TOR",
+    "season": "20232024",
+    "population": "current",
+    "executed_season": "20232024"
+  },
+  "result": {
+    "metrics": [
+      {
+        "metric_id": "goals_for_per_game",
+        "label": "Goals/Game",
+        "direction": "higher",
+        "value": 3.7,
+        "display": "3.70",
+        "rank": 2,
+        "team": "TOR",
+        "team_name": "TOR",
+        "unit": "goals / game",
+        "precision": {
+          "style": "fixed",
+          "digits": 2
+        },
+        "missing": "omit",
+        "numerator": 303,
+        "denominator": 82,
+        "games_played": 82,
+        "eligible_population": "current",
+        "season": "20232024",
+        "competition_type": "regular",
+        "game_type": "regular",
+        "club_versus_franchise_scope": "club",
+        "temporal_cutoff": "2026-12-27",
+        "cutoff": "2026-12-27",
+        "source_authority": "command_profiles+overlay",
+        "source": "command_profiles+overlay",
+        "revision": "2026-12-27",
+        "freshness": "current",
+        "qualification": "qualified",
+        "formula": "Goals for ÷ games played",
+        "authority": "statistical-authority-v1",
+        "notes": "Standings goals include shootout-deciding team goals. Statistical Reg+OT goals exclude them and are used for SH% and team SV%.",
+        "rank_cohort": {
+          "ranked_clubs": 32,
+          "required_clubs": 8,
+          "sufficient": true
+        }
+      },
+      {
+        "metric_id": "goals_against_per_game",
+        "label": "Goals Against/Game",
+        "direction": "lower",
+        "value": 3.21,
+        "display": "3.21",
+        "rank": 20,
+        "team": "TOR",
+        "team_name": "TOR",
+        "unit": "goals against / game",
+        "precision": {
+          "style": "fixed",
+          "digits": 2
+        },
+        "missing": "omit",
+        "numerator": 263,
+        "denominator": 82,
+        "games_played": 82,
+        "eligible_population": "current",
+        "season": "20232024",
+        "competition_type": "regular",
+        "game_type": "regular",
+        "club_versus_franchise_scope": "club",
+        "temporal_cutoff": "2026-12-27",
+        "cutoff": "2026-12-27",
+        "source_authority": "command_profiles+overlay",
+        "source": "command_profiles+overlay",
+        "revision": "2026-12-27",
+        "freshness": "current",
+        "qualification": "qualified",
+        "formula": "Goals against ÷ games played",
+        "authority": "statistical-authority-v1",
+        "notes": "Standings goals include shootout-deciding team goals. Statistical Reg+OT goals exclude them and are used for SH% and team SV%.",
+        "rank_cohort": {
+          "ranked_clubs": 32,
+          "required_clubs": 8,
+          "sufficient": true
+        }
+      },
+      {
+        "metric_id": "shutouts",
+        "label": "Shutouts",
+        "direction": "higher",
+        "value": 5,
+        "display": "5.00",
+        "rank": 14,
+        "team": "TOR",
+        "team_name": "TOR",
+        "unit": "games",
+        "precision": {
+          "style": "tenths"
+        },
+        "missing": "omit",
+        "numerator": null,
+        "denominator": null,
+        "games_played": 82,
+        "eligible_population": "current",
+        "season": "20232024",
+        "competition_type": "regular",
+        "game_type": "regular",
+        "club_versus_franchise_scope": "club",
+        "temporal_cutoff": "2026-12-27",
+        "cutoff": "2026-12-27",
+        "source_authority": "command_profiles+overlay",
+        "source": "command_profiles+overlay",
+        "revision": "2026-12-27",
+        "freshness": "current",
+        "qualification": "qualified",
+        "formula": "Count of team shutout wins (opponent final score 0)",
+        "authority": "statistical-authority-v1",
+        "notes": null,
+        "rank_cohort": {
+          "ranked_clubs": 32,
+          "required_clubs": 8,
+          "sufficient": true
+        }
+      },
+      {
+        "metric_id": "travel_miles",
+        "label": "Travel Miles",
+        "direction": "lower",
+        "value": 36286.4,
+        "display": "36286",
+        "rank": 5,
+        "team": "TOR",
+        "team_name": "TOR",
+        "unit": "miles",
+        "precision": {
+          "style": "integer",
+          "locale": true,
+          "suffix": " mi"
+        },
+        "missing": "omit",
+        "numerator": null,
+        "denominator": null,
+        "games_played": 82,
+        "eligible_population": "current",
+        "season": "20232024",
+        "competition_type": "regular",
+        "game_type": "regular",
+        "club_versus_franchise_scope": "club",
+        "temporal_cutoff": "2026-12-27",
+        "cutoff": "2026-12-27",
+        "source_authority": "command_profiles+overlay",
+        "source": "command_profiles+overlay",
+        "revision": "2026-12-27",
+        "freshness": "current",
+        "qualification": "qualified",
+        "formula": "Sum of venue-to-venue miles in the schedule window",
+        "authority": "statistical-authority-v1",
+        "notes": null,
+        "rank_cohort": {
+          "ranked_clubs": 32,
+          "required_clubs": 8,
+          "sufficient": true
+        }
+      },
+      {
+        "metric_id": "back_to_backs",
+        "label": "Back To Backs",
+        "direction": "lower",
+        "value": 15,
+        "display": "15.00",
+        "rank": 27,
+        "team": "TOR",
+        "team_name": "TOR",
+        "unit": "games",
+        "precision": {
+          "style": "tenths"
+        },
+        "missing": "omit",
+        "numerator": null,
+        "denominator": null,
+        "games_played": 82,
+        "eligible_population": "current",
+        "season": "20232024",
+        "competition_type": "regular",
+        "game_type": "regular",
+        "club_versus_franchise_scope": "club",
+        "temporal_cutoff": "2026-12-27",
+        "cutoff": "2026-12-27",
+        "source_authority": "command_profiles+overlay",
+        "source": "command_profiles+overlay",
+        "revision": "2026-12-27",
+        "freshness": "current",
+        "qualification": "qualified",
+        "formula": "Count of back-to-back games",
+        "authority": "statistical-authority-v1",
+        "notes": null,
+        "rank_cohort": {
+          "ranked_clubs": 32,
+          "required_clubs": 8,
+          "sufficient": true
+        }
+      }
+    ],
+    "team_name": "TOR",
+    "games_played": 82,
+    "goal_population": {
+      "standings_includes_shootout_deciding_goals": true,
+      "statistical_excludes_shootout_deciding_goals": true,
+      "note": "GF/G and GA/G follow standings. SH% and team SV% use statistical Reg+OT goals when available."
+    },
+    "shutout_definition": "team_shutout_wins",
+    "save_percentage_population": "team_all_shot_sv",
+    "population": "team_all_shot_sv",
+    "goalie_population": "goalie_only_sv",
+    "answer_ref": "DIG-20261227-c90045accaf0"
+  },
+  "coverage": {
+    "metrics": {
+      "goals_for_per_game": {
+        "status": "published"
+      },
+      "goals_against_per_game": {
+        "status": "published"
+      },
+      "shots_for_per_game": {
+        "status": "unavailable"
+      },
+      "shots_against_per_game": {
+        "status": "unavailable"
+      },
+      "shooting_pct": {
+        "status": "unavailable"
+      },
+      "power_play_pct": {
+        "status": "unavailable"
+      },
+      "penalty_kill_pct": {
+        "status": "unavailable"
+      },
+      "shutouts": {
+        "status": "published"
+      },
+      "team_save_percentage": {
+        "status": "unavailable"
+      },
+      "travel_miles": {
+        "status": "published"
+      },
+      "back_to_backs": {
+        "status": "published"
+      },
+      "median_recovery_hours": {
+        "status": "unavailable"
+      },
+      "rest_disadvantages": {
+        "status": "unavailable"
+      }
+    },
+    "status": "partial",
+    "distinguish": {
+      "verified_zero": false,
+      "unavailable": true,
+      "partial_coverage": true,
+      "insufficient_comparison_cohort": false,
+      "small_sample_descriptive": false,
+      "unqualified_comparative_conclusion": false
+    }
+  },
+  "freshness": {
+    "as_of": "2026-12-27T06:25:06.024410+00:00",
+    "source": "command_profiles",
+    "stale": false,
+    "known": true,
+    "partial": true,
+    "request_at": "2026-12-27T17:01:52.156436+00:00",
+    "computed_at": "2026-12-27T17:01:55.708449+00:00",
+    "source_as_of": "2026-12-27T06:25:06.024410+00:00",
+    "cache_hit": false,
+    "sources": [
+      {
+        "table": "command_profiles",
+        "as_of": "2026-12-27T06:25:06.024410+00:00",
+        "known": true
+      }
+    ]
+  },
+  "computation_version": "dig-computation-v1",
+  "methodology": {
+    "ref": "metric-authority-v1",
+    "metrics": [
+      {
+        "key": "goals_for_per_game",
+        "label": "Goals For / Game",
+        "unit": "goals / game",
+        "direction": "high",
+        "formula": "Goals for ÷ games played",
+        "missing": "omit",
+        "caveat": "Season scoring rate. An outcome, not shot or chance quality."
+      },
+      {
+        "key": "goals_against_per_game",
+        "label": "Goals Against / Game",
+        "unit": "goals against / game",
+        "direction": "low",
+        "formula": "Goals against ÷ games played",
+        "missing": "omit",
+        "caveat": "Mixes team defense and goaltending. Prevention outcome, not a save metric."
+      },
+      {
+        "key": "shutouts",
+        "label": "Shutouts",
+        "unit": "games",
+        "direction": "high",
+        "formula": "Count of team shutout wins (opponent final score 0)",
+        "missing": "omit",
+        "caveat": "Team shutout wins, not goalie shutout totals. Sparse and volatile; supporting evidence for goaltending, not the rate."
+      },
+      {
+        "key": "travel_miles",
+        "label": "Travel",
+        "unit": "miles",
+        "direction": "low",
+        "formula": "Sum of venue-to-venue miles in the schedule window",
+        "missing": "omit",
+        "caveat": "Schedule burden, not team quality. Lower miles is a lighter load, not a better club."
+      },
+      {
+        "key": "back_to_backs",
+        "label": "Back-to-backs",
+        "unit": "games",
+        "direction": "low",
+        "formula": "Count of back-to-back games",
+        "missing": "omit",
+        "caveat": "Schedule burden. Consecutive-night density, not performance."
+      }
+    ],
+    "sources": [
+      "command_profiles",
+      "team_stat_summaries",
+      "boxscore_snapshots",
+      "goalie_season_summaries",
+      "team_stats",
+      "standings_snapshots",
+      "raw_nhl_game_right_rails",
+      "schedule_pressure"
+    ],
+    "source_authority": "command_profiles",
+    "schedule_window": "season_to_date",
+    "travel": "estimate",
+    "observed_or_derived": "observed",
+    "population": "current",
+    "shutouts": "team_shutout_wins",
+    "goals": {
+      "standings": "includes_shootout_deciding_goals",
+      "statistical": "excludes_shootout_deciding_goals"
+    }
+  },
+  "evidence": [
+    {
+      "id": "team:tor",
+      "kind": "team",
+      "title": "TOR",
+      "season": "20232024",
+      "source_authority": "command_profiles+overlay",
+      "observed_or_derived": "observed"
+    }
+  ],
+  "warnings": [
+    "Omitted metrics are unavailable under the statistical authority, not zero. shots_for_per_game, shots_against_per_game, shooting_pct, power_play_pct, penalty_kill_pct, team_save_percentage, median_recovery_hours, rest_disadvantages",
+    "Derived summaries are stale. Published metrics use qualified recovered sources; metric freshness follows qualification, not the derived-summary clock."
+  ],
+  "omissions": [
+    "shots_for_per_game",
+    "shots_against_per_game",
+    "shooting_pct",
+    "power_play_pct",
+    "penalty_kill_pct",
+    "team_save_percentage",
+    "median_recovery_hours",
+    "rest_disadvantages"
+  ],
+  "answer_ref": "DIG-20261227-c90045accaf0"
+}

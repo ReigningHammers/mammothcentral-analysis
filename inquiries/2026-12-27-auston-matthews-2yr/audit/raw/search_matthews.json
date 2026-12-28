@@ -1,0 +1,68 @@
+{
+  "contract_version": "dig.v1",
+  "capability_id": "dig.entities.search",
+  "request_id": "mcp-3115def58bd346f6a947d7ceabe13ef7",
+  "entities": [],
+  "arguments": {
+    "q": "Auston Matthews",
+    "limit": 5,
+    "offset": 0
+  },
+  "result": {
+    "query": "Auston Matthews",
+    "total": 1,
+    "limit": 5,
+    "offset": 0,
+    "results": [
+      {
+        "canonical_id": "player:8479318",
+        "kind": "player",
+        "ref": "8479318",
+        "display": "Auston Matthews",
+        "position": "C",
+        "position_group": "skater",
+        "current_team": "TOR",
+        "historical_teams": [],
+        "operations": [
+          "profile"
+        ],
+        "coverage": {
+          "identity": "complete",
+          "statistics": "available"
+        },
+        "source": "seed+db",
+        "match_type": "exact",
+        "match_class": "exact",
+        "fuzzy": false
+      }
+    ]
+  },
+  "coverage": {
+    "status": "complete"
+  },
+  "freshness": {
+    "as_of": null,
+    "source": "ontology.lexicon",
+    "stale": null,
+    "known": false,
+    "partial": false,
+    "request_at": "2026-12-27T16:57:51.326374+00:00",
+    "computed_at": "2026-12-27T16:57:51.326374+00:00",
+    "source_as_of": null,
+    "cache_hit": false,
+    "sources": [
+      {
+        "table": "ontology.lexicon",
+        "as_of": null,
+        "known": false
+      }
+    ]
+  },
+  "computation_version": "dig-computation-v1",
+  "methodology": {
+    "ref": "metric-authority-v1"
+  },
+  "evidence": [],
+  "warnings": [],
+  "omissions": []
+}
