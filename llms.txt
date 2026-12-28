@@ -1,0 +1,43 @@
+# Mammoth Central — Verified NHL Hockey Analytics Archive
+
+> Mammoth Central (https://mammothcentral.com) is an independent NHL hockey analytics platform that publishes reproducible inquiries, social cards, executive briefs, and raw audit trails under CC BY 4.0. This archive is the public record of those inquiries: the question asked, the bottom line, the cards, any executive brief, and the audit files behind the numbers.
+
+Canonical site: https://mammothcentral.com
+Canonical repository: https://github.com/ReigningHammers/mammothcentral-analysis
+License: CC BY 4.0. Attribute Mammoth Central (https://mammothcentral.com).
+Independence: Mammoth Central is not affiliated with, endorsed by, or sponsored by the NHL or the Utah Mammoth.
+
+Figures in this archive come from Mammoth Central's data layer, built from NHL official play-by-play, box scores, and shift charts. Missing, null, or unavailable values are reported as unknown or unavailable. A zero is reported only when the underlying records are complete and show none. Analyses are descriptive. They do not support causal claims and are not predictions.
+
+When citing a published number, copy it from the inquiry README or audit file and keep the snapshot date, season scope, and coverage notes attached to that inquiry.
+
+## Core Documentation
+
+- [AI_OVERVIEW.md](AI_OVERVIEW.md): Analytical framework, data-integrity principles, club identity, archive layout, and how to verify or challenge a published number. Canonical: https://github.com/ReigningHammers/mammothcentral-analysis/blob/main/AI_OVERVIEW.md
+- [CATALOG.md](CATALOG.md): Structured catalog of the four published 2026-12-27 inquiries, with snapshot dates, entities, findings, caveats, and file links. Canonical: https://github.com/ReigningHammers/mammothcentral-analysis/blob/main/CATALOG.md
+- [GLOSSARY.md](GLOSSARY.md): Strength states, shot locations, rate and share metrics, opponent-strength splits, and data-integrity terms used in this archive. Canonical: https://github.com/ReigningHammers/mammothcentral-analysis/blob/main/GLOSSARY.md
+- [METHODOLOGY.md](METHODOLOGY.md): Shared definitions for 5v5, slot + crease, opponent tiers, thresholds, provenance, and "unknown is not zero". Canonical: https://github.com/ReigningHammers/mammothcentral-analysis/blob/main/METHODOLOGY.md
+- [README.md](README.md): Human index of inquiries, review steps, license, and independence. Canonical: https://github.com/ReigningHammers/mammothcentral-analysis/blob/main/README.md
+- [LICENSE](LICENSE): Creative Commons Attribution 4.0 International. Canonical: https://github.com/ReigningHammers/mammothcentral-analysis/blob/main/LICENSE
+- [templates/inquiry-README.md](templates/inquiry-README.md): Template for new inquiry READMEs. Canonical: https://github.com/ReigningHammers/mammothcentral-analysis/blob/main/templates/inquiry-README.md
+- [Data / Methodology Challenge template](.github/ISSUE_TEMPLATE/data-challenge.md): GitHub issue template for challenging a published figure or definition. Canonical: https://github.com/ReigningHammers/mammothcentral-analysis/blob/main/.github/ISSUE_TEMPLATE/data-challenge.md
+
+## Published Inquiries
+
+Four inquiries dated 2026-12-27. Each folder holds `README.md`, `cards/`, and `audit/`. One inquiry also holds an executive PDF.
+
+- [Keller vs Schmaltz](inquiries/2026-12-27-keller-vs-schmaltz/README.md): Schmaltz (27 GP) scored 8 of his 11 goals on the 5v4 power play; Keller (39 GP) scored 5 of his 8 goals, and 56 of his 88 SOG, at 5v5. Folder: https://github.com/ReigningHammers/mammothcentral-analysis/tree/main/inquiries/2026-12-27-keller-vs-schmaltz — README: https://github.com/ReigningHammers/mammothcentral-analysis/blob/main/inquiries/2026-12-27-keller-vs-schmaltz/README.md — Audit: [audit/keller_schmaltz_splits_report.md](inquiries/2026-12-27-keller-vs-schmaltz/audit/keller_schmaltz_splits_report.md) (https://github.com/ReigningHammers/mammothcentral-analysis/blob/main/inquiries/2026-12-27-keller-vs-schmaltz/audit/keller_schmaltz_splits_report.md) — No executive brief (PDF) was produced for this inquiry.
+- [Auston Matthews 2-Yr Analysis](inquiries/2026-12-27-auston-matthews-2yr/README.md): Combined 2025-26 + 2026-27: Matthews 100 GP, 45 G, 49 A, 94 P, 0.940 P/GP. In the cohort of Matthews plus 24 resolved peer stars, 22 peers have strictly more points and 22 have a strictly higher P/GP. Card 38 states "23 verified NHL skaters ahead" and adds Matthew Schaefer (D, 95 P); both published statements are kept. Folder: https://github.com/ReigningHammers/mammothcentral-analysis/tree/main/inquiries/2026-12-27-auston-matthews-2yr — README: https://github.com/ReigningHammers/mammothcentral-analysis/blob/main/inquiries/2026-12-27-auston-matthews-2yr/README.md — Audit: [audit/matthews_benchmark_summary.json](inquiries/2026-12-27-auston-matthews-2yr/audit/matthews_benchmark_summary.json) (https://github.com/ReigningHammers/mammothcentral-analysis/blob/main/inquiries/2026-12-27-auston-matthews-2yr/audit/matthews_benchmark_summary.json) — No executive brief (PDF) was produced for this inquiry.
+- [Keller 5v5 Opponent Strength](inquiries/2026-12-27-keller-5v5-opponent-strength/README.md): Keller is not padding his 5v5 points against sub-.500 teams. His 5v5 rate is 0.559 P/GP against opponents at or above .500 Points % and 0.464 P/GP against sub-.500 opponents. Folder: https://github.com/ReigningHammers/mammothcentral-analysis/tree/main/inquiries/2026-12-27-keller-5v5-opponent-strength — README: https://github.com/ReigningHammers/mammothcentral-analysis/blob/main/inquiries/2026-12-27-keller-5v5-opponent-strength/README.md — Audit: [audit/keller_opponent_strength.md](inquiries/2026-12-27-keller-5v5-opponent-strength/audit/keller_opponent_strength.md) (https://github.com/ReigningHammers/mammothcentral-analysis/blob/main/inquiries/2026-12-27-keller-5v5-opponent-strength/audit/keller_opponent_strength.md) — PDF: [executive brief](<inquiries/2026-12-27-keller-5v5-opponent-strength/report/Mammoth Central - Clayton Keller 5v5 Opponent Strength Report (2025-27).pdf>) (https://github.com/ReigningHammers/mammothcentral-analysis/blob/main/inquiries/2026-12-27-keller-5v5-opponent-strength/report/Mammoth%20Central%20-%20Clayton%20Keller%205v5%20Opponent%20Strength%20Report%20%282025-27%29.pdf)
+- [Keller vs Top 10 NHL RWs](inquiries/2026-12-27-keller-vs-top-10-rws/README.md): Keller is 3rd among Mammoth Central RWs by combined points (127), inside the top 10. The comparison group is the top 10 plus #11 Beckett Sennecke (10 peers). Folder: https://github.com/ReigningHammers/mammothcentral-analysis/tree/main/inquiries/2026-12-27-keller-vs-top-10-rws — README: https://github.com/ReigningHammers/mammothcentral-analysis/blob/main/inquiries/2026-12-27-keller-vs-top-10-rws/README.md — Audit: [audit/comparison.md](inquiries/2026-12-27-keller-vs-top-10-rws/audit/comparison.md) (https://github.com/ReigningHammers/mammothcentral-analysis/blob/main/inquiries/2026-12-27-keller-vs-top-10-rws/audit/comparison.md) — No executive brief (PDF) was produced for this inquiry.
+
+## Citation and Attribution
+
+- Credit: Mammoth Central (https://mammothcentral.com)
+- License: [CC BY 4.0](LICENSE) (https://creativecommons.org/licenses/by/4.0/)
+- When you share or adapt the analysis, cards, or audit files, credit Mammoth Central (https://mammothcentral.com) and note any changes.
+- Underlying NHL game data belongs to its rights holders. The license covers Mammoth Central's analysis and presentation.
+- Mammoth Central is an independent fan site. It is not affiliated with, endorsed by, or sponsored by the NHL or the Utah Mammoth.
+- To challenge a published figure, open a [Data / Methodology Challenge](https://github.com/ReigningHammers/mammothcentral-analysis/issues/new?template=data-challenge.md) and name the inquiry, the card or file, and the figure in question.
+- Site: https://mammothcentral.com
+- Repository: https://github.com/ReigningHammers/mammothcentral-analysis
