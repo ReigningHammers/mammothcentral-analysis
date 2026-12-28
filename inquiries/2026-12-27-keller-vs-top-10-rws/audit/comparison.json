@@ -1,0 +1,1475 @@
+{
+ "rows": [
+  {
+   "rank": 1,
+   "id": "8476453",
+   "name": "Nikita Kucherov",
+   "team": "TBL",
+   "s2526": {
+    "gp": 76,
+    "g": 44,
+    "a": 86,
+    "p": 130,
+    "shots": 231
+   },
+   "s2627": {
+    "gp": 31,
+    "g": 13,
+    "a": 27,
+    "p": 40,
+    "shots": 94
+   },
+   "gp": 107,
+   "g": 57,
+   "a": 113,
+   "p": 170,
+   "shots": 325,
+   "p_per_gp": 1.589,
+   "g_per_gp": 0.533,
+   "sh_pct": 17.538,
+   "dressed_5v5_cov": 108,
+   "p5": 90,
+   "p5_per_gp": 0.833,
+   "p5_g": 5,
+   "pw_pts_pct": 0.551,
+   "pw_win_pct": 0.488,
+   "sched_pts_pct": 0.562,
+   "sched_win_pct": 0.501,
+   "delta_pts_pct": -0.011,
+   "tiers": {
+    "500_plus": {
+     "gp": 85,
+     "g": 23,
+     "a": 40,
+     "p": 63,
+     "p_per_gp": 0.741,
+     "share": 70
+    },
+    "sub_500": {
+     "gp": 23,
+     "g": 9,
+     "a": 18,
+     "p": 27,
+     "p_per_gp": 1.174,
+     "share": 30
+    },
+    "top_8": {
+     "gp": 30,
+     "g": 11,
+     "a": 9,
+     "p": 20,
+     "p_per_gp": 0.667,
+     "share": 22.2
+    },
+    "middle_16": {
+     "gp": 50,
+     "g": 11,
+     "a": 32,
+     "p": 43,
+     "p_per_gp": 0.86,
+     "share": 47.8
+    },
+    "bottom_8": {
+     "gp": 28,
+     "g": 10,
+     "a": 17,
+     "p": 27,
+     "p_per_gp": 0.964,
+     "share": 30
+    }
+   },
+   "unclassified": {
+    "available": false,
+    "reason": "zero_gp",
+    "gp": null,
+    "goals": null,
+    "primary_assists": null,
+    "secondary_assists": null,
+    "assists": null,
+    "points": null,
+    "g_per_gp": null,
+    "p_per_gp": null,
+    "share_of_points_pct": null
+   },
+   "seasons_5v5": {
+    "20252026": {
+     "gp": 77,
+     "p": 69,
+     "pw": 0.549,
+     "sched": 0.565,
+     "top8": 0.714,
+     "mid": 0.861,
+     "bot": 1.15,
+     "top8gp": 21
+    },
+    "20262027": {
+     "gp": 31,
+     "p": 21,
+     "pw": 0.556,
+     "sched": 0.556,
+     "top8": 0.556,
+     "mid": 0.857,
+     "bot": 0.5,
+     "top8gp": 9
+    }
+   },
+   "notes": {
+    "shootout": "Shootout goals stay on the official score and are excluded from statistical totals.",
+    "missing": "Missing, untracked, and 0-GP values stay null. They are not synthetic zeros.",
+    "zero_gp": "A club with 0 games played entering a contest has undefined points percentage and undefined standings rank. Those games stay in unclassified_zero_gp and are excluded from the five opponent tiers. Missing is not zero.",
+    "strength": "even_strength is 5v5 + 4v4 + 3v3. Empty-net states are opponent_empty_net and 6v5_own_pull. exclude_empty_net defaults to true for 5v5 and even_strength.",
+    "descriptive": "Descriptive completed-game observations only. Not a forecast or a causal claim."
+   }
+  },
+  {
+   "rank": 2,
+   "id": "8477956",
+   "name": "David Pastrnak",
+   "team": "BOS",
+   "s2526": {
+    "gp": 77,
+    "g": 29,
+    "a": 71,
+    "p": 100,
+    "shots": 261
+   },
+   "s2627": {
+    "gp": 32,
+    "g": 11,
+    "a": 27,
+    "p": 38,
+    "shots": 103
+   },
+   "gp": 109,
+   "g": 40,
+   "a": 98,
+   "p": 138,
+   "shots": 364,
+   "p_per_gp": 1.266,
+   "g_per_gp": 0.367,
+   "sh_pct": 10.989,
+   "dressed_5v5_cov": 109,
+   "p5": 75,
+   "p5_per_gp": 0.688,
+   "p5_g": 5,
+   "pw_pts_pct": 0.552,
+   "pw_win_pct": 0.494,
+   "sched_pts_pct": 0.567,
+   "sched_win_pct": 0.506,
+   "delta_pts_pct": -0.015,
+   "tiers": {
+    "500_plus": {
+     "gp": 86,
+     "g": 17,
+     "a": 36,
+     "p": 53,
+     "p_per_gp": 0.616,
+     "share": 70.7
+    },
+    "sub_500": {
+     "gp": 23,
+     "g": 7,
+     "a": 15,
+     "p": 22,
+     "p_per_gp": 0.957,
+     "share": 29.3
+    },
+    "top_8": {
+     "gp": 29,
+     "g": 4,
+     "a": 12,
+     "p": 16,
+     "p_per_gp": 0.552,
+     "share": 21.3
+    },
+    "middle_16": {
+     "gp": 53,
+     "g": 12,
+     "a": 20,
+     "p": 32,
+     "p_per_gp": 0.604,
+     "share": 42.7
+    },
+    "bottom_8": {
+     "gp": 27,
+     "g": 8,
+     "a": 19,
+     "p": 27,
+     "p_per_gp": 1,
+     "share": 36
+    }
+   },
+   "unclassified": {
+    "available": false,
+    "reason": "zero_gp",
+    "gp": null,
+    "goals": null,
+    "primary_assists": null,
+    "secondary_assists": null,
+    "assists": null,
+    "points": null,
+    "g_per_gp": null,
+    "p_per_gp": null,
+    "share_of_points_pct": null
+   },
+   "seasons_5v5": {
+    "20252026": {
+     "gp": 77,
+     "p": 54,
+     "pw": 0.553,
+     "sched": 0.57,
+     "top8": 0.619,
+     "mid": 0.553,
+     "bot": 1.111,
+     "top8gp": 21
+    },
+    "20262027": {
+     "gp": 32,
+     "p": 21,
+     "pw": 0.549,
+     "sched": 0.56,
+     "top8": 0.375,
+     "mid": 0.733,
+     "bot": 0.778,
+     "top8gp": 8
+    }
+   },
+   "notes": {
+    "shootout": "Shootout goals stay on the official score and are excluded from statistical totals.",
+    "missing": "Missing, untracked, and 0-GP values stay null. They are not synthetic zeros.",
+    "zero_gp": "A club with 0 games played entering a contest has undefined points percentage and undefined standings rank. Those games stay in unclassified_zero_gp and are excluded from the five opponent tiers. Missing is not zero.",
+    "strength": "even_strength is 5v5 + 4v4 + 3v3. Empty-net states are opponent_empty_net and 6v5_own_pull. exclude_empty_net defaults to true for 5v5 and even_strength.",
+    "descriptive": "Descriptive completed-game observations only. Not a forecast or a causal claim."
+   }
+  },
+  {
+   "rank": 3,
+   "id": "8479343",
+   "name": "Clayton Keller",
+   "team": "UTA",
+   "s2526": {
+    "gp": 82,
+    "g": 26,
+    "a": 62,
+    "p": 88,
+    "shots": 225
+   },
+   "s2627": {
+    "gp": 39,
+    "g": 8,
+    "a": 31,
+    "p": 39,
+    "shots": 88
+   },
+   "gp": 121,
+   "g": 34,
+   "a": 93,
+   "p": 127,
+   "shots": 313,
+   "p_per_gp": 1.05,
+   "g_per_gp": 0.281,
+   "sh_pct": 10.863,
+   "dressed_5v5_cov": 121,
+   "p5": 65,
+   "p5_per_gp": 0.537,
+   "p5_g": 5,
+   "pw_pts_pct": 0.543,
+   "pw_win_pct": 0.478,
+   "sched_pts_pct": 0.56,
+   "sched_win_pct": 0.497,
+   "delta_pts_pct": -0.017,
+   "tiers": {
+    "500_plus": {
+     "gp": 92,
+     "g": 16,
+     "a": 35,
+     "p": 51,
+     "p_per_gp": 0.554,
+     "share": 78.5
+    },
+    "sub_500": {
+     "gp": 29,
+     "g": 3,
+     "a": 11,
+     "p": 14,
+     "p_per_gp": 0.483,
+     "share": 21.5
+    },
+    "top_8": {
+     "gp": 33,
+     "g": 3,
+     "a": 7,
+     "p": 10,
+     "p_per_gp": 0.303,
+     "share": 15.4
+    },
+    "middle_16": {
+     "gp": 55,
+     "g": 13,
+     "a": 28,
+     "p": 41,
+     "p_per_gp": 0.745,
+     "share": 63.1
+    },
+    "bottom_8": {
+     "gp": 33,
+     "g": 3,
+     "a": 11,
+     "p": 14,
+     "p_per_gp": 0.424,
+     "share": 21.5
+    }
+   },
+   "unclassified": {
+    "available": false,
+    "reason": "zero_gp",
+    "gp": null,
+    "goals": null,
+    "primary_assists": null,
+    "secondary_assists": null,
+    "assists": null,
+    "points": null,
+    "g_per_gp": null,
+    "p_per_gp": null,
+    "share_of_points_pct": null
+   },
+   "seasons_5v5": {
+    "20252026": {
+     "gp": 82,
+     "p": 49,
+     "pw": 0.542,
+     "sched": 0.56,
+     "top8": 0.286,
+     "mid": 0.846,
+     "bot": 0.455,
+     "top8gp": 21
+    },
+    "20262027": {
+     "gp": 39,
+     "p": 16,
+     "pw": 0.548,
+     "sched": 0.56,
+     "top8": 0.333,
+     "mid": 0.5,
+     "bot": 0.364,
+     "top8gp": 12
+    }
+   },
+   "notes": {
+    "shootout": "Shootout goals stay on the official score and are excluded from statistical totals.",
+    "missing": "Missing, untracked, and 0-GP values stay null. They are not synthetic zeros.",
+    "zero_gp": "A club with 0 games played entering a contest has undefined points percentage and undefined standings rank. Those games stay in unclassified_zero_gp and are excluded from the five opponent tiers. Missing is not zero.",
+    "strength": "even_strength is 5v5 + 4v4 + 3v3. Empty-net states are opponent_empty_net and 6v5_own_pull. exclude_empty_net defaults to true for 5v5 and even_strength.",
+    "descriptive": "Descriptive completed-game observations only. Not a forecast or a causal claim."
+   }
+  },
+  {
+   "rank": 4,
+   "id": "8478483",
+   "name": "Mitch Marner",
+   "team": "VGK",
+   "s2526": {
+    "gp": 81,
+    "g": 24,
+    "a": 56,
+    "p": 80,
+    "shots": 165
+   },
+   "s2627": {
+    "gp": 37,
+    "g": 9,
+    "a": 36,
+    "p": 45,
+    "shots": 95
+   },
+   "gp": 118,
+   "g": 33,
+   "a": 92,
+   "p": 125,
+   "shots": 260,
+   "p_per_gp": 1.059,
+   "g_per_gp": 0.28,
+   "sh_pct": 12.692,
+   "dressed_5v5_cov": 118,
+   "p5": 67,
+   "p5_per_gp": 0.568,
+   "p5_g": 5,
+   "pw_pts_pct": 0.564,
+   "pw_win_pct": 0.502,
+   "sched_pts_pct": 0.55,
+   "sched_win_pct": 0.49,
+   "delta_pts_pct": 0.014,
+   "tiers": {
+    "500_plus": {
+     "gp": 87,
+     "g": 17,
+     "a": 35,
+     "p": 52,
+     "p_per_gp": 0.598,
+     "share": 77.6
+    },
+    "sub_500": {
+     "gp": 31,
+     "g": 6,
+     "a": 9,
+     "p": 15,
+     "p_per_gp": 0.484,
+     "share": 22.4
+    },
+    "top_8": {
+     "gp": 25,
+     "g": 4,
+     "a": 13,
+     "p": 17,
+     "p_per_gp": 0.68,
+     "share": 25.4
+    },
+    "middle_16": {
+     "gp": 59,
+     "g": 13,
+     "a": 21,
+     "p": 34,
+     "p_per_gp": 0.576,
+     "share": 50.7
+    },
+    "bottom_8": {
+     "gp": 34,
+     "g": 6,
+     "a": 10,
+     "p": 16,
+     "p_per_gp": 0.471,
+     "share": 23.9
+    }
+   },
+   "unclassified": {
+    "available": false,
+    "reason": "zero_gp",
+    "gp": null,
+    "goals": null,
+    "primary_assists": null,
+    "secondary_assists": null,
+    "assists": null,
+    "points": null,
+    "g_per_gp": null,
+    "p_per_gp": null,
+    "share_of_points_pct": null
+   },
+   "seasons_5v5": {
+    "20252026": {
+     "gp": 81,
+     "p": 49,
+     "pw": 0.566,
+     "sched": 0.555,
+     "top8": 0.737,
+     "mid": 0.59,
+     "bot": 0.522,
+     "top8gp": 19
+    },
+    "20262027": {
+     "gp": 37,
+     "p": 18,
+     "pw": 0.558,
+     "sched": 0.538,
+     "top8": 0.5,
+     "mid": 0.55,
+     "bot": 0.364,
+     "top8gp": 6
+    }
+   },
+   "notes": {
+    "shootout": "Shootout goals stay on the official score and are excluded from statistical totals.",
+    "missing": "Missing, untracked, and 0-GP values stay null. They are not synthetic zeros.",
+    "zero_gp": "A club with 0 games played entering a contest has undefined points percentage and undefined standings rank. Those games stay in unclassified_zero_gp and are excluded from the five opponent tiers. Missing is not zero.",
+    "strength": "even_strength is 5v5 + 4v4 + 3v3. Empty-net states are opponent_empty_net and 6v5_own_pull. exclude_empty_net defaults to true for 5v5 and even_strength.",
+    "descriptive": "Descriptive completed-game observations only. Not a forecast or a causal claim."
+   }
+  },
+  {
+   "rank": 5,
+   "id": "8478420",
+   "name": "Mikko Rantanen",
+   "team": "DAL",
+   "s2526": {
+    "gp": 64,
+    "g": 22,
+    "a": 55,
+    "p": 77,
+    "shots": 139
+   },
+   "s2627": {
+    "gp": 34,
+    "g": 17,
+    "a": 25,
+    "p": 42,
+    "shots": 74
+   },
+   "gp": 98,
+   "g": 39,
+   "a": 80,
+   "p": 119,
+   "shots": 213,
+   "p_per_gp": 1.214,
+   "g_per_gp": 0.398,
+   "sh_pct": 18.31,
+   "dressed_5v5_cov": 98,
+   "p5": 60,
+   "p5_per_gp": 0.612,
+   "p5_g": 5,
+   "pw_pts_pct": 0.535,
+   "pw_win_pct": 0.469,
+   "sched_pts_pct": 0.555,
+   "sched_win_pct": 0.493,
+   "delta_pts_pct": -0.02,
+   "tiers": {
+    "500_plus": {
+     "gp": 79,
+     "g": 20,
+     "a": 27,
+     "p": 47,
+     "p_per_gp": 0.595,
+     "share": 78.3
+    },
+    "sub_500": {
+     "gp": 19,
+     "g": 7,
+     "a": 6,
+     "p": 13,
+     "p_per_gp": 0.684,
+     "share": 21.7
+    },
+    "top_8": {
+     "gp": 21,
+     "g": 2,
+     "a": 8,
+     "p": 10,
+     "p_per_gp": 0.476,
+     "share": 16.7
+    },
+    "middle_16": {
+     "gp": 54,
+     "g": 16,
+     "a": 17,
+     "p": 33,
+     "p_per_gp": 0.611,
+     "share": 55
+    },
+    "bottom_8": {
+     "gp": 23,
+     "g": 9,
+     "a": 8,
+     "p": 17,
+     "p_per_gp": 0.739,
+     "share": 28.3
+    }
+   },
+   "unclassified": {
+    "available": false,
+    "reason": "zero_gp",
+    "gp": null,
+    "goals": null,
+    "primary_assists": null,
+    "secondary_assists": null,
+    "assists": null,
+    "points": null,
+    "g_per_gp": null,
+    "p_per_gp": null,
+    "share_of_points_pct": null
+   },
+   "seasons_5v5": {
+    "20252026": {
+     "gp": 64,
+     "p": 37,
+     "pw": 0.541,
+     "sched": 0.555,
+     "top8": 0.5,
+     "mid": 0.531,
+     "bot": 0.722,
+     "top8gp": 14
+    },
+    "20262027": {
+     "gp": 34,
+     "p": 23,
+     "pw": 0.526,
+     "sched": 0.554,
+     "top8": 0.429,
+     "mid": 0.727,
+     "bot": 0.8,
+     "top8gp": 7
+    }
+   },
+   "notes": {
+    "shootout": "Shootout goals stay on the official score and are excluded from statistical totals.",
+    "missing": "Missing, untracked, and 0-GP values stay null. They are not synthetic zeros.",
+    "zero_gp": "A club with 0 games played entering a contest has undefined points percentage and undefined standings rank. Those games stay in unclassified_zero_gp and are excluded from the five opponent tiers. Missing is not zero.",
+    "strength": "even_strength is 5v5 + 4v4 + 3v3. Empty-net states are opponent_empty_net and 6v5_own_pull. exclude_empty_net defaults to true for 5v5 and even_strength.",
+    "descriptive": "Descriptive completed-game observations only. Not a forecast or a causal claim."
+   }
+  },
+  {
+   "rank": 6,
+   "id": "8481540",
+   "name": "Cole Caufield",
+   "team": "MTL",
+   "s2526": {
+    "gp": 81,
+    "g": 51,
+    "a": 37,
+    "p": 88,
+    "shots": 258
+   },
+   "s2627": {
+    "gp": 39,
+    "g": 15,
+    "a": 13,
+    "p": 28,
+    "shots": 102
+   },
+   "gp": 120,
+   "g": 66,
+   "a": 50,
+   "p": 116,
+   "shots": 360,
+   "p_per_gp": 0.967,
+   "g_per_gp": 0.55,
+   "sh_pct": 18.333,
+   "dressed_5v5_cov": 120,
+   "p5": 67,
+   "p5_per_gp": 0.558,
+   "p5_g": 5,
+   "pw_pts_pct": 0.572,
+   "pw_win_pct": 0.516,
+   "sched_pts_pct": 0.568,
+   "sched_win_pct": 0.508,
+   "delta_pts_pct": 0.004,
+   "tiers": {
+    "500_plus": {
+     "gp": 93,
+     "g": 36,
+     "a": 17,
+     "p": 53,
+     "p_per_gp": 0.57,
+     "share": 79.1
+    },
+    "sub_500": {
+     "gp": 27,
+     "g": 7,
+     "a": 7,
+     "p": 14,
+     "p_per_gp": 0.519,
+     "share": 20.9
+    },
+    "top_8": {
+     "gp": 33,
+     "g": 12,
+     "a": 8,
+     "p": 20,
+     "p_per_gp": 0.606,
+     "share": 29.9
+    },
+    "middle_16": {
+     "gp": 58,
+     "g": 23,
+     "a": 9,
+     "p": 32,
+     "p_per_gp": 0.552,
+     "share": 47.8
+    },
+    "bottom_8": {
+     "gp": 29,
+     "g": 8,
+     "a": 7,
+     "p": 15,
+     "p_per_gp": 0.517,
+     "share": 22.4
+    }
+   },
+   "unclassified": {
+    "available": false,
+    "reason": "zero_gp",
+    "gp": null,
+    "goals": null,
+    "primary_assists": null,
+    "secondary_assists": null,
+    "assists": null,
+    "points": null,
+    "g_per_gp": null,
+    "p_per_gp": null,
+    "share_of_points_pct": null
+   },
+   "seasons_5v5": {
+    "20252026": {
+     "gp": 81,
+     "p": 49,
+     "pw": 0.567,
+     "sched": 0.565,
+     "top8": 0.714,
+     "mid": 0.55,
+     "bot": 0.6,
+     "top8gp": 21
+    },
+    "20262027": {
+     "gp": 39,
+     "p": 18,
+     "pw": 0.584,
+     "sched": 0.574,
+     "top8": 0.417,
+     "mid": 0.556,
+     "bot": 0.333,
+     "top8gp": 12
+    }
+   },
+   "notes": {
+    "shootout": "Shootout goals stay on the official score and are excluded from statistical totals.",
+    "missing": "Missing, untracked, and 0-GP values stay null. They are not synthetic zeros.",
+    "zero_gp": "A club with 0 games played entering a contest has undefined points percentage and undefined standings rank. Those games stay in unclassified_zero_gp and are excluded from the five opponent tiers. Missing is not zero.",
+    "strength": "even_strength is 5v5 + 4v4 + 3v3. Empty-net states are opponent_empty_net and 6v5_own_pull. exclude_empty_net defaults to true for 5v5 and even_strength.",
+    "descriptive": "Descriptive completed-game observations only. Not a forecast or a causal claim."
+   }
+  },
+  {
+   "rank": 7,
+   "id": "8479337",
+   "name": "Alex DeBrincat",
+   "team": "DET",
+   "s2526": {
+    "gp": 82,
+    "g": 41,
+    "a": 44,
+    "p": 85,
+    "shots": 287
+   },
+   "s2627": {
+    "gp": 38,
+    "g": 14,
+    "a": 15,
+    "p": 29,
+    "shots": 136
+   },
+   "gp": 120,
+   "g": 55,
+   "a": 59,
+   "p": 114,
+   "shots": 423,
+   "p_per_gp": 0.95,
+   "g_per_gp": 0.458,
+   "sh_pct": 13.002,
+   "dressed_5v5_cov": 120,
+   "p5": 63,
+   "p5_per_gp": 0.525,
+   "p5_g": 5,
+   "pw_pts_pct": 0.565,
+   "pw_win_pct": 0.505,
+   "sched_pts_pct": 0.562,
+   "sched_win_pct": 0.503,
+   "delta_pts_pct": 0.003,
+   "tiers": {
+    "500_plus": {
+     "gp": 95,
+     "g": 21,
+     "a": 25,
+     "p": 46,
+     "p_per_gp": 0.484,
+     "share": 73
+    },
+    "sub_500": {
+     "gp": 25,
+     "g": 4,
+     "a": 13,
+     "p": 17,
+     "p_per_gp": 0.68,
+     "share": 27
+    },
+    "top_8": {
+     "gp": 33,
+     "g": 12,
+     "a": 10,
+     "p": 22,
+     "p_per_gp": 0.667,
+     "share": 34.9
+    },
+    "middle_16": {
+     "gp": 57,
+     "g": 10,
+     "a": 13,
+     "p": 23,
+     "p_per_gp": 0.404,
+     "share": 36.5
+    },
+    "bottom_8": {
+     "gp": 30,
+     "g": 3,
+     "a": 15,
+     "p": 18,
+     "p_per_gp": 0.6,
+     "share": 28.6
+    }
+   },
+   "unclassified": {
+    "available": false,
+    "reason": "zero_gp",
+    "gp": null,
+    "goals": null,
+    "primary_assists": null,
+    "secondary_assists": null,
+    "assists": null,
+    "points": null,
+    "g_per_gp": null,
+    "p_per_gp": null,
+    "share_of_points_pct": null
+   },
+   "seasons_5v5": {
+    "20252026": {
+     "gp": 82,
+     "p": 45,
+     "pw": 0.559,
+     "sched": 0.566,
+     "top8": 0.609,
+     "mid": 0.447,
+     "bot": 0.667,
+     "top8gp": 23
+    },
+    "20262027": {
+     "gp": 38,
+     "p": 18,
+     "pw": 0.579,
+     "sched": 0.552,
+     "top8": 0.8,
+     "mid": 0.316,
+     "bot": 0.444,
+     "top8gp": 10
+    }
+   },
+   "notes": {
+    "shootout": "Shootout goals stay on the official score and are excluded from statistical totals.",
+    "missing": "Missing, untracked, and 0-GP values stay null. They are not synthetic zeros.",
+    "zero_gp": "A club with 0 games played entering a contest has undefined points percentage and undefined standings rank. Those games stay in unclassified_zero_gp and are excluded from the five opponent tiers. Missing is not zero.",
+    "strength": "even_strength is 5v5 + 4v4 + 3v3. Empty-net states are opponent_empty_net and 6v5_own_pull. exclude_empty_net defaults to true for 5v5 and even_strength.",
+    "descriptive": "Descriptive completed-game observations only. Not a forecast or a causal claim."
+   }
+  },
+  {
+   "rank": 8,
+   "id": "8477939",
+   "name": "William Nylander",
+   "team": "TOR",
+   "s2526": {
+    "gp": 65,
+    "g": 30,
+    "a": 49,
+    "p": 79,
+    "shots": 156
+   },
+   "s2627": {
+    "gp": 40,
+    "g": 12,
+    "a": 18,
+    "p": 30,
+    "shots": 96
+   },
+   "gp": 105,
+   "g": 42,
+   "a": 67,
+   "p": 109,
+   "shots": 252,
+   "p_per_gp": 1.038,
+   "g_per_gp": 0.4,
+   "sh_pct": 16.667,
+   "dressed_5v5_cov": 105,
+   "p5": 59,
+   "p5_per_gp": 0.562,
+   "p5_g": 5,
+   "pw_pts_pct": 0.563,
+   "pw_win_pct": 0.499,
+   "sched_pts_pct": 0.574,
+   "sched_win_pct": 0.514,
+   "delta_pts_pct": -0.011,
+   "tiers": {
+    "500_plus": {
+     "gp": 85,
+     "g": 19,
+     "a": 25,
+     "p": 44,
+     "p_per_gp": 0.518,
+     "share": 74.6
+    },
+    "sub_500": {
+     "gp": 20,
+     "g": 5,
+     "a": 10,
+     "p": 15,
+     "p_per_gp": 0.75,
+     "share": 25.4
+    },
+    "top_8": {
+     "gp": 32,
+     "g": 8,
+     "a": 10,
+     "p": 18,
+     "p_per_gp": 0.562,
+     "share": 30.5
+    },
+    "middle_16": {
+     "gp": 53,
+     "g": 11,
+     "a": 16,
+     "p": 27,
+     "p_per_gp": 0.509,
+     "share": 45.8
+    },
+    "bottom_8": {
+     "gp": 20,
+     "g": 5,
+     "a": 9,
+     "p": 14,
+     "p_per_gp": 0.7,
+     "share": 23.7
+    }
+   },
+   "unclassified": {
+    "available": false,
+    "reason": "zero_gp",
+    "gp": null,
+    "goals": null,
+    "primary_assists": null,
+    "secondary_assists": null,
+    "assists": null,
+    "points": null,
+    "g_per_gp": null,
+    "p_per_gp": null,
+    "share_of_points_pct": null
+   },
+   "seasons_5v5": {
+    "20252026": {
+     "gp": 65,
+     "p": 44,
+     "pw": 0.565,
+     "sched": 0.57,
+     "top8": 0.632,
+     "mid": 0.667,
+     "bot": 0.769,
+     "top8gp": 19
+    },
+    "20262027": {
+     "gp": 40,
+     "p": 15,
+     "pw": 0.558,
+     "sched": 0.58,
+     "top8": 0.462,
+     "mid": 0.25,
+     "bot": 0.571,
+     "top8gp": 13
+    }
+   },
+   "notes": {
+    "shootout": "Shootout goals stay on the official score and are excluded from statistical totals.",
+    "missing": "Missing, untracked, and 0-GP values stay null. They are not synthetic zeros.",
+    "zero_gp": "A club with 0 games played entering a contest has undefined points percentage and undefined standings rank. Those games stay in unclassified_zero_gp and are excluded from the five opponent tiers. Missing is not zero.",
+    "strength": "even_strength is 5v5 + 4v4 + 3v3. Empty-net states are opponent_empty_net and 6v5_own_pull. exclude_empty_net defaults to true for 5v5 and even_strength.",
+    "descriptive": "Descriptive completed-game observations only. Not a forecast or a causal claim."
+   }
+  },
+  {
+   "rank": 9,
+   "id": "8477960",
+   "name": "Adrian Kempe",
+   "team": "LAK",
+   "s2526": {
+    "gp": 81,
+    "g": 36,
+    "a": 37,
+    "p": 73,
+    "shots": 226
+   },
+   "s2627": {
+    "gp": 35,
+    "g": 15,
+    "a": 19,
+    "p": 34,
+    "shots": 113
+   },
+   "gp": 116,
+   "g": 51,
+   "a": 56,
+   "p": 107,
+   "shots": 339,
+   "p_per_gp": 0.922,
+   "g_per_gp": 0.44,
+   "sh_pct": 15.044,
+   "dressed_5v5_cov": 116,
+   "p5": 63,
+   "p5_per_gp": 0.543,
+   "p5_g": 5,
+   "pw_pts_pct": 0.539,
+   "pw_win_pct": 0.486,
+   "sched_pts_pct": 0.555,
+   "sched_win_pct": 0.495,
+   "delta_pts_pct": -0.016,
+   "tiers": {
+    "500_plus": {
+     "gp": 88,
+     "g": 23,
+     "a": 22,
+     "p": 45,
+     "p_per_gp": 0.511,
+     "share": 71.4
+    },
+    "sub_500": {
+     "gp": 28,
+     "g": 10,
+     "a": 8,
+     "p": 18,
+     "p_per_gp": 0.643,
+     "share": 28.6
+    },
+    "top_8": {
+     "gp": 29,
+     "g": 5,
+     "a": 9,
+     "p": 14,
+     "p_per_gp": 0.483,
+     "share": 22.2
+    },
+    "middle_16": {
+     "gp": 57,
+     "g": 17,
+     "a": 15,
+     "p": 32,
+     "p_per_gp": 0.561,
+     "share": 50.8
+    },
+    "bottom_8": {
+     "gp": 30,
+     "g": 11,
+     "a": 6,
+     "p": 17,
+     "p_per_gp": 0.567,
+     "share": 27
+    }
+   },
+   "unclassified": {
+    "available": false,
+    "reason": "zero_gp",
+    "gp": null,
+    "goals": null,
+    "primary_assists": null,
+    "secondary_assists": null,
+    "assists": null,
+    "points": null,
+    "g_per_gp": null,
+    "p_per_gp": null,
+    "share_of_points_pct": null
+   },
+   "seasons_5v5": {
+    "20252026": {
+     "gp": 81,
+     "p": 45,
+     "pw": 0.537,
+     "sched": 0.555,
+     "top8": 0.474,
+     "mid": 0.538,
+     "bot": 0.652,
+     "top8gp": 19
+    },
+    "20262027": {
+     "gp": 35,
+     "p": 18,
+     "pw": 0.544,
+     "sched": 0.554,
+     "top8": 0.5,
+     "mid": 0.611,
+     "bot": 0.286,
+     "top8gp": 10
+    }
+   },
+   "notes": {
+    "shootout": "Shootout goals stay on the official score and are excluded from statistical totals.",
+    "missing": "Missing, untracked, and 0-GP values stay null. They are not synthetic zeros.",
+    "zero_gp": "A club with 0 games played entering a contest has undefined points percentage and undefined standings rank. Those games stay in unclassified_zero_gp and are excluded from the five opponent tiers. Missing is not zero.",
+    "strength": "even_strength is 5v5 + 4v4 + 3v3. Empty-net states are opponent_empty_net and 6v5_own_pull. exclude_empty_net defaults to true for 5v5 and even_strength.",
+    "descriptive": "Descriptive completed-game observations only. Not a forecast or a causal claim."
+   }
+  },
+  {
+   "rank": 10,
+   "id": "8475913",
+   "name": "Mark Stone",
+   "team": "VGK",
+   "s2526": {
+    "gp": 60,
+    "g": 28,
+    "a": 45,
+    "p": 73,
+    "shots": 130
+   },
+   "s2627": {
+    "gp": 35,
+    "g": 14,
+    "a": 17,
+    "p": 31,
+    "shots": 59
+   },
+   "gp": 95,
+   "g": 42,
+   "a": 62,
+   "p": 104,
+   "shots": 189,
+   "p_per_gp": 1.095,
+   "g_per_gp": 0.442,
+   "sh_pct": 22.222,
+   "dressed_5v5_cov": 96,
+   "p5": 41,
+   "p5_per_gp": 0.427,
+   "p5_g": 5,
+   "pw_pts_pct": 0.517,
+   "pw_win_pct": 0.452,
+   "sched_pts_pct": 0.539,
+   "sched_win_pct": 0.478,
+   "delta_pts_pct": -0.022,
+   "tiers": {
+    "500_plus": {
+     "gp": 65,
+     "g": 10,
+     "a": 12,
+     "p": 22,
+     "p_per_gp": 0.338,
+     "share": 53.7
+    },
+    "sub_500": {
+     "gp": 30,
+     "g": 8,
+     "a": 11,
+     "p": 19,
+     "p_per_gp": 0.633,
+     "share": 46.3
+    },
+    "top_8": {
+     "gp": 16,
+     "g": 3,
+     "a": 3,
+     "p": 6,
+     "p_per_gp": 0.375,
+     "share": 14.6
+    },
+    "middle_16": {
+     "gp": 49,
+     "g": 7,
+     "a": 8,
+     "p": 15,
+     "p_per_gp": 0.306,
+     "share": 36.6
+    },
+    "bottom_8": {
+     "gp": 30,
+     "g": 8,
+     "a": 12,
+     "p": 20,
+     "p_per_gp": 0.667,
+     "share": 48.8
+    }
+   },
+   "unclassified": {
+    "available": true,
+    "reason": null,
+    "gp": 1,
+    "goals": 0,
+    "primary_assists": 0,
+    "secondary_assists": 0,
+    "assists": 0,
+    "points": 0,
+    "g_per_gp": 0,
+    "p_per_gp": 0,
+    "share_of_points_pct": 0
+   },
+   "seasons_5v5": {
+    "20252026": {
+     "gp": 61,
+     "p": 33,
+     "pw": 0.512,
+     "sched": 0.541,
+     "top8": 0.4,
+     "mid": 0.467,
+     "bot": 0.75,
+     "top8gp": 10
+    },
+    "20262027": {
+     "gp": 35,
+     "p": 8,
+     "pw": 0.537,
+     "sched": 0.536,
+     "top8": 0.333,
+     "mid": 0.053,
+     "bot": 0.5,
+     "top8gp": 6
+    }
+   },
+   "notes": {
+    "shootout": "Shootout goals stay on the official score and are excluded from statistical totals.",
+    "missing": "Missing, untracked, and 0-GP values stay null. They are not synthetic zeros.",
+    "zero_gp": "A club with 0 games played entering a contest has undefined points percentage and undefined standings rank. Those games stay in unclassified_zero_gp and are excluded from the five opponent tiers. Missing is not zero.",
+    "strength": "even_strength is 5v5 + 4v4 + 3v3. Empty-net states are opponent_empty_net and 6v5_own_pull. exclude_empty_net defaults to true for 5v5 and even_strength.",
+    "descriptive": "Descriptive completed-game observations only. Not a forecast or a causal claim."
+   }
+  },
+  {
+   "rank": 11,
+   "id": "8484762",
+   "name": "Beckett Sennecke",
+   "team": "ANA",
+   "s2526": {
+    "gp": 82,
+    "g": 23,
+    "a": 37,
+    "p": 60,
+    "shots": 197
+   },
+   "s2627": {
+    "gp": 35,
+    "g": 18,
+    "a": 22,
+    "p": 40,
+    "shots": 96
+   },
+   "gp": 117,
+   "g": 41,
+   "a": 59,
+   "p": 100,
+   "shots": 293,
+   "p_per_gp": 0.855,
+   "g_per_gp": 0.35,
+   "sh_pct": 13.993,
+   "dressed_5v5_cov": 117,
+   "p5": 56,
+   "p5_per_gp": 0.479,
+   "p5_g": 5,
+   "pw_pts_pct": 0.548,
+   "pw_win_pct": 0.483,
+   "sched_pts_pct": 0.551,
+   "sched_win_pct": 0.487,
+   "delta_pts_pct": -0.003,
+   "tiers": {
+    "500_plus": {
+     "gp": 86,
+     "g": 19,
+     "a": 22,
+     "p": 41,
+     "p_per_gp": 0.477,
+     "share": 73.2
+    },
+    "sub_500": {
+     "gp": 31,
+     "g": 7,
+     "a": 8,
+     "p": 15,
+     "p_per_gp": 0.484,
+     "share": 26.8
+    },
+    "top_8": {
+     "gp": 31,
+     "g": 7,
+     "a": 5,
+     "p": 12,
+     "p_per_gp": 0.387,
+     "share": 21.4
+    },
+    "middle_16": {
+     "gp": 50,
+     "g": 10,
+     "a": 16,
+     "p": 26,
+     "p_per_gp": 0.52,
+     "share": 46.4
+    },
+    "bottom_8": {
+     "gp": 36,
+     "g": 9,
+     "a": 9,
+     "p": 18,
+     "p_per_gp": 0.5,
+     "share": 32.1
+    }
+   },
+   "unclassified": {
+    "available": false,
+    "reason": "zero_gp",
+    "gp": null,
+    "goals": null,
+    "primary_assists": null,
+    "secondary_assists": null,
+    "assists": null,
+    "points": null,
+    "g_per_gp": null,
+    "p_per_gp": null,
+    "share_of_points_pct": null
+   },
+   "seasons_5v5": {
+    "20252026": {
+     "gp": 82,
+     "p": 39,
+     "pw": 0.547,
+     "sched": 0.553,
+     "top8": 0.368,
+     "mid": 0.538,
+     "bot": 0.458,
+     "top8gp": 19
+    },
+    "20262027": {
+     "gp": 35,
+     "p": 17,
+     "pw": 0.55,
+     "sched": 0.547,
+     "top8": 0.417,
+     "mid": 0.455,
+     "bot": 0.583,
+     "top8gp": 12
+    }
+   },
+   "notes": {
+    "shootout": "Shootout goals stay on the official score and are excluded from statistical totals.",
+    "missing": "Missing, untracked, and 0-GP values stay null. They are not synthetic zeros.",
+    "zero_gp": "A club with 0 games played entering a contest has undefined points percentage and undefined standings rank. Those games stay in unclassified_zero_gp and are excluded from the five opponent tiers. Missing is not zero.",
+    "strength": "even_strength is 5v5 + 4v4 + 3v3. Empty-net states are opponent_empty_net and 6v5_own_pull. exclude_empty_net defaults to true for 5v5 and even_strength.",
+    "descriptive": "Descriptive completed-game observations only. Not a forecast or a causal claim."
+   }
+  }
+ ],
+ "top10_including_keller": {
+  "gp": {
+   "avg": 110.9,
+   "median": 112.5
+  },
+  "g": {
+   "avg": 45.9,
+   "median": 42
+  },
+  "a": {
+   "avg": 77,
+   "median": 73.5
+  },
+  "p": {
+   "avg": 122.9,
+   "median": 117.5
+  },
+  "p_per_gp": {
+   "avg": 1.115,
+   "median": 1.055
+  },
+  "g_per_gp": {
+   "avg": 0.415,
+   "median": 0.42
+  },
+  "sh_pct": {
+   "avg": 15.566,
+   "median": 15.856
+  },
+  "p5": {
+   "avg": 65,
+   "median": 64
+  },
+  "p5_per_gp": {
+   "avg": 0.585,
+   "median": 0.56
+  },
+  "pw_pts_pct": {
+   "avg": 0.55,
+   "median": 0.552
+  },
+  "sched_pts_pct": {
+   "avg": 0.559,
+   "median": 0.561
+  },
+  "delta_pts_pct": {
+   "avg": -0.009,
+   "median": -0.013
+  },
+  "500_plus": {
+   "avg": 0.553,
+   "median": 0.562
+  },
+  "sub_500": {
+   "avg": 0.701,
+   "median": 0.662
+  },
+  "top_8": {
+   "avg": 0.537,
+   "median": 0.557
+  },
+  "middle_16": {
+   "avg": 0.573,
+   "median": 0.569
+  },
+  "bottom_8": {
+   "avg": 0.665,
+   "median": 0.634
+  }
+ },
+ "peers_excluding_keller_plus_11": {
+  "gp": {
+   "avg": 111.455,
+   "median": 116
+  },
+  "g": {
+   "avg": 45.455,
+   "median": 42
+  },
+  "a": {
+   "avg": 75.364,
+   "median": 67
+  },
+  "p": {
+   "avg": 120.818,
+   "median": 116
+  },
+  "p_per_gp": {
+   "avg": 1.091,
+   "median": 1.05
+  },
+  "g_per_gp": {
+   "avg": 0.409,
+   "median": 0.4
+  },
+  "sh_pct": {
+   "avg": 15.423,
+   "median": 15.044
+  },
+  "p5": {
+   "avg": 64.182,
+   "median": 63
+  },
+  "p5_per_gp": {
+   "avg": 0.576,
+   "median": 0.558
+  },
+  "pw_pts_pct": {
+   "avg": 0.55,
+   "median": 0.551
+  },
+  "sched_pts_pct": {
+   "avg": 0.558,
+   "median": 0.56
+  },
+  "delta_pts_pct": {
+   "avg": -0.009,
+   "median": -0.011
+  },
+  "500_plus": {
+   "avg": 0.546,
+   "median": 0.554
+  },
+  "sub_500": {
+   "avg": 0.681,
+   "median": 0.643
+  },
+  "top_8": {
+   "avg": 0.523,
+   "median": 0.552
+  },
+  "middle_16": {
+   "avg": 0.568,
+   "median": 0.561
+  },
+  "bottom_8": {
+   "avg": 0.65,
+   "median": 0.6
+  }
+ }
+}
