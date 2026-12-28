@@ -1,0 +1,858 @@
+{
+ "contract_version": "dig.v1",
+ "capability_id": "dig.player.shot_matchup",
+ "request_id": "mcp-b35bb08e415944fcbef69f1cb0b9b3c7",
+ "entities": [
+  {
+   "canonical_id": "player:8479343",
+   "kind": "player",
+   "ref": "8479343",
+   "display": "Clayton Keller",
+   "position": "RW",
+   "position_group": "skater",
+   "current_team": "UTA",
+   "historical_teams": [],
+   "operations": [
+    "profile"
+   ],
+   "coverage": {
+    "identity": "complete",
+    "statistics": "available"
+   },
+   "source": "seed+db"
+  },
+  {
+   "canonical_id": "team:lak",
+   "kind": "team",
+   "ref": "LAK",
+   "display": "Los Angeles Kings",
+   "team_id": 26,
+   "franchise_id": null,
+   "lineage": "current_club",
+   "operations": [
+    "profile",
+    "compare",
+    "schedule_pressure",
+    "matrix"
+   ],
+   "coverage": {
+    "identity": "complete",
+    "statistics": "depends_on_season"
+   }
+  }
+ ],
+ "arguments": {
+  "player_id": 8479343,
+  "team": "LAK",
+  "season": "20262027",
+  "strength": "even"
+ },
+ "result": {
+  "player_season_profile": {
+   "totals": {
+    "attempts": 128,
+    "shots_on_goal": 66,
+    "goals": 5,
+    "missed": 41,
+    "blocked": 21,
+    "shooting_pct": 7.6,
+    "share": 1
+   },
+   "by_zone": {
+    "D": {
+     "attempts": 1,
+     "shots_on_goal": 1,
+     "goals": 0,
+     "missed": 0,
+     "blocked": 0,
+     "shooting_pct": 0,
+     "share": 0.0078
+    },
+    "N": {
+     "attempts": 3,
+     "shots_on_goal": 3,
+     "goals": 0,
+     "missed": 0,
+     "blocked": 0,
+     "shooting_pct": 0,
+     "share": 0.0234
+    },
+    "O": {
+     "attempts": 124,
+     "shots_on_goal": 62,
+     "goals": 5,
+     "missed": 41,
+     "blocked": 21,
+     "shooting_pct": 8.1,
+     "share": 0.9688
+    }
+   },
+   "by_location": {
+    "crease": {
+     "attempts": 20,
+     "shots_on_goal": 12,
+     "goals": 2,
+     "missed": 8,
+     "blocked": 0,
+     "shooting_pct": 16.7,
+     "share": 0.1869
+    },
+    "slot": {
+     "attempts": 31,
+     "shots_on_goal": 19,
+     "goals": 1,
+     "missed": 12,
+     "blocked": 0,
+     "shooting_pct": 5.3,
+     "share": 0.2897
+    },
+    "left_circle": {
+     "attempts": 12,
+     "shots_on_goal": 3,
+     "goals": 0,
+     "missed": 9,
+     "blocked": 0,
+     "shooting_pct": 0,
+     "share": 0.1121
+    },
+    "right_circle": {
+     "attempts": 6,
+     "shots_on_goal": 5,
+     "goals": 0,
+     "missed": 1,
+     "blocked": 0,
+     "shooting_pct": 0,
+     "share": 0.0561
+    },
+    "point": {
+     "attempts": 34,
+     "shots_on_goal": 23,
+     "goals": 2,
+     "missed": 11,
+     "blocked": 0,
+     "shooting_pct": 8.7,
+     "share": 0.3178
+    },
+    "other": {
+     "attempts": 4,
+     "shots_on_goal": 4,
+     "goals": 0,
+     "missed": 0,
+     "blocked": 0,
+     "shooting_pct": 0,
+     "share": 0.0374
+    }
+   },
+   "by_shot_type": {
+    "backhand": {
+     "attempts": 16,
+     "shots_on_goal": 11,
+     "goals": 2,
+     "missed": 5,
+     "blocked": 0,
+     "shooting_pct": 18.2,
+     "share": 0.125
+    },
+    "blocked": {
+     "attempts": 21,
+     "shots_on_goal": 0,
+     "goals": 0,
+     "missed": 0,
+     "blocked": 21,
+     "shooting_pct": null,
+     "share": 0.1641
+    },
+    "deflected": {
+     "attempts": 3,
+     "shots_on_goal": 3,
+     "goals": 0,
+     "missed": 0,
+     "blocked": 0,
+     "shooting_pct": 0,
+     "share": 0.0234
+    },
+    "poke": {
+     "attempts": 1,
+     "shots_on_goal": 0,
+     "goals": 0,
+     "missed": 1,
+     "blocked": 0,
+     "shooting_pct": null,
+     "share": 0.0078
+    },
+    "slap": {
+     "attempts": 6,
+     "shots_on_goal": 5,
+     "goals": 1,
+     "missed": 1,
+     "blocked": 0,
+     "shooting_pct": 20,
+     "share": 0.0469
+    },
+    "snap": {
+     "attempts": 27,
+     "shots_on_goal": 17,
+     "goals": 1,
+     "missed": 10,
+     "blocked": 0,
+     "shooting_pct": 5.9,
+     "share": 0.2109
+    },
+    "tip-in": {
+     "attempts": 5,
+     "shots_on_goal": 4,
+     "goals": 0,
+     "missed": 1,
+     "blocked": 0,
+     "shooting_pct": 0,
+     "share": 0.0391
+    },
+    "wrap-around": {
+     "attempts": 3,
+     "shots_on_goal": 1,
+     "goals": 0,
+     "missed": 2,
+     "blocked": 0,
+     "shooting_pct": 0,
+     "share": 0.0234
+    },
+    "wrist": {
+     "attempts": 46,
+     "shots_on_goal": 25,
+     "goals": 1,
+     "missed": 21,
+     "blocked": 0,
+     "shooting_pct": 4,
+     "share": 0.3594
+    }
+   },
+   "by_strength": {
+    "even": {
+     "attempts": 128,
+     "shots_on_goal": 66,
+     "goals": 5,
+     "missed": 41,
+     "blocked": 21,
+     "shooting_pct": 7.6,
+     "share": 1
+    }
+   },
+   "unlocated": {
+    "blocked_location_not_attributed": 21
+   },
+   "coverage": {
+    "events": 128,
+    "coordinates_present": 128,
+    "orientation_recorded": 128,
+    "orientation_available": 128,
+    "location_classified": 107,
+    "strength_known": 128,
+    "shot_type_known": 107,
+    "blocked_shots": 21,
+    "spatial_eligible_attempts": 107,
+    "location_coverage": 1
+   },
+   "labels": {
+    "unknown_shot_type": "Shots without stored shot_type are bucketed as unknown.",
+    "unknown_strength": "Shots without a mappable situationCode are bucketed as unknown.",
+    "blocked": "blocked-shot events are counted as blocked attempts and are not location-binned.",
+    "empty_net": "empty_net strength is labeled from situationCode when a goalie slot is empty."
+   }
+  },
+  "defending_team_exposure": {
+   "team": "LAK",
+   "eligible_games": 36,
+   "qualifies_for_ranking": true,
+   "ranking_cohort": [
+    "ANA",
+    "BOS",
+    "BUF",
+    "CAR",
+    "CBJ",
+    "CGY",
+    "CHI",
+    "COL",
+    "DAL",
+    "DET",
+    "EDM",
+    "FLA",
+    "LAK",
+    "MIN",
+    "MTL",
+    "NJD",
+    "NSH",
+    "NYI",
+    "NYR",
+    "OTT",
+    "PHI",
+    "PIT",
+    "SEA",
+    "SJS",
+    "STL",
+    "TBL",
+    "TOR",
+    "UTA",
+    "VAN",
+    "VGK",
+    "WPG",
+    "WSH"
+   ],
+   "ranking_cohort_size": 32,
+   "ranking_withheld_reason": null,
+   "coverage": {
+    "events": 1755,
+    "coordinates_present": 1755,
+    "orientation_recorded": 1755,
+    "orientation_available": 1755,
+    "location_classified": 1252,
+    "strength_known": 1755,
+    "shot_type_known": 1251,
+    "blocked_shots": 503,
+    "spatial_eligible_attempts": 1252,
+    "location_coverage": 1
+   },
+   "locations": [
+    {
+     "location": "crease",
+     "attempts_allowed": 152,
+     "goals_allowed": 22,
+     "eligible_games": 36,
+     "attempts_allowed_per_game": 4.222,
+     "goals_allowed_per_game": 0.611,
+     "cohort_average_attempts_allowed_per_game": 4.745,
+     "cohort_average_goals_allowed_per_game": 0.613,
+     "attempts_allowed_rank": 9,
+     "rank_of": 32,
+     "rank_direction": "1_is_fewest_allowed_per_game",
+     "tie_break": "equal_rates_share_rank",
+     "quartile_position": 9,
+     "quartile_tie_break": "team_abbreviation",
+     "sample_eligible": true,
+     "weak": false,
+     "weak_reasons": []
+    },
+    {
+     "location": "slot",
+     "attempts_allowed": 297,
+     "goals_allowed": 20,
+     "eligible_games": 36,
+     "attempts_allowed_per_game": 8.25,
+     "goals_allowed_per_game": 0.556,
+     "cohort_average_attempts_allowed_per_game": 7.698,
+     "cohort_average_goals_allowed_per_game": 0.732,
+     "attempts_allowed_rank": 23,
+     "rank_of": 32,
+     "rank_direction": "1_is_fewest_allowed_per_game",
+     "tie_break": "equal_rates_share_rank",
+     "quartile_position": 23,
+     "quartile_tie_break": "team_abbreviation",
+     "sample_eligible": true,
+     "weak": true,
+     "weak_reasons": [
+      "attempts_allowed_per_game_above_cohort_average"
+     ]
+    },
+    {
+     "location": "left_circle",
+     "attempts_allowed": 105,
+     "goals_allowed": 2,
+     "eligible_games": 36,
+     "attempts_allowed_per_game": 2.917,
+     "goals_allowed_per_game": 0.056,
+     "cohort_average_attempts_allowed_per_game": 2.491,
+     "cohort_average_goals_allowed_per_game": 0.044,
+     "attempts_allowed_rank": 29,
+     "rank_of": 32,
+     "rank_direction": "1_is_fewest_allowed_per_game",
+     "tie_break": "equal_rates_share_rank",
+     "quartile_position": 29,
+     "quartile_tie_break": "team_abbreviation",
+     "sample_eligible": true,
+     "weak": true,
+     "weak_reasons": [
+      "attempts_allowed_per_game_above_cohort_average",
+      "goals_allowed_per_game_above_cohort_average",
+      "bottom_quartile_attempts_allowed_per_game"
+     ]
+    },
+    {
+     "location": "right_circle",
+     "attempts_allowed": 92,
+     "goals_allowed": 1,
+     "eligible_games": 36,
+     "attempts_allowed_per_game": 2.556,
+     "goals_allowed_per_game": 0.028,
+     "cohort_average_attempts_allowed_per_game": 2.301,
+     "cohort_average_goals_allowed_per_game": 0.039,
+     "attempts_allowed_rank": 26,
+     "rank_of": 32,
+     "rank_direction": "1_is_fewest_allowed_per_game",
+     "tie_break": "equal_rates_share_rank",
+     "quartile_position": 26,
+     "quartile_tie_break": "team_abbreviation",
+     "sample_eligible": true,
+     "weak": true,
+     "weak_reasons": [
+      "attempts_allowed_per_game_above_cohort_average",
+      "bottom_quartile_attempts_allowed_per_game"
+     ]
+    },
+    {
+     "location": "point",
+     "attempts_allowed": 567,
+     "goals_allowed": 28,
+     "eligible_games": 36,
+     "attempts_allowed_per_game": 15.75,
+     "goals_allowed_per_game": 0.778,
+     "cohort_average_attempts_allowed_per_game": 15.034,
+     "cohort_average_goals_allowed_per_game": 0.725,
+     "attempts_allowed_rank": 26,
+     "rank_of": 32,
+     "rank_direction": "1_is_fewest_allowed_per_game",
+     "tie_break": "equal_rates_share_rank",
+     "quartile_position": 26,
+     "quartile_tie_break": "team_abbreviation",
+     "sample_eligible": true,
+     "weak": true,
+     "weak_reasons": [
+      "attempts_allowed_per_game_above_cohort_average",
+      "goals_allowed_per_game_above_cohort_average",
+      "bottom_quartile_attempts_allowed_per_game"
+     ]
+    },
+    {
+     "location": "other",
+     "attempts_allowed": 39,
+     "goals_allowed": 0,
+     "eligible_games": 36,
+     "attempts_allowed_per_game": 1.083,
+     "goals_allowed_per_game": 0,
+     "cohort_average_attempts_allowed_per_game": 1.126,
+     "cohort_average_goals_allowed_per_game": 0.002,
+     "attempts_allowed_rank": 15,
+     "rank_of": 32,
+     "rank_direction": "1_is_fewest_allowed_per_game",
+     "tie_break": "equal_rates_share_rank",
+     "quartile_position": 15,
+     "quartile_tie_break": "team_abbreviation",
+     "sample_eligible": true,
+     "weak": false,
+     "weak_reasons": []
+    }
+   ],
+   "weak_locations": [
+    "slot",
+    "left_circle",
+    "right_circle",
+    "point"
+   ],
+   "measure": "located shot attempts and goals allowed per eligible completed game"
+  },
+  "spatial_overlap": {
+   "totals": {
+    "attempts": 83,
+    "shots_on_goal": 50,
+    "goals": 3,
+    "missed": 33,
+    "blocked": 0,
+    "shooting_pct": 6,
+    "share": 1
+   },
+   "by_zone": {
+    "O": {
+     "attempts": 83,
+     "shots_on_goal": 50,
+     "goals": 3,
+     "missed": 33,
+     "blocked": 0,
+     "shooting_pct": 6,
+     "share": 1
+    }
+   },
+   "by_location": {
+    "slot": {
+     "attempts": 31,
+     "shots_on_goal": 19,
+     "goals": 1,
+     "missed": 12,
+     "blocked": 0,
+     "shooting_pct": 5.3,
+     "share": 0.3735
+    },
+    "left_circle": {
+     "attempts": 12,
+     "shots_on_goal": 3,
+     "goals": 0,
+     "missed": 9,
+     "blocked": 0,
+     "shooting_pct": 0,
+     "share": 0.1446
+    },
+    "right_circle": {
+     "attempts": 6,
+     "shots_on_goal": 5,
+     "goals": 0,
+     "missed": 1,
+     "blocked": 0,
+     "shooting_pct": 0,
+     "share": 0.0723
+    },
+    "point": {
+     "attempts": 34,
+     "shots_on_goal": 23,
+     "goals": 2,
+     "missed": 11,
+     "blocked": 0,
+     "shooting_pct": 8.7,
+     "share": 0.4096
+    }
+   },
+   "by_shot_type": {
+    "backhand": {
+     "attempts": 10,
+     "shots_on_goal": 6,
+     "goals": 1,
+     "missed": 4,
+     "blocked": 0,
+     "shooting_pct": 16.7,
+     "share": 0.1205
+    },
+    "deflected": {
+     "attempts": 1,
+     "shots_on_goal": 1,
+     "goals": 0,
+     "missed": 0,
+     "blocked": 0,
+     "shooting_pct": 0,
+     "share": 0.012
+    },
+    "slap": {
+     "attempts": 6,
+     "shots_on_goal": 5,
+     "goals": 1,
+     "missed": 1,
+     "blocked": 0,
+     "shooting_pct": 20,
+     "share": 0.0723
+    },
+    "snap": {
+     "attempts": 24,
+     "shots_on_goal": 16,
+     "goals": 1,
+     "missed": 8,
+     "blocked": 0,
+     "shooting_pct": 6.2,
+     "share": 0.2892
+    },
+    "tip-in": {
+     "attempts": 1,
+     "shots_on_goal": 1,
+     "goals": 0,
+     "missed": 0,
+     "blocked": 0,
+     "shooting_pct": 0,
+     "share": 0.012
+    },
+    "wrist": {
+     "attempts": 41,
+     "shots_on_goal": 21,
+     "goals": 0,
+     "missed": 20,
+     "blocked": 0,
+     "shooting_pct": 0,
+     "share": 0.494
+    }
+   },
+   "by_strength": {
+    "even": {
+     "attempts": 83,
+     "shots_on_goal": 50,
+     "goals": 3,
+     "missed": 33,
+     "blocked": 0,
+     "shooting_pct": 6,
+     "share": 1
+    }
+   },
+   "unlocated": {},
+   "coverage": {
+    "events": 83,
+    "coordinates_present": 83,
+    "orientation_recorded": 83,
+    "orientation_available": 83,
+    "location_classified": 83,
+    "strength_known": 83,
+    "shot_type_known": 83,
+    "blocked_shots": 0,
+    "spatial_eligible_attempts": 83,
+    "location_coverage": 1
+   },
+   "labels": {
+    "unknown_shot_type": "Shots without stored shot_type are bucketed as unknown.",
+    "unknown_strength": "Shots without a mappable situationCode are bucketed as unknown.",
+    "blocked": "blocked-shot events are counted as blocked attempts and are not location-binned.",
+    "empty_net": "empty_net strength is labeled from situationCode when a goalie slot is empty."
+   },
+   "share_of_located_season_attempts": 0.7757,
+   "basis": "player season location distribution intersected with defending-team weak locations",
+   "not_head_to_head": true
+  },
+  "head_to_head": {
+   "totals": {
+    "attempts": 6,
+    "shots_on_goal": 1,
+    "goals": 0,
+    "missed": 4,
+    "blocked": 1,
+    "shooting_pct": 0,
+    "share": 1
+   },
+   "by_zone": {
+    "O": {
+     "attempts": 6,
+     "shots_on_goal": 1,
+     "goals": 0,
+     "missed": 4,
+     "blocked": 1,
+     "shooting_pct": 0,
+     "share": 1
+    }
+   },
+   "by_location": {
+    "crease": {
+     "attempts": 1,
+     "shots_on_goal": 0,
+     "goals": 0,
+     "missed": 1,
+     "blocked": 0,
+     "shooting_pct": null,
+     "share": 0.2
+    },
+    "slot": {
+     "attempts": 2,
+     "shots_on_goal": 1,
+     "goals": 0,
+     "missed": 1,
+     "blocked": 0,
+     "shooting_pct": 0,
+     "share": 0.4
+    },
+    "point": {
+     "attempts": 2,
+     "shots_on_goal": 0,
+     "goals": 0,
+     "missed": 2,
+     "blocked": 0,
+     "shooting_pct": null,
+     "share": 0.4
+    }
+   },
+   "by_shot_type": {
+    "blocked": {
+     "attempts": 1,
+     "shots_on_goal": 0,
+     "goals": 0,
+     "missed": 0,
+     "blocked": 1,
+     "shooting_pct": null,
+     "share": 0.1667
+    },
+    "wrist": {
+     "attempts": 5,
+     "shots_on_goal": 1,
+     "goals": 0,
+     "missed": 4,
+     "blocked": 0,
+     "shooting_pct": 0,
+     "share": 0.8333
+    }
+   },
+   "by_strength": {
+    "even": {
+     "attempts": 6,
+     "shots_on_goal": 1,
+     "goals": 0,
+     "missed": 4,
+     "blocked": 1,
+     "shooting_pct": 0,
+     "share": 1
+    }
+   },
+   "unlocated": {
+    "blocked_location_not_attributed": 1
+   },
+   "coverage": {
+    "events": 6,
+    "coordinates_present": 6,
+    "orientation_recorded": 6,
+    "orientation_available": 6,
+    "location_classified": 5,
+    "strength_known": 6,
+    "shot_type_known": 5,
+    "blocked_shots": 1,
+    "spatial_eligible_attempts": 5,
+    "location_coverage": 1
+   },
+   "labels": {
+    "unknown_shot_type": "Shots without stored shot_type are bucketed as unknown.",
+    "unknown_strength": "Shots without a mappable situationCode are bucketed as unknown.",
+    "blocked": "blocked-shot events are counted as blocked attempts and are not location-binned.",
+    "empty_net": "empty_net strength is labeled from situationCode when a goalie slot is empty."
+   }
+  },
+  "sample": {
+   "player_attempts": 128,
+   "player_attempts_vs_team": 6,
+   "defending_attempts_allowed": 1755,
+   "overlap_attempts": 83,
+   "league_teams_with_allowed_shots": 32,
+   "ranking_cohort_size": 32,
+   "events_missing_strength": 0,
+   "eligible_events": 56082
+  },
+  "coverage": {
+   "events": 56082,
+   "coordinates_present": 56082,
+   "orientation_recorded": 56082,
+   "orientation_available": 56082,
+   "location_classified": 40817,
+   "strength_known": 56082,
+   "shot_type_known": 40808,
+   "blocked_shots": 15265,
+   "spatial_eligible_attempts": 40817,
+   "location_coverage": 1
+  }
+ },
+ "coverage": {
+  "status": "partial",
+  "distinguish": {
+   "verified_zero": false,
+   "unavailable": false,
+   "partial_coverage": true,
+   "insufficient_comparison_cohort": false,
+   "small_sample_descriptive": false,
+   "unqualified_comparative_conclusion": true
+  }
+ },
+ "freshness": {
+  "as_of": "2026-12-27T03:58:02.970751+00:00",
+  "source": "game_events",
+  "stale": null,
+  "known": true,
+  "partial": true,
+  "request_at": null,
+  "computed_at": null,
+  "source_as_of": "2026-12-27T03:58:02.970751+00:00",
+  "cache_hit": null,
+  "sources": [
+   {
+    "table": "game_events",
+    "as_of": "2026-12-27T03:58:02.970751+00:00",
+    "known": true
+   }
+  ]
+ },
+ "computation_version": "dig-computation-v1",
+ "methodology": {
+  "ref": "player-shot-matchup-v2",
+  "sources": [
+   "game_events",
+   "normalized_games"
+  ],
+  "shot_events": [
+   "blocked-shot",
+   "goal",
+   "missed-shot",
+   "shot-on-goal"
+  ],
+  "orientation": "Recorded homeTeamDefendingSide. Raw x/y are preserved. Missing side is orientation_unavailable. X sign is not used as attack direction.",
+  "location_geometry_version": "dig-shot-location-v1",
+  "location_geometry_note": "Mammoth Central bins on attack-normalized feet. Not NHL EDGE geometry.",
+  "location_bins": {
+   "coordinate_frame": "Attack normalized so the shooting team attacks toward +x, using recorded home defending side.",
+   "crease": "x >= 80 and abs(y) <= 8",
+   "slot": "x >= 69 and abs(y) <= 22, excluding crease",
+   "left_circle": "x >= 54 and y > 22",
+   "right_circle": "x >= 54 and y < -22",
+   "point": "25 <= x < 69, excluding circle bins",
+   "other": "remaining oriented coordinates"
+  },
+  "blocked_shots": "Counted in blocked attempts. Coordinates are not attributed as the shot location.",
+  "benchmark": "Attempts and goals allowed per eligible completed game. Ranking requires at least 8 qualifying teams, 5 eligible games, and 80 percent location coverage.",
+  "shooting_pct": "goals / shots_on_goal; omitted when shots_on_goal is 0. Unit is percent.",
+  "cutoff": "Completed regular-season games with America/Denver calendar date on or before the request cutoff. Shootout events and duplicate goal/shot-on-goal pairs are excluded.",
+  "strength": "NHL situationCode mapped to even, power_play, shorthanded, or empty_net. Unknown strength is excluded from strength-filtered samples.",
+  "execution": {
+   "cutoff_date": "2026-12-27",
+   "cutoff_zone": "America/Denver",
+   "rows_read": 69322,
+   "query_ms": 4630.6,
+   "eligible_events": 69322,
+   "excluded_events": 0,
+   "team_eligible_games": {
+    "EDM": 39,
+    "VGK": 39,
+    "FLA": 38,
+    "CGY": 39,
+    "NYR": 38,
+    "STL": 39,
+    "NYI": 38,
+    "NJD": 39,
+    "MIN": 40,
+    "LAK": 36,
+    "CHI": 36,
+    "UTA": 40,
+    "WSH": 35,
+    "WPG": 40,
+    "DAL": 36,
+    "SJS": 41,
+    "NSH": 38,
+    "SEA": 36,
+    "TBL": 38,
+    "VAN": 40,
+    "DET": 38,
+    "BOS": 38,
+    "BUF": 38,
+    "TOR": 40,
+    "OTT": 38,
+    "COL": 36,
+    "CAR": 37,
+    "PIT": 38,
+    "ANA": 39,
+    "MTL": 39,
+    "PHI": 39,
+    "CBJ": 37
+   },
+   "source": "game_events",
+   "elapsed_ms": 23.8
+  },
+  "does_not_establish": [
+   "expected goals",
+   "forecast",
+   "causal effect of a matchup",
+   "NHL EDGE location equivalence"
+  ]
+ },
+ "evidence": [
+  {
+   "source": "game_events",
+   "season": "20262027",
+   "player_id": 8479343
+  },
+  {
+   "source": "normalized_games",
+   "season": "20262027",
+   "team": "LAK"
+  }
+ ],
+ "warnings": [
+  "Counts are stored shot events. They are not expected goals, a forecast, or a causal matchup claim.",
+  "Shooting percentage uses goals divided by shots on goal. Missed and blocked attempts are reported separately.",
+  "Blocked-shot coordinates are counted as blocked attempts and are not placed in shot-location bins.",
+  "A weak location uses attempts or goals allowed per eligible game against a qualifying league cohort.",
+  "Season spatial overlap is separate from shots the player actually took against this opponent."
+ ],
+ "omissions": [
+  "shot_type_missing_on_some_shots"
+ ]
+}

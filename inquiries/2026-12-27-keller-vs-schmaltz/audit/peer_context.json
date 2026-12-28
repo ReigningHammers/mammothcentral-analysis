@@ -1,0 +1,678 @@
+{
+ "Keller": {
+  "5v5": {
+   "goals": 5,
+   "sog": 56,
+   "shooting_pct": 8.9,
+   "missed": 38,
+   "slot_crease_sog": 27,
+   "slot_crease_sog_share": 48.2,
+   "giveaways": 43,
+   "takeaways": 9
+  },
+  "5v4_PP": {
+   "goals": 2,
+   "sog": 16,
+   "shooting_pct": 12.5,
+   "missed": 11,
+   "slot_crease_sog": 4,
+   "slot_crease_sog_share": 25.0,
+   "giveaways": 8,
+   "takeaways": 2
+  },
+  "all_PP": {
+   "goals": 2,
+   "sog": 17,
+   "shooting_pct": 11.8,
+   "missed": 11,
+   "slot_crease_sog": 4,
+   "slot_crease_sog_share": 23.5,
+   "giveaways": 9,
+   "takeaways": 2
+  },
+  "4v4": {
+   "goals": 0,
+   "sog": 4,
+   "shooting_pct": 0.0,
+   "missed": 0,
+   "slot_crease_sog": 1,
+   "slot_crease_sog_share": 25.0,
+   "giveaways": 1,
+   "takeaways": 0
+  },
+  "3v3": {
+   "goals": 0,
+   "sog": 6,
+   "shooting_pct": 0.0,
+   "missed": 3,
+   "slot_crease_sog": 3,
+   "slot_crease_sog_share": 50.0,
+   "giveaways": 0,
+   "takeaways": 0
+  },
+  "EN_for": {
+   "goals": 0,
+   "sog": 4,
+   "shooting_pct": 0.0,
+   "missed": 2,
+   "slot_crease_sog": 2,
+   "slot_crease_sog_share": 50.0,
+   "giveaways": 2,
+   "takeaways": 0
+  },
+  "EN_against": {
+   "goals": 1,
+   "sog": 1,
+   "shooting_pct": 100.0,
+   "missed": 0,
+   "slot_crease_sog": 0,
+   "slot_crease_sog_share": 0.0,
+   "giveaways": 0,
+   "takeaways": 0
+  },
+  "ALL": {
+   "goals": 8,
+   "sog": 88,
+   "shooting_pct": 9.1,
+   "missed": 54,
+   "slot_crease_sog": 37,
+   "slot_crease_sog_share": 42.0,
+   "giveaways": 55,
+   "takeaways": 11
+  }
+ },
+ "Schmaltz": {
+  "5v5": {
+   "goals": 3,
+   "sog": 31,
+   "shooting_pct": 9.7,
+   "missed": 10,
+   "slot_crease_sog": 13,
+   "slot_crease_sog_share": 41.9,
+   "giveaways": 18,
+   "takeaways": 11
+  },
+  "5v4_PP": {
+   "goals": 8,
+   "sog": 24,
+   "shooting_pct": 33.3,
+   "missed": 5,
+   "slot_crease_sog": 19,
+   "slot_crease_sog_share": 79.2,
+   "giveaways": 5,
+   "takeaways": 0
+  },
+  "all_PP": {
+   "goals": 8,
+   "sog": 24,
+   "shooting_pct": 33.3,
+   "missed": 5,
+   "slot_crease_sog": 19,
+   "slot_crease_sog_share": 79.2,
+   "giveaways": 5,
+   "takeaways": 0
+  },
+  "4v5_SH": {
+   "goals": 0,
+   "sog": 2,
+   "shooting_pct": 0.0,
+   "missed": 0,
+   "slot_crease_sog": 2,
+   "slot_crease_sog_share": 100.0,
+   "giveaways": 1,
+   "takeaways": 0
+  },
+  "4v4": {
+   "goals": 0,
+   "sog": 2,
+   "shooting_pct": 0.0,
+   "missed": 0,
+   "slot_crease_sog": 2,
+   "slot_crease_sog_share": 100.0,
+   "giveaways": 0,
+   "takeaways": 0
+  },
+  "EN_for": {
+   "goals": 0,
+   "sog": 1,
+   "shooting_pct": 0.0,
+   "missed": 2,
+   "slot_crease_sog": 1,
+   "slot_crease_sog_share": 100.0,
+   "giveaways": 0,
+   "takeaways": 0
+  },
+  "EN_against": {
+   "goals": 0,
+   "sog": 0,
+   "shooting_pct": null,
+   "missed": 0,
+   "slot_crease_sog": 0,
+   "slot_crease_sog_share": null,
+   "giveaways": 0,
+   "takeaways": 0
+  },
+  "ALL": {
+   "goals": 11,
+   "sog": 60,
+   "shooting_pct": 18.3,
+   "missed": 17,
+   "slot_crease_sog": 37,
+   "slot_crease_sog_share": 61.7,
+   "giveaways": 24,
+   "takeaways": 11
+  }
+ },
+ "Guenther": {
+  "5v5": {
+   "goals": 5,
+   "sog": 49,
+   "shooting_pct": 10.2,
+   "missed": 28,
+   "slot_crease_sog": 19,
+   "slot_crease_sog_share": 38.8,
+   "giveaways": 30,
+   "takeaways": 4
+  },
+  "5v4_PP": {
+   "goals": 5,
+   "sog": 34,
+   "shooting_pct": 14.7,
+   "missed": 31,
+   "slot_crease_sog": 12,
+   "slot_crease_sog_share": 35.3,
+   "giveaways": 3,
+   "takeaways": 0
+  },
+  "all_PP": {
+   "goals": 5,
+   "sog": 34,
+   "shooting_pct": 14.7,
+   "missed": 31,
+   "slot_crease_sog": 12,
+   "slot_crease_sog_share": 35.3,
+   "giveaways": 3,
+   "takeaways": 0
+  },
+  "4v4": {
+   "goals": 0,
+   "sog": 2,
+   "shooting_pct": 0.0,
+   "missed": 0,
+   "slot_crease_sog": 1,
+   "slot_crease_sog_share": 50.0,
+   "giveaways": 0,
+   "takeaways": 0
+  },
+  "3v3": {
+   "goals": 1,
+   "sog": 2,
+   "shooting_pct": 50.0,
+   "missed": 1,
+   "slot_crease_sog": 1,
+   "slot_crease_sog_share": 50.0,
+   "giveaways": 0,
+   "takeaways": 0
+  },
+  "EN_for": {
+   "goals": 0,
+   "sog": 2,
+   "shooting_pct": 0.0,
+   "missed": 2,
+   "slot_crease_sog": 2,
+   "slot_crease_sog_share": 100.0,
+   "giveaways": 2,
+   "takeaways": 0
+  },
+  "EN_against": {
+   "goals": 0,
+   "sog": 0,
+   "shooting_pct": null,
+   "missed": 0,
+   "slot_crease_sog": 0,
+   "slot_crease_sog_share": null,
+   "giveaways": 0,
+   "takeaways": 0
+  },
+  "ALL": {
+   "goals": 11,
+   "sog": 89,
+   "shooting_pct": 12.4,
+   "missed": 62,
+   "slot_crease_sog": 35,
+   "slot_crease_sog_share": 39.3,
+   "giveaways": 35,
+   "takeaways": 4
+  }
+ },
+ "Cooley": {
+  "5v5": {
+   "goals": 8,
+   "sog": 42,
+   "shooting_pct": 19.0,
+   "missed": 30,
+   "slot_crease_sog": 22,
+   "slot_crease_sog_share": 52.4,
+   "giveaways": 36,
+   "takeaways": 10
+  },
+  "5v4_PP": {
+   "goals": 5,
+   "sog": 13,
+   "shooting_pct": 38.5,
+   "missed": 10,
+   "slot_crease_sog": 11,
+   "slot_crease_sog_share": 84.6,
+   "giveaways": 9,
+   "takeaways": 0
+  },
+  "all_PP": {
+   "goals": 5,
+   "sog": 14,
+   "shooting_pct": 35.7,
+   "missed": 10,
+   "slot_crease_sog": 12,
+   "slot_crease_sog_share": 85.7,
+   "giveaways": 9,
+   "takeaways": 1
+  },
+  "4v5_SH": {
+   "goals": 0,
+   "sog": 1,
+   "shooting_pct": 0.0,
+   "missed": 0,
+   "slot_crease_sog": 0,
+   "slot_crease_sog_share": 0.0,
+   "giveaways": 1,
+   "takeaways": 1
+  },
+  "4v4": {
+   "goals": 0,
+   "sog": 1,
+   "shooting_pct": 0.0,
+   "missed": 2,
+   "slot_crease_sog": 1,
+   "slot_crease_sog_share": 100.0,
+   "giveaways": 1,
+   "takeaways": 0
+  },
+  "3v3": {
+   "goals": 0,
+   "sog": 1,
+   "shooting_pct": 0.0,
+   "missed": 2,
+   "slot_crease_sog": 1,
+   "slot_crease_sog_share": 100.0,
+   "giveaways": 0,
+   "takeaways": 1
+  },
+  "EN_for": {
+   "goals": 3,
+   "sog": 5,
+   "shooting_pct": 60.0,
+   "missed": 3,
+   "slot_crease_sog": 4,
+   "slot_crease_sog_share": 80.0,
+   "giveaways": 1,
+   "takeaways": 0
+  },
+  "EN_against": {
+   "goals": 2,
+   "sog": 2,
+   "shooting_pct": 100.0,
+   "missed": 0,
+   "slot_crease_sog": 0,
+   "slot_crease_sog_share": 0.0,
+   "giveaways": 0,
+   "takeaways": 0
+  },
+  "ALL": {
+   "goals": 18,
+   "sog": 66,
+   "shooting_pct": 27.3,
+   "missed": 47,
+   "slot_crease_sog": 40,
+   "slot_crease_sog_share": 60.6,
+   "giveaways": 48,
+   "takeaways": 13
+  }
+ },
+ "Crouse": {
+  "5v5": {
+   "goals": 6,
+   "sog": 59,
+   "shooting_pct": 10.2,
+   "missed": 36,
+   "slot_crease_sog": 38,
+   "slot_crease_sog_share": 64.4,
+   "giveaways": 14,
+   "takeaways": 4
+  },
+  "5v4_PP": {
+   "goals": 0,
+   "sog": 3,
+   "shooting_pct": 0.0,
+   "missed": 2,
+   "slot_crease_sog": 2,
+   "slot_crease_sog_share": 66.7,
+   "giveaways": 0,
+   "takeaways": 0
+  },
+  "all_PP": {
+   "goals": 0,
+   "sog": 3,
+   "shooting_pct": 0.0,
+   "missed": 2,
+   "slot_crease_sog": 2,
+   "slot_crease_sog_share": 66.7,
+   "giveaways": 0,
+   "takeaways": 0
+  },
+  "4v5_SH": {
+   "goals": 1,
+   "sog": 6,
+   "shooting_pct": 16.7,
+   "missed": 1,
+   "slot_crease_sog": 1,
+   "slot_crease_sog_share": 16.7,
+   "giveaways": 0,
+   "takeaways": 1
+  },
+  "4v4": {
+   "goals": 0,
+   "sog": 0,
+   "shooting_pct": null,
+   "missed": 0,
+   "slot_crease_sog": 0,
+   "slot_crease_sog_share": null,
+   "giveaways": 0,
+   "takeaways": 0
+  },
+  "3v3": {
+   "goals": 0,
+   "sog": 1,
+   "shooting_pct": 0.0,
+   "missed": 0,
+   "slot_crease_sog": 1,
+   "slot_crease_sog_share": 100.0,
+   "giveaways": 0,
+   "takeaways": 0
+  },
+  "EN_for": {
+   "goals": 0,
+   "sog": 3,
+   "shooting_pct": 0.0,
+   "missed": 1,
+   "slot_crease_sog": 2,
+   "slot_crease_sog_share": 66.7,
+   "giveaways": 0,
+   "takeaways": 0
+  },
+  "EN_against": {
+   "goals": 0,
+   "sog": 0,
+   "shooting_pct": null,
+   "missed": 0,
+   "slot_crease_sog": 0,
+   "slot_crease_sog_share": null,
+   "giveaways": 1,
+   "takeaways": 0
+  },
+  "ALL": {
+   "goals": 7,
+   "sog": 72,
+   "shooting_pct": 9.7,
+   "missed": 40,
+   "slot_crease_sog": 44,
+   "slot_crease_sog_share": 61.1,
+   "giveaways": 15,
+   "takeaways": 5
+  }
+ },
+ "Lee": {
+  "5v5": {
+   "goals": 7,
+   "sog": 64,
+   "shooting_pct": 10.9,
+   "missed": 52,
+   "slot_crease_sog": 41,
+   "slot_crease_sog_share": 64.1,
+   "giveaways": 24,
+   "takeaways": 2
+  },
+  "5v4_PP": {
+   "goals": 0,
+   "sog": 7,
+   "shooting_pct": 0.0,
+   "missed": 8,
+   "slot_crease_sog": 7,
+   "slot_crease_sog_share": 100.0,
+   "giveaways": 1,
+   "takeaways": 0
+  },
+  "all_PP": {
+   "goals": 0,
+   "sog": 8,
+   "shooting_pct": 0.0,
+   "missed": 8,
+   "slot_crease_sog": 8,
+   "slot_crease_sog_share": 100.0,
+   "giveaways": 1,
+   "takeaways": 0
+  },
+  "4v4": {
+   "goals": 0,
+   "sog": 0,
+   "shooting_pct": null,
+   "missed": 1,
+   "slot_crease_sog": 0,
+   "slot_crease_sog_share": null,
+   "giveaways": 0,
+   "takeaways": 0
+  },
+  "EN_for": {
+   "goals": 0,
+   "sog": 4,
+   "shooting_pct": 0.0,
+   "missed": 2,
+   "slot_crease_sog": 2,
+   "slot_crease_sog_share": 50.0,
+   "giveaways": 1,
+   "takeaways": 0
+  },
+  "EN_against": {
+   "goals": 0,
+   "sog": 0,
+   "shooting_pct": null,
+   "missed": 1,
+   "slot_crease_sog": 0,
+   "slot_crease_sog_share": null,
+   "giveaways": 0,
+   "takeaways": 0
+  },
+  "ALL": {
+   "goals": 7,
+   "sog": 76,
+   "shooting_pct": 9.2,
+   "missed": 64,
+   "slot_crease_sog": 51,
+   "slot_crease_sog_share": 67.1,
+   "giveaways": 26,
+   "takeaways": 2
+  }
+ },
+ "Trocheck": {
+  "5v5": {
+   "goals": 3,
+   "sog": 51,
+   "shooting_pct": 5.9,
+   "missed": 36,
+   "slot_crease_sog": 26,
+   "slot_crease_sog_share": 51.0,
+   "giveaways": 36,
+   "takeaways": 8
+  },
+  "5v4_PP": {
+   "goals": 3,
+   "sog": 12,
+   "shooting_pct": 25.0,
+   "missed": 5,
+   "slot_crease_sog": 9,
+   "slot_crease_sog_share": 75.0,
+   "giveaways": 4,
+   "takeaways": 2
+  },
+  "all_PP": {
+   "goals": 3,
+   "sog": 13,
+   "shooting_pct": 23.1,
+   "missed": 5,
+   "slot_crease_sog": 9,
+   "slot_crease_sog_share": 69.2,
+   "giveaways": 4,
+   "takeaways": 2
+  },
+  "4v5_SH": {
+   "goals": 2,
+   "sog": 5,
+   "shooting_pct": 40.0,
+   "missed": 2,
+   "slot_crease_sog": 1,
+   "slot_crease_sog_share": 20.0,
+   "giveaways": 3,
+   "takeaways": 5
+  },
+  "4v4": {
+   "goals": 0,
+   "sog": 2,
+   "shooting_pct": 0.0,
+   "missed": 5,
+   "slot_crease_sog": 1,
+   "slot_crease_sog_share": 50.0,
+   "giveaways": 0,
+   "takeaways": 0
+  },
+  "3v3": {
+   "goals": 1,
+   "sog": 2,
+   "shooting_pct": 50.0,
+   "missed": 3,
+   "slot_crease_sog": 1,
+   "slot_crease_sog_share": 50.0,
+   "giveaways": 0,
+   "takeaways": 0
+  },
+  "EN_for": {
+   "goals": 1,
+   "sog": 4,
+   "shooting_pct": 25.0,
+   "missed": 1,
+   "slot_crease_sog": 3,
+   "slot_crease_sog_share": 75.0,
+   "giveaways": 0,
+   "takeaways": 0
+  },
+  "EN_against": {
+   "goals": 0,
+   "sog": 0,
+   "shooting_pct": null,
+   "missed": 0,
+   "slot_crease_sog": 0,
+   "slot_crease_sog_share": null,
+   "giveaways": 0,
+   "takeaways": 0
+  },
+  "ALL": {
+   "goals": 10,
+   "sog": 77,
+   "shooting_pct": 13.0,
+   "missed": 52,
+   "slot_crease_sog": 41,
+   "slot_crease_sog_share": 53.2,
+   "giveaways": 43,
+   "takeaways": 15
+  }
+ },
+ "Hayton": {
+  "5v5": {
+   "goals": 3,
+   "sog": 62,
+   "shooting_pct": 4.8,
+   "missed": 34,
+   "slot_crease_sog": 21,
+   "slot_crease_sog_share": 33.9,
+   "giveaways": 27,
+   "takeaways": 5
+  },
+  "5v4_PP": {
+   "goals": 2,
+   "sog": 9,
+   "shooting_pct": 22.2,
+   "missed": 5,
+   "slot_crease_sog": 5,
+   "slot_crease_sog_share": 55.6,
+   "giveaways": 1,
+   "takeaways": 0
+  },
+  "all_PP": {
+   "goals": 2,
+   "sog": 9,
+   "shooting_pct": 22.2,
+   "missed": 5,
+   "slot_crease_sog": 5,
+   "slot_crease_sog_share": 55.6,
+   "giveaways": 1,
+   "takeaways": 0
+  },
+  "4v5_SH": {
+   "goals": 0,
+   "sog": 2,
+   "shooting_pct": 0.0,
+   "missed": 0,
+   "slot_crease_sog": 0,
+   "slot_crease_sog_share": 0.0,
+   "giveaways": 0,
+   "takeaways": 0
+  },
+  "4v4": {
+   "goals": 0,
+   "sog": 0,
+   "shooting_pct": null,
+   "missed": 0,
+   "slot_crease_sog": 0,
+   "slot_crease_sog_share": null,
+   "giveaways": 1,
+   "takeaways": 1
+  },
+  "3v3": {
+   "goals": 0,
+   "sog": 1,
+   "shooting_pct": 0.0,
+   "missed": 0,
+   "slot_crease_sog": 0,
+   "slot_crease_sog_share": 0.0,
+   "giveaways": 0,
+   "takeaways": 0
+  },
+  "EN_for": {
+   "goals": 0,
+   "sog": 2,
+   "shooting_pct": 0.0,
+   "missed": 0,
+   "slot_crease_sog": 1,
+   "slot_crease_sog_share": 50.0,
+   "giveaways": 0,
+   "takeaways": 0
+  },
+  "ALL": {
+   "goals": 5,
+   "sog": 76,
+   "shooting_pct": 6.6,
+   "missed": 39,
+   "slot_crease_sog": 27,
+   "slot_crease_sog_share": 35.5,
+   "giveaways": 29,
+   "takeaways": 6
+  }
+ }
+}
