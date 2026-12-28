@@ -1,0 +1,2545 @@
+{
+ "profile_20252026": {
+  "contract_version": "dig.v1",
+  "capability_id": "dig.player.profile",
+  "request_id": "mcp-b03d2d87a2de43ac8344280ed8743a13",
+  "entities": [
+   {
+    "canonical_id": "player:8476945",
+    "kind": "player",
+    "ref": "8476945",
+    "display": "Connor Hellebuyck",
+    "position": "G",
+    "position_group": "goalie",
+    "current_team": "NJD",
+    "historical_teams": [],
+    "operations": [
+     "profile"
+    ],
+    "coverage": {
+     "identity": "complete",
+     "statistics": "available"
+    },
+    "source": "seed+db"
+   }
+  ],
+  "arguments": {
+   "player_id": 8476945,
+   "season": "20252026",
+   "position": "G"
+  },
+  "result": {
+   "identity": {
+    "canonical_id": "player:8476945",
+    "kind": "player",
+    "ref": "8476945",
+    "display": "Connor Hellebuyck",
+    "position": "G",
+    "position_group": "goalie",
+    "current_team": "NJD",
+    "historical_teams": [],
+    "operations": [
+     "profile"
+    ],
+    "coverage": {
+     "identity": "complete",
+     "statistics": "available"
+    },
+    "source": "seed+db"
+   },
+   "statistics": {
+    "player_id": 8476945,
+    "team_id": 52,
+    "team_abbrev": null,
+    "season": "20252026",
+    "games_played": 57,
+    "goals": null,
+    "assists": null,
+    "points": null,
+    "shots": null,
+    "toi_seconds": null,
+    "player_name": "Connor Hellebuyck",
+    "position_code": "G",
+    "game_type": "regular",
+    "save_percentage": null,
+    "saves": null,
+    "shots_against": null,
+    "goals_against": null,
+    "starts": null,
+    "shooting_pct": null,
+    "updated_at": "2026-12-22T02:19:47.626584+00:00",
+    "source_table": "player_stats",
+    "population": "goalie_season",
+    "goalie_population": "goalie_only_sv",
+    "metric_units": {
+     "save_percentage": "ratio_0_1",
+     "shooting_pct": "percent_0_100",
+     "toi_seconds": "seconds"
+    }
+   },
+   "position": "G"
+  },
+  "coverage": {
+   "metrics": {
+    "goals": {
+     "status": "not_applicable"
+    },
+    "assists": {
+     "status": "not_applicable"
+    },
+    "points": {
+     "status": "not_applicable"
+    },
+    "shots": {
+     "status": "not_applicable"
+    },
+    "saves": {
+     "status": "unavailable"
+    },
+    "shots_against": {
+     "status": "unavailable"
+    },
+    "goals_against": {
+     "status": "unavailable"
+    },
+    "save_percentage": {
+     "status": "unavailable"
+    }
+   },
+   "status": "partial",
+   "distinguish": {
+    "verified_zero": false,
+    "unavailable": false,
+    "partial_coverage": true,
+    "insufficient_comparison_cohort": false,
+    "small_sample_descriptive": false,
+    "unqualified_comparative_conclusion": false
+   }
+  },
+  "freshness": {
+   "as_of": "2026-12-22T02:19:47.626584+00:00",
+   "source": "player_stats",
+   "stale": null,
+   "known": true,
+   "partial": false,
+   "request_at": "2026-12-27T19:25:09.623811+00:00",
+   "computed_at": "2026-12-27T19:25:09.623811+00:00",
+   "source_as_of": "2026-12-22T02:19:47.626584+00:00",
+   "cache_hit": false,
+   "sources": [
+    {
+     "table": "player_stats",
+     "as_of": "2026-12-22T02:19:47.626584+00:00",
+     "known": true
+    }
+   ]
+  },
+  "computation_version": "dig-computation-v1",
+  "methodology": {
+   "ref": "player-season-v1",
+   "sources": [
+    "player_stats",
+    "player_stat_summaries"
+   ]
+  },
+  "evidence": [
+   {
+    "source": "player_season",
+    "player_id": 8476945,
+    "season": "20252026"
+   }
+  ],
+  "warnings": [
+   "Save percentage was not in the returned season row."
+  ],
+  "omissions": [
+   "save_percentage_not_in_row"
+  ]
+ },
+ "goalie_20252026": {
+  "contract_version": "dig.v1",
+  "capability_id": "dig.goalie.intelligence",
+  "request_id": "mcp-a877c9d135b84cc6a20106a8fc3217a2",
+  "entities": [
+   {
+    "canonical_id": "player:8476945",
+    "kind": "player",
+    "ref": "8476945",
+    "display": "Connor Hellebuyck",
+    "position": "G",
+    "position_group": "goalie",
+    "current_team": "NJD",
+    "historical_teams": [],
+    "operations": [
+     "profile"
+    ],
+    "coverage": {
+     "identity": "complete",
+     "statistics": "available"
+    },
+    "source": "seed+db",
+    "affiliation_note": "current_team is catalog present affiliation; historical_teams are prior clubs. Game/event goalie_id affiliation stays on the ledger and is not rewritten."
+   }
+  ],
+  "arguments": {
+   "goalie_id": 8476945,
+   "season": "20252026",
+   "strength": null
+  },
+  "result": {
+   "goalie_faced": {
+    "attempts": 2364,
+    "shots_for_faced": 2364,
+    "shots_on_goal": 1547,
+    "goals_against": 162,
+    "saves": 1385,
+    "missed": 817,
+    "blocked": 0,
+    "save_percentage": 0.8953,
+    "observed_or_derived": "observed"
+   },
+   "by_strength": {
+    "even": {
+     "attempts": 1940,
+     "shots_for_faced": 1940,
+     "shots_on_goal": 1277,
+     "goals_against": 121,
+     "saves": 1156,
+     "missed": 663,
+     "blocked": 0,
+     "save_percentage": 0.9052,
+     "observed_or_derived": "observed"
+    },
+    "extra_attacker": {
+     "attempts": 55,
+     "shots_for_faced": 55,
+     "shots_on_goal": 33,
+     "goals_against": 9,
+     "saves": 24,
+     "missed": 22,
+     "blocked": 0,
+     "save_percentage": 0.7273,
+     "observed_or_derived": "observed"
+    },
+    "penalty_shot": {
+     "attempts": 1,
+     "shots_for_faced": 1,
+     "shots_on_goal": 1,
+     "goals_against": 1,
+     "saves": 0,
+     "missed": 0,
+     "blocked": 0,
+     "save_percentage": 0,
+     "observed_or_derived": "observed"
+    },
+    "power_play": {
+     "attempts": 327,
+     "shots_for_faced": 327,
+     "shots_on_goal": 202,
+     "goals_against": 29,
+     "saves": 173,
+     "missed": 125,
+     "blocked": 0,
+     "save_percentage": 0.8564,
+     "observed_or_derived": "observed"
+    },
+    "shorthanded": {
+     "attempts": 41,
+     "shots_for_faced": 41,
+     "shots_on_goal": 34,
+     "goals_against": 2,
+     "saves": 32,
+     "missed": 7,
+     "blocked": 0,
+     "save_percentage": 0.9412,
+     "observed_or_derived": "observed"
+    }
+   },
+   "by_shot_type": {
+    "backhand": {
+     "attempts": 165,
+     "shots_for_faced": 165,
+     "shots_on_goal": 117,
+     "goals_against": 11,
+     "saves": 106,
+     "missed": 48,
+     "blocked": 0,
+     "save_percentage": 0.906,
+     "observed_or_derived": "observed"
+    },
+    "bat": {
+     "attempts": 24,
+     "shots_for_faced": 24,
+     "shots_on_goal": 11,
+     "goals_against": 2,
+     "saves": 9,
+     "missed": 13,
+     "blocked": 0,
+     "save_percentage": 0.8182,
+     "observed_or_derived": "observed"
+    },
+    "between-legs": {
+     "attempts": 3,
+     "shots_for_faced": 3,
+     "shots_on_goal": 3,
+     "goals_against": 1,
+     "saves": 2,
+     "missed": 0,
+     "blocked": 0,
+     "save_percentage": 0.6667,
+     "observed_or_derived": "observed"
+    },
+    "deflected": {
+     "attempts": 48,
+     "shots_for_faced": 48,
+     "shots_on_goal": 39,
+     "goals_against": 3,
+     "saves": 36,
+     "missed": 9,
+     "blocked": 0,
+     "save_percentage": 0.9231,
+     "observed_or_derived": "observed"
+    },
+    "poke": {
+     "attempts": 7,
+     "shots_for_faced": 7,
+     "shots_on_goal": 7,
+     "goals_against": 0,
+     "saves": 7,
+     "missed": 0,
+     "blocked": 0,
+     "save_percentage": 1,
+     "observed_or_derived": "observed"
+    },
+    "slap": {
+     "attempts": 330,
+     "shots_for_faced": 330,
+     "shots_on_goal": 198,
+     "goals_against": 20,
+     "saves": 178,
+     "missed": 132,
+     "blocked": 0,
+     "save_percentage": 0.899,
+     "observed_or_derived": "observed"
+    },
+    "snap": {
+     "attempts": 369,
+     "shots_for_faced": 369,
+     "shots_on_goal": 251,
+     "goals_against": 38,
+     "saves": 213,
+     "missed": 118,
+     "blocked": 0,
+     "save_percentage": 0.8486,
+     "observed_or_derived": "observed"
+    },
+    "tip-in": {
+     "attempts": 243,
+     "shots_for_faced": 243,
+     "shots_on_goal": 119,
+     "goals_against": 21,
+     "saves": 98,
+     "missed": 124,
+     "blocked": 0,
+     "save_percentage": 0.8235,
+     "observed_or_derived": "observed"
+    },
+    "wrap-around": {
+     "attempts": 9,
+     "shots_for_faced": 9,
+     "shots_on_goal": 5,
+     "goals_against": 0,
+     "saves": 5,
+     "missed": 4,
+     "blocked": 0,
+     "save_percentage": 1,
+     "observed_or_derived": "observed"
+    },
+    "wrist": {
+     "attempts": 1166,
+     "shots_for_faced": 1166,
+     "shots_on_goal": 797,
+     "goals_against": 66,
+     "saves": 731,
+     "missed": 369,
+     "blocked": 0,
+     "save_percentage": 0.9172,
+     "observed_or_derived": "observed"
+    }
+   },
+   "by_location": {
+    "crease": {
+     "attempts": 398,
+     "shots_for_faced": 398,
+     "shots_on_goal": 268,
+     "goals_against": 50,
+     "saves": 218,
+     "missed": 130,
+     "blocked": 0,
+     "save_percentage": 0.8134,
+     "observed_or_derived": "observed"
+    },
+    "slot": {
+     "attempts": 547,
+     "shots_for_faced": 547,
+     "shots_on_goal": 339,
+     "goals_against": 54,
+     "saves": 285,
+     "missed": 208,
+     "blocked": 0,
+     "save_percentage": 0.8407,
+     "observed_or_derived": "observed"
+    },
+    "left_circle": {
+     "attempts": 171,
+     "shots_for_faced": 171,
+     "shots_on_goal": 118,
+     "goals_against": 3,
+     "saves": 115,
+     "missed": 53,
+     "blocked": 0,
+     "save_percentage": 0.9746,
+     "observed_or_derived": "observed"
+    },
+    "right_circle": {
+     "attempts": 143,
+     "shots_for_faced": 143,
+     "shots_on_goal": 90,
+     "goals_against": 4,
+     "saves": 86,
+     "missed": 53,
+     "blocked": 0,
+     "save_percentage": 0.9556,
+     "observed_or_derived": "observed"
+    },
+    "point": {
+     "attempts": 1038,
+     "shots_for_faced": 1038,
+     "shots_on_goal": 670,
+     "goals_against": 51,
+     "saves": 619,
+     "missed": 368,
+     "blocked": 0,
+     "save_percentage": 0.9239,
+     "observed_or_derived": "observed"
+    },
+    "other": {
+     "attempts": 67,
+     "shots_for_faced": 67,
+     "shots_on_goal": 62,
+     "goals_against": 0,
+     "saves": 62,
+     "missed": 5,
+     "blocked": 0,
+     "save_percentage": 1,
+     "observed_or_derived": "observed"
+    }
+   },
+   "historical_shooter_matchups": [
+    {
+     "player_id": 8478397,
+     "attempts": 22,
+     "shots_for_faced": 22,
+     "shots_on_goal": 18,
+     "goals_against": 3,
+     "saves": 15,
+     "missed": 4,
+     "blocked": 0,
+     "save_percentage": 0.8333,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8480027,
+     "attempts": 19,
+     "shots_for_faced": 19,
+     "shots_on_goal": 14,
+     "goals_against": 2,
+     "saves": 12,
+     "missed": 5,
+     "blocked": 0,
+     "save_percentage": 0.8571,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8477492,
+     "attempts": 18,
+     "shots_for_faced": 18,
+     "shots_on_goal": 13,
+     "goals_against": 2,
+     "saves": 11,
+     "missed": 5,
+     "blocked": 0,
+     "save_percentage": 0.8462,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8475754,
+     "attempts": 17,
+     "shots_for_faced": 17,
+     "shots_on_goal": 13,
+     "goals_against": 1,
+     "saves": 12,
+     "missed": 4,
+     "blocked": 0,
+     "save_percentage": 0.9231,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8475172,
+     "attempts": 18,
+     "shots_for_faced": 18,
+     "shots_on_goal": 13,
+     "goals_against": 0,
+     "saves": 13,
+     "missed": 5,
+     "blocked": 0,
+     "save_percentage": 1,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8477501,
+     "attempts": 17,
+     "shots_for_faced": 17,
+     "shots_on_goal": 13,
+     "goals_against": 0,
+     "saves": 13,
+     "missed": 4,
+     "blocked": 0,
+     "save_percentage": 1,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8481557,
+     "attempts": 17,
+     "shots_for_faced": 17,
+     "shots_on_goal": 12,
+     "goals_against": 2,
+     "saves": 10,
+     "missed": 5,
+     "blocked": 0,
+     "save_percentage": 0.8333,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8476881,
+     "attempts": 15,
+     "shots_for_faced": 15,
+     "shots_on_goal": 12,
+     "goals_against": 1,
+     "saves": 11,
+     "missed": 3,
+     "blocked": 0,
+     "save_percentage": 0.9167,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8478403,
+     "attempts": 18,
+     "shots_for_faced": 18,
+     "shots_on_goal": 11,
+     "goals_against": 1,
+     "saves": 10,
+     "missed": 7,
+     "blocked": 0,
+     "save_percentage": 0.9091,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8481559,
+     "attempts": 14,
+     "shots_for_faced": 14,
+     "shots_on_goal": 10,
+     "goals_against": 0,
+     "saves": 10,
+     "missed": 4,
+     "blocked": 0,
+     "save_percentage": 1,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8483493,
+     "attempts": 17,
+     "shots_for_faced": 17,
+     "shots_on_goal": 10,
+     "goals_against": 0,
+     "saves": 10,
+     "missed": 7,
+     "blocked": 0,
+     "save_percentage": 1,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8475191,
+     "attempts": 11,
+     "shots_for_faced": 11,
+     "shots_on_goal": 9,
+     "goals_against": 2,
+     "saves": 7,
+     "missed": 2,
+     "blocked": 0,
+     "save_percentage": 0.7778,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8477960,
+     "attempts": 13,
+     "shots_for_faced": 13,
+     "shots_on_goal": 9,
+     "goals_against": 2,
+     "saves": 7,
+     "missed": 4,
+     "blocked": 0,
+     "save_percentage": 0.7778,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8480039,
+     "attempts": 16,
+     "shots_for_faced": 16,
+     "shots_on_goal": 9,
+     "goals_against": 2,
+     "saves": 7,
+     "missed": 7,
+     "blocked": 0,
+     "save_percentage": 0.7778,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8482122,
+     "attempts": 11,
+     "shots_for_faced": 11,
+     "shots_on_goal": 9,
+     "goals_against": 1,
+     "saves": 8,
+     "missed": 2,
+     "blocked": 0,
+     "save_percentage": 0.8889,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8474716,
+     "attempts": 11,
+     "shots_for_faced": 11,
+     "shots_on_goal": 9,
+     "goals_against": 0,
+     "saves": 9,
+     "missed": 2,
+     "blocked": 0,
+     "save_percentage": 1,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8481605,
+     "attempts": 10,
+     "shots_for_faced": 10,
+     "shots_on_goal": 9,
+     "goals_against": 0,
+     "saves": 9,
+     "missed": 1,
+     "blocked": 0,
+     "save_percentage": 1,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8482116,
+     "attempts": 10,
+     "shots_for_faced": 10,
+     "shots_on_goal": 9,
+     "goals_against": 0,
+     "saves": 9,
+     "missed": 1,
+     "blocked": 0,
+     "save_percentage": 1,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8484227,
+     "attempts": 11,
+     "shots_for_faced": 11,
+     "shots_on_goal": 8,
+     "goals_against": 2,
+     "saves": 6,
+     "missed": 3,
+     "blocked": 0,
+     "save_percentage": 0.75,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8470613,
+     "attempts": 8,
+     "shots_for_faced": 8,
+     "shots_on_goal": 8,
+     "goals_against": 1,
+     "saves": 7,
+     "missed": 0,
+     "blocked": 0,
+     "save_percentage": 0.875,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8476887,
+     "attempts": 11,
+     "shots_for_faced": 11,
+     "shots_on_goal": 8,
+     "goals_against": 1,
+     "saves": 7,
+     "missed": 3,
+     "blocked": 0,
+     "save_percentage": 0.875,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8480801,
+     "attempts": 11,
+     "shots_for_faced": 11,
+     "shots_on_goal": 8,
+     "goals_against": 1,
+     "saves": 7,
+     "missed": 3,
+     "blocked": 0,
+     "save_percentage": 0.875,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8480803,
+     "attempts": 10,
+     "shots_for_faced": 10,
+     "shots_on_goal": 8,
+     "goals_against": 1,
+     "saves": 7,
+     "missed": 2,
+     "blocked": 0,
+     "save_percentage": 0.875,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8475169,
+     "attempts": 10,
+     "shots_for_faced": 10,
+     "shots_on_goal": 8,
+     "goals_against": 0,
+     "saves": 8,
+     "missed": 2,
+     "blocked": 0,
+     "save_percentage": 1,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8475765,
+     "attempts": 10,
+     "shots_for_faced": 10,
+     "shots_on_goal": 8,
+     "goals_against": 0,
+     "saves": 8,
+     "missed": 2,
+     "blocked": 0,
+     "save_percentage": 1,
+     "observed_or_derived": "observed"
+    }
+   ],
+   "sample": {
+    "goalie_attempts_faced": 2364,
+    "goalie_eligible_games": 57,
+    "events_missing_goalie_id": 41858,
+    "events_unknown_strength": 0,
+    "events_unknown_shot_type": 0,
+    "blocked_shots": 0,
+    "empty_net_events": 0,
+    "shootout_events_excluded": 0,
+    "mid_game_substitution_games": 1,
+    "mid_game_substitution_game_ids": [
+     2025021272
+    ]
+   },
+   "coverage": {
+    "events_faced": 2364,
+    "sog_plus_goal_attribution_share_in_sample": 0.993,
+    "sog_plus_goal_total_in_sample": 73062,
+    "sog_plus_goal_with_goalie_id": 72554,
+    "events_missing_goalie_id": 41858,
+    "strength_known_share": 1,
+    "shot_type_known_share": 1,
+    "location_classified": 2364,
+    "orientation_available": 2364,
+    "location_unknown_or_blocked": 0,
+    "verified_platform_attribution_context": {
+     "population": "regular_season_sog_plus_goal",
+     "events_with_goalie_id": 30045,
+     "events_total": 30238,
+     "coverage_share": 0.9936,
+     "note": "Platform cohort context for qualification. Live responses report their own sample coverage."
+    }
+   },
+   "labels": {
+    "empty_net": "situationCode with an empty goalie slot; counted and labeled, not treated as a normal save chance.",
+    "missing_goalie_attribution": "SOG/goal events without goalie_id are counted in coverage only; never imputed.",
+    "mid_game_substitutions": "Games where the same defending team used more than one distinct goalie_id.",
+    "shootouts": "period_type=SO events are excluded from regular samples.",
+    "blocked": "blocked-shot attempts are not location-binned as shot locations.",
+    "unknown": "Missing strength/shot_type/location are labeled unknown, never zero-filled as known."
+   },
+   "distinction": {
+    "team_defensive_exposure": "Use dig.player.shot_matchup for defending-team spatial exposure.",
+    "individual_goalie": "This surface counts only events with game_events.goalie_id matching the selected goalie."
+   }
+  },
+  "coverage": {
+   "status": "partial",
+   "events_faced": 2364,
+   "sog_plus_goal_attribution_share_in_sample": 0.993,
+   "sog_plus_goal_total_in_sample": 73062,
+   "sog_plus_goal_with_goalie_id": 72554,
+   "events_missing_goalie_id": 41858,
+   "strength_known_share": 1,
+   "shot_type_known_share": 1,
+   "location_classified": 2364,
+   "orientation_available": 2364,
+   "location_unknown_or_blocked": 0,
+   "verified_platform_attribution_context": {
+    "population": "regular_season_sog_plus_goal",
+    "events_with_goalie_id": 30045,
+    "events_total": 30238,
+    "coverage_share": 0.9936,
+    "note": "Platform cohort context for qualification. Live responses report their own sample coverage."
+   },
+   "distinguish": {
+    "verified_zero": false,
+    "unavailable": false,
+    "partial_coverage": true,
+    "insufficient_comparison_cohort": false,
+    "small_sample_descriptive": false,
+    "unqualified_comparative_conclusion": true
+   }
+  },
+  "freshness": {
+   "as_of": "2026-08-30T14:10:27.883222+00:00",
+   "source": "game_events",
+   "stale": null,
+   "known": true,
+   "partial": true,
+   "request_at": null,
+   "computed_at": null,
+   "source_as_of": "2026-08-30T14:10:27.883222+00:00",
+   "cache_hit": null,
+   "sources": [
+    {
+     "table": "game_events",
+     "as_of": "2026-08-30T14:10:27.883222+00:00",
+     "known": true
+    }
+   ]
+  },
+  "computation_version": "dig-computation-v1",
+  "methodology": {
+   "ref": "goalie-intelligence-v1",
+   "sources": [
+    "game_events.goalie_id",
+    "normalized_games"
+   ],
+   "source_authority": "game_events.goalie_id",
+   "observed_or_derived": "observed",
+   "shot_events": [
+    "blocked-shot",
+    "goal",
+    "missed-shot",
+    "shot-on-goal"
+   ],
+   "location_geometry_version": "dig-shot-location-v1",
+   "location_geometry_note": "Mammoth Central bins on attack-normalized feet when orientation is recorded. Not NHL EDGE.",
+   "strength": "NHL situationCode mapped to even, power_play, shorthanded, empty_net, or unknown.",
+   "shot_type": "Stored shot_type when present; blocked and unknown labeled explicitly.",
+   "blocked_shots": "Counted separately; coordinates are not treated as the shot location.",
+   "empty_net": "Labeled via situationCode when a goalie slot is empty; not synthetic.",
+   "missing_goalie_attribution": "Never imputed. Coverage reports share of SOG+goal with goalie_id.",
+   "mid_game_substitutions": "Detected when one defending team used multiple goalie_id values in the same game.",
+   "shootouts": "period_type=SO excluded from regular samples.",
+   "historical_affiliation": "Catalog current_team vs historical_teams; event ledger remains point-in-time authority.",
+   "verified_platform_attribution_context": {
+    "population": "regular_season_sog_plus_goal",
+    "events_with_goalie_id": 30045,
+    "events_total": 30238,
+    "coverage_share": 0.9936,
+    "note": "Platform cohort context for qualification. Live responses report their own sample coverage."
+   },
+   "cutoff": "Completed regular-season games with America/Denver calendar date on or before the request cutoff.",
+   "execution": {
+    "cutoff_date": "2026-12-27",
+    "cutoff_zone": "America/Denver",
+    "rows_read": 173781,
+    "query_ms": 8770.6,
+    "eligible_events": 152957,
+    "excluded_events": 20824,
+    "source": "game_events.goalie_id",
+    "elapsed_ms": 6.6
+   },
+   "does_not_establish": [
+    "expected goals",
+    "forecast",
+    "causal effect of a matchup",
+    "team defensive exposure equivalence",
+    "synthetic goalie attribution"
+   ]
+  },
+  "evidence": [
+   {
+    "source": "game_events",
+    "season": "20252026",
+    "goalie_id": 8476945,
+    "player_id": null,
+    "source_authority": "game_events.goalie_id",
+    "observed_or_derived": "observed"
+   }
+  ],
+  "warnings": [
+   "Incomplete, future, non-regular, or post-cutoff games were excluded.",
+   "Individual goalie faced counts are not team defensive exposure.",
+   "Counts are stored shot events faced by goalie_id. They are not expected goals, a forecast, or a causal claim.",
+   "Empty-net, missing goalie_id, mid-game substitutions, and shootouts are labeled explicitly.",
+   "Historical affiliation on the goalie entity is catalog metadata; in-game team context stays on the event ledger."
+  ],
+  "omissions": [
+   "goalie_id_missing_on_some_shots",
+   "mid_game_goalie_substitutions_present"
+  ]
+ },
+ "profile_20262027": {
+  "contract_version": "dig.v1",
+  "capability_id": "dig.player.profile",
+  "request_id": "mcp-cbcf650301c44413a7bd097b35c0a33e",
+  "entities": [
+   {
+    "canonical_id": "player:8476945",
+    "kind": "player",
+    "ref": "8476945",
+    "display": "Connor Hellebuyck",
+    "position": "G",
+    "position_group": "goalie",
+    "current_team": "NJD",
+    "historical_teams": [],
+    "operations": [
+     "profile"
+    ],
+    "coverage": {
+     "identity": "complete",
+     "statistics": "available"
+    },
+    "source": "seed+db"
+   }
+  ],
+  "arguments": {
+   "player_id": 8476945,
+   "season": "20262027",
+   "position": "G"
+  },
+  "result": {
+   "identity": {
+    "canonical_id": "player:8476945",
+    "kind": "player",
+    "ref": "8476945",
+    "display": "Connor Hellebuyck",
+    "position": "G",
+    "position_group": "goalie",
+    "current_team": "NJD",
+    "historical_teams": [],
+    "operations": [
+     "profile"
+    ],
+    "coverage": {
+     "identity": "complete",
+     "statistics": "available"
+    },
+    "source": "seed+db"
+   },
+   "statistics": {
+    "player_id": 8476945,
+    "team_id": 1,
+    "team_abbrev": "NJD",
+    "season": "20262027",
+    "games_played": 22,
+    "goals": null,
+    "assists": null,
+    "points": null,
+    "shots": null,
+    "toi_seconds": null,
+    "player_name": "Connor Hellebuyck",
+    "position_code": "G",
+    "game_type": "regular",
+    "save_percentage": 0.904,
+    "saves": 497,
+    "shots_against": 550,
+    "goals_against": 53,
+    "starts": null,
+    "shooting_pct": null,
+    "updated_at": "2026-12-27T11:40:37.615865+00:00",
+    "source_table": "player_stat_summaries",
+    "population": "goalie_season",
+    "goalie_population": "goalie_only_sv",
+    "metric_units": {
+     "save_percentage": "ratio_0_1",
+     "shooting_pct": "percent_0_100",
+     "toi_seconds": "seconds"
+    }
+   },
+   "position": "G"
+  },
+  "coverage": {
+   "metrics": {
+    "goals": {
+     "status": "not_applicable"
+    },
+    "assists": {
+     "status": "not_applicable"
+    },
+    "points": {
+     "status": "not_applicable"
+    },
+    "shots": {
+     "status": "not_applicable"
+    },
+    "starts": {
+     "status": "unavailable"
+    },
+    "saves": {
+     "status": "published",
+     "value": 497
+    },
+    "shots_against": {
+     "status": "published",
+     "value": 550
+    },
+    "goals_against": {
+     "status": "published",
+     "value": 53
+    },
+    "save_percentage": {
+     "status": "published",
+     "value": 0.904
+    }
+   },
+   "status": "partial",
+   "distinguish": {
+    "verified_zero": false,
+    "unavailable": false,
+    "partial_coverage": true,
+    "insufficient_comparison_cohort": false,
+    "small_sample_descriptive": false,
+    "unqualified_comparative_conclusion": false
+   }
+  },
+  "freshness": {
+   "as_of": "2026-12-27T11:40:37.615865+00:00",
+   "source": "player_stat_summaries",
+   "stale": null,
+   "known": true,
+   "partial": false,
+   "request_at": "2026-12-27T19:25:10.890763+00:00",
+   "computed_at": "2026-12-27T19:25:10.890763+00:00",
+   "source_as_of": "2026-12-27T11:40:37.615865+00:00",
+   "cache_hit": false,
+   "sources": [
+    {
+     "table": "player_stat_summaries",
+     "as_of": "2026-12-27T11:40:37.615865+00:00",
+     "known": true
+    }
+   ]
+  },
+  "computation_version": "dig-computation-v1",
+  "methodology": {
+   "ref": "player-season-v1",
+   "sources": [
+    "player_stats",
+    "player_stat_summaries"
+   ]
+  },
+  "evidence": [
+   {
+    "source": "player_season",
+    "player_id": 8476945,
+    "season": "20262027"
+   }
+  ],
+  "warnings": [],
+  "omissions": []
+ },
+ "goalie_20262027": {
+  "contract_version": "dig.v1",
+  "capability_id": "dig.goalie.intelligence",
+  "request_id": "mcp-559a0c88d8a44a0dbde39eca06c2c654",
+  "entities": [
+   {
+    "canonical_id": "player:8476945",
+    "kind": "player",
+    "ref": "8476945",
+    "display": "Connor Hellebuyck",
+    "position": "G",
+    "position_group": "goalie",
+    "current_team": "NJD",
+    "historical_teams": [],
+    "operations": [
+     "profile"
+    ],
+    "coverage": {
+     "identity": "complete",
+     "statistics": "available"
+    },
+    "source": "seed+db",
+    "affiliation_note": "current_team is catalog present affiliation; historical_teams are prior clubs. Game/event goalie_id affiliation stays on the ledger and is not rewritten."
+   }
+  ],
+  "arguments": {
+   "goalie_id": 8476945,
+   "season": "20262027",
+   "strength": null
+  },
+  "result": {
+   "goalie_faced": {
+    "attempts": 835,
+    "shots_for_faced": 835,
+    "shots_on_goal": 545,
+    "goals_against": 52,
+    "saves": 493,
+    "missed": 290,
+    "blocked": 0,
+    "save_percentage": 0.9046,
+    "observed_or_derived": "observed"
+   },
+   "by_strength": {
+    "even": {
+     "attempts": 690,
+     "shots_for_faced": 690,
+     "shots_on_goal": 450,
+     "goals_against": 37,
+     "saves": 413,
+     "missed": 240,
+     "blocked": 0,
+     "save_percentage": 0.9178,
+     "observed_or_derived": "observed"
+    },
+    "extra_attacker": {
+     "attempts": 28,
+     "shots_for_faced": 28,
+     "shots_on_goal": 18,
+     "goals_against": 3,
+     "saves": 15,
+     "missed": 10,
+     "blocked": 0,
+     "save_percentage": 0.8333,
+     "observed_or_derived": "observed"
+    },
+    "power_play": {
+     "attempts": 102,
+     "shots_for_faced": 102,
+     "shots_on_goal": 66,
+     "goals_against": 11,
+     "saves": 55,
+     "missed": 36,
+     "blocked": 0,
+     "save_percentage": 0.8333,
+     "observed_or_derived": "observed"
+    },
+    "shorthanded": {
+     "attempts": 15,
+     "shots_for_faced": 15,
+     "shots_on_goal": 11,
+     "goals_against": 1,
+     "saves": 10,
+     "missed": 4,
+     "blocked": 0,
+     "save_percentage": 0.9091,
+     "observed_or_derived": "observed"
+    }
+   },
+   "by_shot_type": {
+    "backhand": {
+     "attempts": 46,
+     "shots_for_faced": 46,
+     "shots_on_goal": 30,
+     "goals_against": 6,
+     "saves": 24,
+     "missed": 16,
+     "blocked": 0,
+     "save_percentage": 0.8,
+     "observed_or_derived": "observed"
+    },
+    "bat": {
+     "attempts": 6,
+     "shots_for_faced": 6,
+     "shots_on_goal": 3,
+     "goals_against": 2,
+     "saves": 1,
+     "missed": 3,
+     "blocked": 0,
+     "save_percentage": 0.3333,
+     "observed_or_derived": "observed"
+    },
+    "deflected": {
+     "attempts": 24,
+     "shots_for_faced": 24,
+     "shots_on_goal": 13,
+     "goals_against": 0,
+     "saves": 13,
+     "missed": 11,
+     "blocked": 0,
+     "save_percentage": 1,
+     "observed_or_derived": "observed"
+    },
+    "poke": {
+     "attempts": 3,
+     "shots_for_faced": 3,
+     "shots_on_goal": 2,
+     "goals_against": 0,
+     "saves": 2,
+     "missed": 1,
+     "blocked": 0,
+     "save_percentage": 1,
+     "observed_or_derived": "observed"
+    },
+    "slap": {
+     "attempts": 108,
+     "shots_for_faced": 108,
+     "shots_on_goal": 61,
+     "goals_against": 4,
+     "saves": 57,
+     "missed": 47,
+     "blocked": 0,
+     "save_percentage": 0.9344,
+     "observed_or_derived": "observed"
+    },
+    "snap": {
+     "attempts": 191,
+     "shots_for_faced": 191,
+     "shots_on_goal": 139,
+     "goals_against": 9,
+     "saves": 130,
+     "missed": 52,
+     "blocked": 0,
+     "save_percentage": 0.9353,
+     "observed_or_derived": "observed"
+    },
+    "tip-in": {
+     "attempts": 80,
+     "shots_for_faced": 80,
+     "shots_on_goal": 38,
+     "goals_against": 7,
+     "saves": 31,
+     "missed": 42,
+     "blocked": 0,
+     "save_percentage": 0.8158,
+     "observed_or_derived": "observed"
+    },
+    "wrap-around": {
+     "attempts": 4,
+     "shots_for_faced": 4,
+     "shots_on_goal": 1,
+     "goals_against": 0,
+     "saves": 1,
+     "missed": 3,
+     "blocked": 0,
+     "save_percentage": 1,
+     "observed_or_derived": "observed"
+    },
+    "wrist": {
+     "attempts": 373,
+     "shots_for_faced": 373,
+     "shots_on_goal": 258,
+     "goals_against": 24,
+     "saves": 234,
+     "missed": 115,
+     "blocked": 0,
+     "save_percentage": 0.907,
+     "observed_or_derived": "observed"
+    }
+   },
+   "by_location": {
+    "crease": {
+     "attempts": 133,
+     "shots_for_faced": 133,
+     "shots_on_goal": 95,
+     "goals_against": 17,
+     "saves": 78,
+     "missed": 38,
+     "blocked": 0,
+     "save_percentage": 0.8211,
+     "observed_or_derived": "observed"
+    },
+    "slot": {
+     "attempts": 192,
+     "shots_for_faced": 192,
+     "shots_on_goal": 116,
+     "goals_against": 17,
+     "saves": 99,
+     "missed": 76,
+     "blocked": 0,
+     "save_percentage": 0.8534,
+     "observed_or_derived": "observed"
+    },
+    "left_circle": {
+     "attempts": 52,
+     "shots_for_faced": 52,
+     "shots_on_goal": 28,
+     "goals_against": 0,
+     "saves": 28,
+     "missed": 24,
+     "blocked": 0,
+     "save_percentage": 1,
+     "observed_or_derived": "observed"
+    },
+    "right_circle": {
+     "attempts": 55,
+     "shots_for_faced": 55,
+     "shots_on_goal": 36,
+     "goals_against": 2,
+     "saves": 34,
+     "missed": 19,
+     "blocked": 0,
+     "save_percentage": 0.9444,
+     "observed_or_derived": "observed"
+    },
+    "point": {
+     "attempts": 369,
+     "shots_for_faced": 369,
+     "shots_on_goal": 238,
+     "goals_against": 16,
+     "saves": 222,
+     "missed": 131,
+     "blocked": 0,
+     "save_percentage": 0.9328,
+     "observed_or_derived": "observed"
+    },
+    "other": {
+     "attempts": 34,
+     "shots_for_faced": 34,
+     "shots_on_goal": 32,
+     "goals_against": 0,
+     "saves": 32,
+     "missed": 2,
+     "blocked": 0,
+     "save_percentage": 1,
+     "observed_or_derived": "observed"
+    }
+   },
+   "historical_shooter_matchups": [
+    {
+     "player_id": 8476459,
+     "attempts": 15,
+     "shots_for_faced": 15,
+     "shots_on_goal": 8,
+     "goals_against": 2,
+     "saves": 6,
+     "missed": 7,
+     "blocked": 0,
+     "save_percentage": 0.75,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8481789,
+     "attempts": 10,
+     "shots_for_faced": 10,
+     "shots_on_goal": 8,
+     "goals_against": 2,
+     "saves": 6,
+     "missed": 2,
+     "blocked": 0,
+     "save_percentage": 0.75,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8478440,
+     "attempts": 9,
+     "shots_for_faced": 9,
+     "shots_on_goal": 8,
+     "goals_against": 0,
+     "saves": 8,
+     "missed": 1,
+     "blocked": 0,
+     "save_percentage": 1,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8478460,
+     "attempts": 13,
+     "shots_for_faced": 13,
+     "shots_on_goal": 8,
+     "goals_against": 0,
+     "saves": 8,
+     "missed": 5,
+     "blocked": 0,
+     "save_percentage": 1,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8482109,
+     "attempts": 9,
+     "shots_for_faced": 9,
+     "shots_on_goal": 7,
+     "goals_against": 1,
+     "saves": 6,
+     "missed": 2,
+     "blocked": 0,
+     "save_percentage": 0.8571,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8477939,
+     "attempts": 10,
+     "shots_for_faced": 10,
+     "shots_on_goal": 7,
+     "goals_against": 0,
+     "saves": 7,
+     "missed": 3,
+     "blocked": 0,
+     "save_percentage": 1,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8482666,
+     "attempts": 9,
+     "shots_for_faced": 9,
+     "shots_on_goal": 7,
+     "goals_against": 0,
+     "saves": 7,
+     "missed": 2,
+     "blocked": 0,
+     "save_percentage": 1,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8479420,
+     "attempts": 7,
+     "shots_for_faced": 7,
+     "shots_on_goal": 6,
+     "goals_against": 2,
+     "saves": 4,
+     "missed": 1,
+     "blocked": 0,
+     "save_percentage": 0.6667,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8484186,
+     "attempts": 9,
+     "shots_for_faced": 9,
+     "shots_on_goal": 6,
+     "goals_against": 2,
+     "saves": 4,
+     "missed": 3,
+     "blocked": 0,
+     "save_percentage": 0.6667,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8476468,
+     "attempts": 9,
+     "shots_for_faced": 9,
+     "shots_on_goal": 6,
+     "goals_against": 1,
+     "saves": 5,
+     "missed": 3,
+     "blocked": 0,
+     "save_percentage": 0.8333,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8471214,
+     "attempts": 8,
+     "shots_for_faced": 8,
+     "shots_on_goal": 6,
+     "goals_against": 0,
+     "saves": 6,
+     "missed": 2,
+     "blocked": 0,
+     "save_percentage": 1,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8479345,
+     "attempts": 7,
+     "shots_for_faced": 7,
+     "shots_on_goal": 6,
+     "goals_against": 0,
+     "saves": 6,
+     "missed": 1,
+     "blocked": 0,
+     "save_percentage": 1,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8480289,
+     "attempts": 7,
+     "shots_for_faced": 7,
+     "shots_on_goal": 6,
+     "goals_against": 0,
+     "saves": 6,
+     "missed": 1,
+     "blocked": 0,
+     "save_percentage": 1,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8481656,
+     "attempts": 8,
+     "shots_for_faced": 8,
+     "shots_on_goal": 6,
+     "goals_against": 0,
+     "saves": 6,
+     "missed": 2,
+     "blocked": 0,
+     "save_percentage": 1,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8482157,
+     "attempts": 8,
+     "shots_for_faced": 8,
+     "shots_on_goal": 6,
+     "goals_against": 0,
+     "saves": 6,
+     "missed": 2,
+     "blocked": 0,
+     "save_percentage": 1,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8484873,
+     "attempts": 8,
+     "shots_for_faced": 8,
+     "shots_on_goal": 6,
+     "goals_against": 0,
+     "saves": 6,
+     "missed": 2,
+     "blocked": 0,
+     "save_percentage": 1,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8480023,
+     "attempts": 5,
+     "shots_for_faced": 5,
+     "shots_on_goal": 5,
+     "goals_against": 2,
+     "saves": 3,
+     "missed": 0,
+     "blocked": 0,
+     "save_percentage": 0.6,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8482659,
+     "attempts": 5,
+     "shots_for_faced": 5,
+     "shots_on_goal": 5,
+     "goals_against": 2,
+     "saves": 3,
+     "missed": 0,
+     "blocked": 0,
+     "save_percentage": 0.6,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8478463,
+     "attempts": 5,
+     "shots_for_faced": 5,
+     "shots_on_goal": 5,
+     "goals_against": 1,
+     "saves": 4,
+     "missed": 0,
+     "blocked": 0,
+     "save_percentage": 0.8,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8480018,
+     "attempts": 7,
+     "shots_for_faced": 7,
+     "shots_on_goal": 5,
+     "goals_against": 1,
+     "saves": 4,
+     "missed": 2,
+     "blocked": 0,
+     "save_percentage": 0.8,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8484801,
+     "attempts": 7,
+     "shots_for_faced": 7,
+     "shots_on_goal": 5,
+     "goals_against": 1,
+     "saves": 4,
+     "missed": 2,
+     "blocked": 0,
+     "save_percentage": 0.8,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8476432,
+     "attempts": 9,
+     "shots_for_faced": 9,
+     "shots_on_goal": 5,
+     "goals_against": 0,
+     "saves": 5,
+     "missed": 4,
+     "blocked": 0,
+     "save_percentage": 1,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8477527,
+     "attempts": 5,
+     "shots_for_faced": 5,
+     "shots_on_goal": 5,
+     "goals_against": 0,
+     "saves": 5,
+     "missed": 0,
+     "blocked": 0,
+     "save_percentage": 1,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8478882,
+     "attempts": 6,
+     "shots_for_faced": 6,
+     "shots_on_goal": 5,
+     "goals_against": 0,
+     "saves": 5,
+     "missed": 1,
+     "blocked": 0,
+     "save_percentage": 1,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8479318,
+     "attempts": 8,
+     "shots_for_faced": 8,
+     "shots_on_goal": 5,
+     "goals_against": 0,
+     "saves": 5,
+     "missed": 3,
+     "blocked": 0,
+     "save_percentage": 1,
+     "observed_or_derived": "observed"
+    }
+   ],
+   "sample": {
+    "goalie_attempts_faced": 835,
+    "goalie_eligible_games": 22,
+    "events_missing_goalie_id": 18766,
+    "events_unknown_strength": 0,
+    "events_unknown_shot_type": 0,
+    "blocked_shots": 0,
+    "empty_net_events": 0,
+    "shootout_events_excluded": 0,
+    "mid_game_substitution_games": 1,
+    "mid_game_substitution_game_ids": [
+     2026020368
+    ]
+   },
+   "coverage": {
+    "events_faced": 835,
+    "sog_plus_goal_attribution_share_in_sample": 0.9935,
+    "sog_plus_goal_total_in_sample": 33447,
+    "sog_plus_goal_with_goalie_id": 33229,
+    "events_missing_goalie_id": 18766,
+    "strength_known_share": 1,
+    "shot_type_known_share": 1,
+    "location_classified": 835,
+    "orientation_available": 835,
+    "location_unknown_or_blocked": 0,
+    "verified_platform_attribution_context": {
+     "population": "regular_season_sog_plus_goal",
+     "events_with_goalie_id": 30045,
+     "events_total": 30238,
+     "coverage_share": 0.9936,
+     "note": "Platform cohort context for qualification. Live responses report their own sample coverage."
+    }
+   },
+   "labels": {
+    "empty_net": "situationCode with an empty goalie slot; counted and labeled, not treated as a normal save chance.",
+    "missing_goalie_attribution": "SOG/goal events without goalie_id are counted in coverage only; never imputed.",
+    "mid_game_substitutions": "Games where the same defending team used more than one distinct goalie_id.",
+    "shootouts": "period_type=SO events are excluded from regular samples.",
+    "blocked": "blocked-shot attempts are not location-binned as shot locations.",
+    "unknown": "Missing strength/shot_type/location are labeled unknown, never zero-filled as known."
+   },
+   "distinction": {
+    "team_defensive_exposure": "Use dig.player.shot_matchup for defending-team spatial exposure.",
+    "individual_goalie": "This surface counts only events with game_events.goalie_id matching the selected goalie."
+   }
+  },
+  "coverage": {
+   "status": "partial",
+   "events_faced": 835,
+   "sog_plus_goal_attribution_share_in_sample": 0.9935,
+   "sog_plus_goal_total_in_sample": 33447,
+   "sog_plus_goal_with_goalie_id": 33229,
+   "events_missing_goalie_id": 18766,
+   "strength_known_share": 1,
+   "shot_type_known_share": 1,
+   "location_classified": 835,
+   "orientation_available": 835,
+   "location_unknown_or_blocked": 0,
+   "verified_platform_attribution_context": {
+    "population": "regular_season_sog_plus_goal",
+    "events_with_goalie_id": 30045,
+    "events_total": 30238,
+    "coverage_share": 0.9936,
+    "note": "Platform cohort context for qualification. Live responses report their own sample coverage."
+   },
+   "distinguish": {
+    "verified_zero": false,
+    "unavailable": false,
+    "partial_coverage": true,
+    "insufficient_comparison_cohort": false,
+    "small_sample_descriptive": false,
+    "unqualified_comparative_conclusion": true
+   }
+  },
+  "freshness": {
+   "as_of": "2026-12-27T06:01:06.244346+00:00",
+   "source": "game_events",
+   "stale": null,
+   "known": true,
+   "partial": true,
+   "request_at": null,
+   "computed_at": null,
+   "source_as_of": "2026-12-27T06:01:06.244346+00:00",
+   "cache_hit": null,
+   "sources": [
+    {
+     "table": "game_events",
+     "as_of": "2026-12-27T06:01:06.244346+00:00",
+     "known": true
+    }
+   ]
+  },
+  "computation_version": "dig-computation-v1",
+  "methodology": {
+   "ref": "goalie-intelligence-v1",
+   "sources": [
+    "game_events.goalie_id",
+    "normalized_games"
+   ],
+   "source_authority": "game_events.goalie_id",
+   "observed_or_derived": "observed",
+   "shot_events": [
+    "blocked-shot",
+    "goal",
+    "missed-shot",
+    "shot-on-goal"
+   ],
+   "location_geometry_version": "dig-shot-location-v1",
+   "location_geometry_note": "Mammoth Central bins on attack-normalized feet when orientation is recorded. Not NHL EDGE.",
+   "strength": "NHL situationCode mapped to even, power_play, shorthanded, empty_net, or unknown.",
+   "shot_type": "Stored shot_type when present; blocked and unknown labeled explicitly.",
+   "blocked_shots": "Counted separately; coordinates are not treated as the shot location.",
+   "empty_net": "Labeled via situationCode when a goalie slot is empty; not synthetic.",
+   "missing_goalie_attribution": "Never imputed. Coverage reports share of SOG+goal with goalie_id.",
+   "mid_game_substitutions": "Detected when one defending team used multiple goalie_id values in the same game.",
+   "shootouts": "period_type=SO excluded from regular samples.",
+   "historical_affiliation": "Catalog current_team vs historical_teams; event ledger remains point-in-time authority.",
+   "verified_platform_attribution_context": {
+    "population": "regular_season_sog_plus_goal",
+    "events_with_goalie_id": 30045,
+    "events_total": 30238,
+    "coverage_share": 0.9936,
+    "note": "Platform cohort context for qualification. Live responses report their own sample coverage."
+   },
+   "cutoff": "Completed regular-season games with America/Denver calendar date on or before the request cutoff.",
+   "execution": {
+    "cutoff_date": "2026-12-27",
+    "cutoff_zone": "America/Denver",
+    "rows_read": 69644,
+    "query_ms": 3851.4,
+    "eligible_events": 69322,
+    "excluded_events": 322,
+    "source": "game_events.goalie_id",
+    "elapsed_ms": 4.1
+   },
+   "does_not_establish": [
+    "expected goals",
+    "forecast",
+    "causal effect of a matchup",
+    "team defensive exposure equivalence",
+    "synthetic goalie attribution"
+   ]
+  },
+  "evidence": [
+   {
+    "source": "game_events",
+    "season": "20262027",
+    "goalie_id": 8476945,
+    "player_id": null,
+    "source_authority": "game_events.goalie_id",
+    "observed_or_derived": "observed"
+   }
+  ],
+  "warnings": [
+   "Incomplete, future, non-regular, or post-cutoff games were excluded.",
+   "Individual goalie faced counts are not team defensive exposure.",
+   "Counts are stored shot events faced by goalie_id. They are not expected goals, a forecast, or a causal claim.",
+   "Empty-net, missing goalie_id, mid-game substitutions, and shootouts are labeled explicitly.",
+   "Historical affiliation on the goalie entity is catalog metadata; in-game team context stays on the event ledger."
+  ],
+  "omissions": [
+   "goalie_id_missing_on_some_shots",
+   "mid_game_goalie_substitutions_present"
+  ]
+ },
+ "matchup_2627": {
+  "contract_version": "dig.v1",
+  "capability_id": "dig.player.goalie_matchup",
+  "request_id": "mcp-4ab9b821c6194071884570362569a032",
+  "entities": [
+   {
+    "canonical_id": "player:8479318",
+    "kind": "player",
+    "ref": "8479318",
+    "display": "Auston Matthews",
+    "position": "C",
+    "position_group": "skater",
+    "current_team": "TOR",
+    "historical_teams": [],
+    "operations": [
+     "profile"
+    ],
+    "coverage": {
+     "identity": "complete",
+     "statistics": "available"
+    },
+    "source": "seed+db"
+   },
+   {
+    "canonical_id": "player:8476945",
+    "kind": "player",
+    "ref": "8476945",
+    "display": "Connor Hellebuyck",
+    "position": "G",
+    "position_group": "goalie",
+    "current_team": "NJD",
+    "historical_teams": [],
+    "operations": [
+     "profile"
+    ],
+    "coverage": {
+     "identity": "complete",
+     "statistics": "available"
+    },
+    "source": "seed+db",
+    "affiliation_note": "current_team is catalog present affiliation; historical_teams are prior clubs. Game/event goalie_id affiliation stays on the ledger and is not rewritten."
+   }
+  ],
+  "arguments": {
+   "player_id": 8479318,
+   "goalie_id": 8476945,
+   "season": "20262027",
+   "strength": null
+  },
+  "result": {
+   "goalie_faced": {
+    "attempts": 835,
+    "shots_for_faced": 835,
+    "shots_on_goal": 545,
+    "goals_against": 52,
+    "saves": 493,
+    "missed": 290,
+    "blocked": 0,
+    "save_percentage": 0.9046,
+    "observed_or_derived": "observed"
+   },
+   "by_strength": {
+    "even": {
+     "attempts": 690,
+     "shots_for_faced": 690,
+     "shots_on_goal": 450,
+     "goals_against": 37,
+     "saves": 413,
+     "missed": 240,
+     "blocked": 0,
+     "save_percentage": 0.9178,
+     "observed_or_derived": "observed"
+    },
+    "extra_attacker": {
+     "attempts": 28,
+     "shots_for_faced": 28,
+     "shots_on_goal": 18,
+     "goals_against": 3,
+     "saves": 15,
+     "missed": 10,
+     "blocked": 0,
+     "save_percentage": 0.8333,
+     "observed_or_derived": "observed"
+    },
+    "power_play": {
+     "attempts": 102,
+     "shots_for_faced": 102,
+     "shots_on_goal": 66,
+     "goals_against": 11,
+     "saves": 55,
+     "missed": 36,
+     "blocked": 0,
+     "save_percentage": 0.8333,
+     "observed_or_derived": "observed"
+    },
+    "shorthanded": {
+     "attempts": 15,
+     "shots_for_faced": 15,
+     "shots_on_goal": 11,
+     "goals_against": 1,
+     "saves": 10,
+     "missed": 4,
+     "blocked": 0,
+     "save_percentage": 0.9091,
+     "observed_or_derived": "observed"
+    }
+   },
+   "by_shot_type": {
+    "backhand": {
+     "attempts": 46,
+     "shots_for_faced": 46,
+     "shots_on_goal": 30,
+     "goals_against": 6,
+     "saves": 24,
+     "missed": 16,
+     "blocked": 0,
+     "save_percentage": 0.8,
+     "observed_or_derived": "observed"
+    },
+    "bat": {
+     "attempts": 6,
+     "shots_for_faced": 6,
+     "shots_on_goal": 3,
+     "goals_against": 2,
+     "saves": 1,
+     "missed": 3,
+     "blocked": 0,
+     "save_percentage": 0.3333,
+     "observed_or_derived": "observed"
+    },
+    "deflected": {
+     "attempts": 24,
+     "shots_for_faced": 24,
+     "shots_on_goal": 13,
+     "goals_against": 0,
+     "saves": 13,
+     "missed": 11,
+     "blocked": 0,
+     "save_percentage": 1,
+     "observed_or_derived": "observed"
+    },
+    "poke": {
+     "attempts": 3,
+     "shots_for_faced": 3,
+     "shots_on_goal": 2,
+     "goals_against": 0,
+     "saves": 2,
+     "missed": 1,
+     "blocked": 0,
+     "save_percentage": 1,
+     "observed_or_derived": "observed"
+    },
+    "slap": {
+     "attempts": 108,
+     "shots_for_faced": 108,
+     "shots_on_goal": 61,
+     "goals_against": 4,
+     "saves": 57,
+     "missed": 47,
+     "blocked": 0,
+     "save_percentage": 0.9344,
+     "observed_or_derived": "observed"
+    },
+    "snap": {
+     "attempts": 191,
+     "shots_for_faced": 191,
+     "shots_on_goal": 139,
+     "goals_against": 9,
+     "saves": 130,
+     "missed": 52,
+     "blocked": 0,
+     "save_percentage": 0.9353,
+     "observed_or_derived": "observed"
+    },
+    "tip-in": {
+     "attempts": 80,
+     "shots_for_faced": 80,
+     "shots_on_goal": 38,
+     "goals_against": 7,
+     "saves": 31,
+     "missed": 42,
+     "blocked": 0,
+     "save_percentage": 0.8158,
+     "observed_or_derived": "observed"
+    },
+    "wrap-around": {
+     "attempts": 4,
+     "shots_for_faced": 4,
+     "shots_on_goal": 1,
+     "goals_against": 0,
+     "saves": 1,
+     "missed": 3,
+     "blocked": 0,
+     "save_percentage": 1,
+     "observed_or_derived": "observed"
+    },
+    "wrist": {
+     "attempts": 373,
+     "shots_for_faced": 373,
+     "shots_on_goal": 258,
+     "goals_against": 24,
+     "saves": 234,
+     "missed": 115,
+     "blocked": 0,
+     "save_percentage": 0.907,
+     "observed_or_derived": "observed"
+    }
+   },
+   "by_location": {
+    "crease": {
+     "attempts": 133,
+     "shots_for_faced": 133,
+     "shots_on_goal": 95,
+     "goals_against": 17,
+     "saves": 78,
+     "missed": 38,
+     "blocked": 0,
+     "save_percentage": 0.8211,
+     "observed_or_derived": "observed"
+    },
+    "slot": {
+     "attempts": 192,
+     "shots_for_faced": 192,
+     "shots_on_goal": 116,
+     "goals_against": 17,
+     "saves": 99,
+     "missed": 76,
+     "blocked": 0,
+     "save_percentage": 0.8534,
+     "observed_or_derived": "observed"
+    },
+    "left_circle": {
+     "attempts": 52,
+     "shots_for_faced": 52,
+     "shots_on_goal": 28,
+     "goals_against": 0,
+     "saves": 28,
+     "missed": 24,
+     "blocked": 0,
+     "save_percentage": 1,
+     "observed_or_derived": "observed"
+    },
+    "right_circle": {
+     "attempts": 55,
+     "shots_for_faced": 55,
+     "shots_on_goal": 36,
+     "goals_against": 2,
+     "saves": 34,
+     "missed": 19,
+     "blocked": 0,
+     "save_percentage": 0.9444,
+     "observed_or_derived": "observed"
+    },
+    "point": {
+     "attempts": 369,
+     "shots_for_faced": 369,
+     "shots_on_goal": 238,
+     "goals_against": 16,
+     "saves": 222,
+     "missed": 131,
+     "blocked": 0,
+     "save_percentage": 0.9328,
+     "observed_or_derived": "observed"
+    },
+    "other": {
+     "attempts": 34,
+     "shots_for_faced": 34,
+     "shots_on_goal": 32,
+     "goals_against": 0,
+     "saves": 32,
+     "missed": 2,
+     "blocked": 0,
+     "save_percentage": 1,
+     "observed_or_derived": "observed"
+    }
+   },
+   "historical_shooter_matchups": [
+    {
+     "player_id": 8476459,
+     "attempts": 15,
+     "shots_for_faced": 15,
+     "shots_on_goal": 8,
+     "goals_against": 2,
+     "saves": 6,
+     "missed": 7,
+     "blocked": 0,
+     "save_percentage": 0.75,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8481789,
+     "attempts": 10,
+     "shots_for_faced": 10,
+     "shots_on_goal": 8,
+     "goals_against": 2,
+     "saves": 6,
+     "missed": 2,
+     "blocked": 0,
+     "save_percentage": 0.75,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8478440,
+     "attempts": 9,
+     "shots_for_faced": 9,
+     "shots_on_goal": 8,
+     "goals_against": 0,
+     "saves": 8,
+     "missed": 1,
+     "blocked": 0,
+     "save_percentage": 1,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8478460,
+     "attempts": 13,
+     "shots_for_faced": 13,
+     "shots_on_goal": 8,
+     "goals_against": 0,
+     "saves": 8,
+     "missed": 5,
+     "blocked": 0,
+     "save_percentage": 1,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8482109,
+     "attempts": 9,
+     "shots_for_faced": 9,
+     "shots_on_goal": 7,
+     "goals_against": 1,
+     "saves": 6,
+     "missed": 2,
+     "blocked": 0,
+     "save_percentage": 0.8571,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8477939,
+     "attempts": 10,
+     "shots_for_faced": 10,
+     "shots_on_goal": 7,
+     "goals_against": 0,
+     "saves": 7,
+     "missed": 3,
+     "blocked": 0,
+     "save_percentage": 1,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8482666,
+     "attempts": 9,
+     "shots_for_faced": 9,
+     "shots_on_goal": 7,
+     "goals_against": 0,
+     "saves": 7,
+     "missed": 2,
+     "blocked": 0,
+     "save_percentage": 1,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8479420,
+     "attempts": 7,
+     "shots_for_faced": 7,
+     "shots_on_goal": 6,
+     "goals_against": 2,
+     "saves": 4,
+     "missed": 1,
+     "blocked": 0,
+     "save_percentage": 0.6667,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8484186,
+     "attempts": 9,
+     "shots_for_faced": 9,
+     "shots_on_goal": 6,
+     "goals_against": 2,
+     "saves": 4,
+     "missed": 3,
+     "blocked": 0,
+     "save_percentage": 0.6667,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8476468,
+     "attempts": 9,
+     "shots_for_faced": 9,
+     "shots_on_goal": 6,
+     "goals_against": 1,
+     "saves": 5,
+     "missed": 3,
+     "blocked": 0,
+     "save_percentage": 0.8333,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8471214,
+     "attempts": 8,
+     "shots_for_faced": 8,
+     "shots_on_goal": 6,
+     "goals_against": 0,
+     "saves": 6,
+     "missed": 2,
+     "blocked": 0,
+     "save_percentage": 1,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8479345,
+     "attempts": 7,
+     "shots_for_faced": 7,
+     "shots_on_goal": 6,
+     "goals_against": 0,
+     "saves": 6,
+     "missed": 1,
+     "blocked": 0,
+     "save_percentage": 1,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8480289,
+     "attempts": 7,
+     "shots_for_faced": 7,
+     "shots_on_goal": 6,
+     "goals_against": 0,
+     "saves": 6,
+     "missed": 1,
+     "blocked": 0,
+     "save_percentage": 1,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8481656,
+     "attempts": 8,
+     "shots_for_faced": 8,
+     "shots_on_goal": 6,
+     "goals_against": 0,
+     "saves": 6,
+     "missed": 2,
+     "blocked": 0,
+     "save_percentage": 1,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8482157,
+     "attempts": 8,
+     "shots_for_faced": 8,
+     "shots_on_goal": 6,
+     "goals_against": 0,
+     "saves": 6,
+     "missed": 2,
+     "blocked": 0,
+     "save_percentage": 1,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8484873,
+     "attempts": 8,
+     "shots_for_faced": 8,
+     "shots_on_goal": 6,
+     "goals_against": 0,
+     "saves": 6,
+     "missed": 2,
+     "blocked": 0,
+     "save_percentage": 1,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8480023,
+     "attempts": 5,
+     "shots_for_faced": 5,
+     "shots_on_goal": 5,
+     "goals_against": 2,
+     "saves": 3,
+     "missed": 0,
+     "blocked": 0,
+     "save_percentage": 0.6,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8482659,
+     "attempts": 5,
+     "shots_for_faced": 5,
+     "shots_on_goal": 5,
+     "goals_against": 2,
+     "saves": 3,
+     "missed": 0,
+     "blocked": 0,
+     "save_percentage": 0.6,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8478463,
+     "attempts": 5,
+     "shots_for_faced": 5,
+     "shots_on_goal": 5,
+     "goals_against": 1,
+     "saves": 4,
+     "missed": 0,
+     "blocked": 0,
+     "save_percentage": 0.8,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8480018,
+     "attempts": 7,
+     "shots_for_faced": 7,
+     "shots_on_goal": 5,
+     "goals_against": 1,
+     "saves": 4,
+     "missed": 2,
+     "blocked": 0,
+     "save_percentage": 0.8,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8484801,
+     "attempts": 7,
+     "shots_for_faced": 7,
+     "shots_on_goal": 5,
+     "goals_against": 1,
+     "saves": 4,
+     "missed": 2,
+     "blocked": 0,
+     "save_percentage": 0.8,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8476432,
+     "attempts": 9,
+     "shots_for_faced": 9,
+     "shots_on_goal": 5,
+     "goals_against": 0,
+     "saves": 5,
+     "missed": 4,
+     "blocked": 0,
+     "save_percentage": 1,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8477527,
+     "attempts": 5,
+     "shots_for_faced": 5,
+     "shots_on_goal": 5,
+     "goals_against": 0,
+     "saves": 5,
+     "missed": 0,
+     "blocked": 0,
+     "save_percentage": 1,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8478882,
+     "attempts": 6,
+     "shots_for_faced": 6,
+     "shots_on_goal": 5,
+     "goals_against": 0,
+     "saves": 5,
+     "missed": 1,
+     "blocked": 0,
+     "save_percentage": 1,
+     "observed_or_derived": "observed"
+    },
+    {
+     "player_id": 8479318,
+     "attempts": 8,
+     "shots_for_faced": 8,
+     "shots_on_goal": 5,
+     "goals_against": 0,
+     "saves": 5,
+     "missed": 3,
+     "blocked": 0,
+     "save_percentage": 1,
+     "observed_or_derived": "observed"
+    }
+   ],
+   "sample": {
+    "goalie_attempts_faced": 835,
+    "goalie_eligible_games": 22,
+    "events_missing_goalie_id": 18766,
+    "events_unknown_strength": 0,
+    "events_unknown_shot_type": 0,
+    "blocked_shots": 0,
+    "empty_net_events": 0,
+    "shootout_events_excluded": 0,
+    "mid_game_substitution_games": 1,
+    "mid_game_substitution_game_ids": [
+     2026020368
+    ],
+    "player_attempts_vs_goalie": 8,
+    "head_to_head_games": 2
+   },
+   "coverage": {
+    "events_faced": 835,
+    "sog_plus_goal_attribution_share_in_sample": 0.9935,
+    "sog_plus_goal_total_in_sample": 33447,
+    "sog_plus_goal_with_goalie_id": 33229,
+    "events_missing_goalie_id": 18766,
+    "strength_known_share": 1,
+    "shot_type_known_share": 1,
+    "location_classified": 835,
+    "orientation_available": 835,
+    "location_unknown_or_blocked": 0,
+    "verified_platform_attribution_context": {
+     "population": "regular_season_sog_plus_goal",
+     "events_with_goalie_id": 30045,
+     "events_total": 30238,
+     "coverage_share": 0.9936,
+     "note": "Platform cohort context for qualification. Live responses report their own sample coverage."
+    }
+   },
+   "labels": {
+    "empty_net": "situationCode with an empty goalie slot; counted and labeled, not treated as a normal save chance.",
+    "missing_goalie_attribution": "SOG/goal events without goalie_id are counted in coverage only; never imputed.",
+    "mid_game_substitutions": "Games where the same defending team used more than one distinct goalie_id.",
+    "shootouts": "period_type=SO events are excluded from regular samples.",
+    "blocked": "blocked-shot attempts are not location-binned as shot locations.",
+    "unknown": "Missing strength/shot_type/location are labeled unknown, never zero-filled as known."
+   },
+   "distinction": {
+    "team_defensive_exposure": "Use dig.player.shot_matchup for defending-team spatial exposure.",
+    "individual_goalie": "This surface counts only events with game_events.goalie_id matching the selected goalie."
+   },
+   "player_vs_goalie": {
+    "attempts": 8,
+    "shots_for_faced": 8,
+    "shots_on_goal": 5,
+    "goals_against": 0,
+    "saves": 5,
+    "missed": 3,
+    "blocked": 0,
+    "save_percentage": 1,
+    "observed_or_derived": "observed"
+   }
+  },
+  "coverage": {
+   "status": "partial",
+   "events_faced": 835,
+   "sog_plus_goal_attribution_share_in_sample": 0.9935,
+   "sog_plus_goal_total_in_sample": 33447,
+   "sog_plus_goal_with_goalie_id": 33229,
+   "events_missing_goalie_id": 18766,
+   "strength_known_share": 1,
+   "shot_type_known_share": 1,
+   "location_classified": 835,
+   "orientation_available": 835,
+   "location_unknown_or_blocked": 0,
+   "verified_platform_attribution_context": {
+    "population": "regular_season_sog_plus_goal",
+    "events_with_goalie_id": 30045,
+    "events_total": 30238,
+    "coverage_share": 0.9936,
+    "note": "Platform cohort context for qualification. Live responses report their own sample coverage."
+   },
+   "distinguish": {
+    "verified_zero": false,
+    "unavailable": false,
+    "partial_coverage": true,
+    "insufficient_comparison_cohort": false,
+    "small_sample_descriptive": false,
+    "unqualified_comparative_conclusion": true
+   }
+  },
+  "freshness": {
+   "as_of": "2026-12-27T06:01:06.244346+00:00",
+   "source": "game_events",
+   "stale": null,
+   "known": true,
+   "partial": true,
+   "request_at": null,
+   "computed_at": null,
+   "source_as_of": "2026-12-27T06:01:06.244346+00:00",
+   "cache_hit": null,
+   "sources": [
+    {
+     "table": "game_events",
+     "as_of": "2026-12-27T06:01:06.244346+00:00",
+     "known": true
+    }
+   ]
+  },
+  "computation_version": "dig-computation-v1",
+  "methodology": {
+   "ref": "goalie-intelligence-v1",
+   "sources": [
+    "game_events.goalie_id",
+    "normalized_games"
+   ],
+   "source_authority": "game_events.goalie_id",
+   "observed_or_derived": "observed",
+   "shot_events": [
+    "blocked-shot",
+    "goal",
+    "missed-shot",
+    "shot-on-goal"
+   ],
+   "location_geometry_version": "dig-shot-location-v1",
+   "location_geometry_note": "Mammoth Central bins on attack-normalized feet when orientation is recorded. Not NHL EDGE.",
+   "strength": "NHL situationCode mapped to even, power_play, shorthanded, empty_net, or unknown.",
+   "shot_type": "Stored shot_type when present; blocked and unknown labeled explicitly.",
+   "blocked_shots": "Counted separately; coordinates are not treated as the shot location.",
+   "empty_net": "Labeled via situationCode when a goalie slot is empty; not synthetic.",
+   "missing_goalie_attribution": "Never imputed. Coverage reports share of SOG+goal with goalie_id.",
+   "mid_game_substitutions": "Detected when one defending team used multiple goalie_id values in the same game.",
+   "shootouts": "period_type=SO excluded from regular samples.",
+   "historical_affiliation": "Catalog current_team vs historical_teams; event ledger remains point-in-time authority.",
+   "verified_platform_attribution_context": {
+    "population": "regular_season_sog_plus_goal",
+    "events_with_goalie_id": 30045,
+    "events_total": 30238,
+    "coverage_share": 0.9936,
+    "note": "Platform cohort context for qualification. Live responses report their own sample coverage."
+   },
+   "cutoff": "Completed regular-season games with America/Denver calendar date on or before the request cutoff.",
+   "execution": {
+    "cutoff_date": "2026-12-27",
+    "cutoff_zone": "America/Denver",
+    "rows_read": 69644,
+    "query_ms": 3851.4,
+    "eligible_events": 69322,
+    "excluded_events": 322,
+    "source": "game_events.goalie_id",
+    "elapsed_ms": 7.7
+   },
+   "does_not_establish": [
+    "expected goals",
+    "forecast",
+    "causal effect of a matchup",
+    "team defensive exposure equivalence",
+    "synthetic goalie attribution"
+   ]
+  },
+  "evidence": [
+   {
+    "source": "game_events",
+    "season": "20262027",
+    "goalie_id": 8476945,
+    "player_id": 8479318,
+    "source_authority": "game_events.goalie_id",
+    "observed_or_derived": "observed"
+   }
+  ],
+  "warnings": [
+   "Incomplete, future, non-regular, or post-cutoff games were excluded.",
+   "Individual goalie faced counts are not team defensive exposure.",
+   "Counts are stored shot events faced by goalie_id. They are not expected goals, a forecast, or a causal claim.",
+   "Empty-net, missing goalie_id, mid-game substitutions, and shootouts are labeled explicitly.",
+   "Historical affiliation on the goalie entity is catalog metadata; in-game team context stays on the event ledger."
+  ],
+  "omissions": [
+   "goalie_id_missing_on_some_shots",
+   "mid_game_goalie_substitutions_present"
+  ]
+ }
+}

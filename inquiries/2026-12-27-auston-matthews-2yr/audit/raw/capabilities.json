@@ -1,0 +1,659 @@
+{
+  "contract_version": "dig.v1",
+  "inventory_version": "dig-inventory-v1",
+  "counts": {
+    "operational_qualified": 32,
+    "registered_not_executable": 12,
+    "beta_qualified": 5,
+    "operational_limited": 11
+  },
+  "capabilities": [
+    {
+      "id": "command.team_matchup",
+      "kind": "command",
+      "status": "operational_qualified",
+      "external_status": "beta_qualified",
+      "executor": "team_profile_compare",
+      "answer_kind": "comparison",
+      "entity_requirements": [
+        "team_a",
+        "team_b"
+      ],
+      "evidence_kinds": [
+        "team",
+        "matrix"
+      ],
+      "dig_operation": "dig.intelligence.execute",
+      "notes": "Typed Command executor. Natural language is a separate adapter."
+    },
+    {
+      "id": "command.team_biggest_advantage",
+      "kind": "command",
+      "status": "operational_qualified",
+      "external_status": "beta_qualified",
+      "executor": "team_rank_delta",
+      "answer_kind": "ranked_findings",
+      "entity_requirements": [
+        "subject_team",
+        "comparison_team"
+      ],
+      "evidence_kinds": [
+        "team",
+        "matrix"
+      ],
+      "dig_operation": "dig.intelligence.execute",
+      "notes": "Typed Command executor. Natural language is a separate adapter."
+    },
+    {
+      "id": "command.team_head_to_head",
+      "kind": "command",
+      "status": "operational_qualified",
+      "external_status": "beta_qualified",
+      "executor": "team_head_to_head",
+      "answer_kind": "comparison",
+      "entity_requirements": [
+        "team_a",
+        "team_b"
+      ],
+      "evidence_kinds": [
+        "game",
+        "team"
+      ],
+      "dig_operation": "dig.intelligence.execute",
+      "notes": "Typed Command executor. Natural language is a separate adapter."
+    },
+    {
+      "id": "command.team_best_metrics",
+      "kind": "command",
+      "status": "operational_qualified",
+      "external_status": "beta_qualified",
+      "executor": "team_best_metrics",
+      "answer_kind": "ranked_findings",
+      "entity_requirements": [
+        "team"
+      ],
+      "evidence_kinds": [
+        "team",
+        "matrix"
+      ],
+      "dig_operation": "dig.intelligence.execute",
+      "notes": "Typed Command executor. Natural language is a separate adapter."
+    },
+    {
+      "id": "command.team_weakest_metrics",
+      "kind": "command",
+      "status": "operational_qualified",
+      "external_status": "beta_qualified",
+      "executor": "team_weakest_metrics",
+      "answer_kind": "ranked_findings",
+      "entity_requirements": [
+        "team"
+      ],
+      "evidence_kinds": [
+        "team",
+        "matrix"
+      ],
+      "dig_operation": "dig.intelligence.execute",
+      "notes": "Typed Command executor. Natural language is a separate adapter."
+    },
+    {
+      "id": "command.team_nearest_profiles",
+      "kind": "command",
+      "status": "operational_qualified",
+      "external_status": "beta_qualified",
+      "executor": "team_nearest_profiles",
+      "answer_kind": "ranked_findings",
+      "entity_requirements": [
+        "team"
+      ],
+      "evidence_kinds": [
+        "team",
+        "matrix"
+      ],
+      "dig_operation": "dig.intelligence.execute",
+      "notes": "Typed Command executor. Natural language is a separate adapter."
+    },
+    {
+      "id": "command.schedule_opening_difficulty",
+      "kind": "command",
+      "status": "operational_qualified",
+      "external_status": "beta_qualified",
+      "executor": "schedule_opening",
+      "answer_kind": "schedule_span",
+      "entity_requirements": [
+        "team"
+      ],
+      "evidence_kinds": [
+        "schedule"
+      ],
+      "dig_operation": "dig.intelligence.execute",
+      "notes": "Typed Command executor. Natural language is a separate adapter."
+    },
+    {
+      "id": "command.schedule_lowest_recovery",
+      "kind": "command",
+      "status": "operational_qualified",
+      "external_status": "beta_qualified",
+      "executor": "schedule_lowest_recovery",
+      "answer_kind": "schedule_span",
+      "entity_requirements": [
+        "team"
+      ],
+      "evidence_kinds": [
+        "schedule"
+      ],
+      "dig_operation": "dig.intelligence.execute",
+      "notes": "Typed Command executor. Natural language is a separate adapter."
+    },
+    {
+      "id": "command.schedule_relative_difficulty",
+      "kind": "command",
+      "status": "operational_qualified",
+      "external_status": "beta_qualified",
+      "executor": "schedule_relative",
+      "answer_kind": "schedule_span",
+      "entity_requirements": [
+        "team"
+      ],
+      "evidence_kinds": [
+        "schedule"
+      ],
+      "dig_operation": "dig.intelligence.execute",
+      "notes": "Typed Command executor. Natural language is a separate adapter."
+    },
+    {
+      "id": "command.game_deciding_factors",
+      "kind": "command",
+      "status": "operational_qualified",
+      "external_status": "beta_qualified",
+      "executor": "game_deciding_factors",
+      "answer_kind": "game_summary",
+      "entity_requirements": [
+        "team",
+        "game_id"
+      ],
+      "evidence_kinds": [
+        "game"
+      ],
+      "dig_operation": "dig.intelligence.execute",
+      "notes": "Typed Command executor. Natural language is a separate adapter."
+    },
+    {
+      "id": "command.game_goal_generation",
+      "kind": "command",
+      "status": "operational_qualified",
+      "external_status": "beta_qualified",
+      "executor": "game_goal_generation",
+      "answer_kind": "sequence",
+      "entity_requirements": [
+        "team",
+        "game_id"
+      ],
+      "evidence_kinds": [
+        "game",
+        "ice-trace"
+      ],
+      "dig_operation": "dig.intelligence.execute",
+      "notes": "Typed Command executor. Natural language is a separate adapter."
+    },
+    {
+      "id": "command.game_player_drivers",
+      "kind": "command",
+      "status": "operational_qualified",
+      "external_status": "beta_qualified",
+      "executor": "game_player_drivers",
+      "answer_kind": "ranked_findings",
+      "entity_requirements": [
+        "team",
+        "game_id"
+      ],
+      "evidence_kinds": [
+        "game",
+        "player"
+      ],
+      "dig_operation": "dig.intelligence.execute",
+      "notes": "Typed Command executor. Natural language is a separate adapter."
+    },
+    {
+      "id": "command.official_linesman_fighting_majors",
+      "kind": "command",
+      "status": "registered_not_executable",
+      "external_status": "unavailable",
+      "executor": "official_linesman_fighting_majors",
+      "answer_kind": "ranked_findings",
+      "entity_requirements": [
+        "official_id"
+      ],
+      "evidence_kinds": [
+        "official",
+        "game"
+      ],
+      "dig_operation": null,
+      "notes": "Typed Command executor. Natural language is a separate adapter."
+    },
+    {
+      "id": "command.fighting_intelligence_player",
+      "kind": "command",
+      "status": "registered_not_executable",
+      "external_status": "unavailable",
+      "executor": "fighting_intelligence_player",
+      "answer_kind": "ranked_findings",
+      "entity_requirements": [],
+      "evidence_kinds": [
+        "player"
+      ],
+      "dig_operation": null,
+      "notes": "Typed Command executor. Natural language is a separate adapter."
+    },
+    {
+      "id": "command.fighting_intelligence_team",
+      "kind": "command",
+      "status": "registered_not_executable",
+      "external_status": "unavailable",
+      "executor": "fighting_intelligence_team",
+      "answer_kind": "ranked_findings",
+      "entity_requirements": [],
+      "evidence_kinds": [
+        "team"
+      ],
+      "dig_operation": null,
+      "notes": "Typed Command executor. Natural language is a separate adapter."
+    },
+    {
+      "id": "command.fighting_intelligence_linesman_rates",
+      "kind": "command",
+      "status": "registered_not_executable",
+      "external_status": "unavailable",
+      "executor": "fighting_intelligence_linesman_rates",
+      "answer_kind": "ranked_findings",
+      "entity_requirements": [],
+      "evidence_kinds": [
+        "official",
+        "game"
+      ],
+      "dig_operation": null,
+      "notes": "Typed Command executor. Natural language is a separate adapter."
+    },
+    {
+      "id": "mammoth.command.use",
+      "kind": "entitlement",
+      "status": "operational_qualified",
+      "catalog_operational": true,
+      "label": "Basic Ask",
+      "external_default": "n/a",
+      "notes": ""
+    },
+    {
+      "id": "mammoth.command.advanced",
+      "kind": "entitlement",
+      "status": "operational_qualified",
+      "catalog_operational": true,
+      "label": "Advanced Ask",
+      "external_default": "n/a",
+      "notes": ""
+    },
+    {
+      "id": "mammoth.api.read",
+      "kind": "entitlement",
+      "status": "beta_qualified",
+      "catalog_operational": false,
+      "label": "Developer API",
+      "external_default": "disabled",
+      "notes": "Engine is implemented behind DIG_EXTERNAL_ENABLED. The entitlement catalog stays non-operational until a release gate flips it. No approved external read operation is ready for user credentials."
+    },
+    {
+      "id": "mammoth.dig.read",
+      "kind": "entitlement",
+      "status": "beta_qualified",
+      "catalog_operational": false,
+      "label": "Restricted DIG evidence",
+      "external_default": "disabled",
+      "notes": "Engine is implemented behind DIG_EXTERNAL_ENABLED. The entitlement catalog stays non-operational until a release gate flips it. Public Ice Trace stays open. No separate restricted DIG evidence operation is qualified."
+    },
+    {
+      "id": "mammoth.dig.execute",
+      "kind": "entitlement",
+      "status": "beta_qualified",
+      "catalog_operational": false,
+      "label": "DIG investigations",
+      "external_default": "disabled",
+      "notes": "Engine is implemented behind DIG_EXTERNAL_ENABLED. The entitlement catalog stays non-operational until a release gate flips it. No bounded DIG investigation engine is implemented."
+    },
+    {
+      "id": "mammoth.command.high_limits",
+      "kind": "entitlement",
+      "status": "operational_qualified",
+      "catalog_operational": true,
+      "label": "Higher Ask allowance",
+      "external_default": "n/a",
+      "notes": ""
+    },
+    {
+      "id": "dig.discovery",
+      "kind": "dig",
+      "status": "beta_qualified",
+      "external_default": "disabled",
+      "notes": "Capability, metric, contract, and entity discovery."
+    },
+    {
+      "id": "dig.team.profile",
+      "kind": "dig",
+      "status": "operational_qualified",
+      "external_status": "beta_qualified",
+      "notes": "Team profile via Command profile authority. Franchise populations are not combined."
+    },
+    {
+      "id": "dig.team.compare",
+      "kind": "dig",
+      "status": "operational_qualified",
+      "external_status": "beta_qualified",
+      "notes": "Typed team comparison. Same executor as command.team_matchup."
+    },
+    {
+      "id": "dig.player.profile",
+      "kind": "dig",
+      "status": "operational_limited",
+      "notes": "Identity from the player catalog. Season stat lines come from player_stats, then player_stat_summaries. A producer failure is adapter_failed, not missing source data."
+    },
+    {
+      "id": "dig.line.combos",
+      "kind": "dig",
+      "status": "operational_limited",
+      "mcp_tool": "mc_get_line_combos",
+      "notes": "Descriptive observed forward lines and defensive pairings. 5v5 or all strengths, same-core alternatives, WOWY, zone starts, score-state splits, on-ice Sh%/Sv%/PDO, and 5v5 deltas versus the team's own rates. Default game_type is regular season. Missing shift coverage is unavailable, not zero. Not RAPM, xG, or a lineup recommendation."
+    },
+    {
+      "id": "dig.player.shot_matchup",
+      "kind": "dig",
+      "status": "operational_limited",
+      "notes": "Descriptive season shot locations, defending-team exposure per eligible game, season overlap, and actual head-to-head shots. Orientation uses the recorded home defending side. Not expected goals or a forecast."
+    },
+    {
+      "id": "dig.player.goalie_matchup",
+      "kind": "dig",
+      "status": "operational_limited",
+      "notes": "Player-vs-goalie slice on first-class individual goalie intelligence (location, type, strength, GA/saves, coverage). Separate from team defensive exposure."
+    },
+    {
+      "id": "dig.goalie.intelligence",
+      "kind": "dig",
+      "status": "operational_limited",
+      "notes": "First-class individual goaltender season intelligence via game_events.goalie_id. Handles EN, missing attribution, substitutions, shootouts. Descriptive only."
+    },
+    {
+      "id": "dig.game.summary",
+      "kind": "dig",
+      "status": "operational_limited",
+      "notes": "Paginated game events with total/returned/has_more/next_cursor. Continuation cursors require a snapshot token. starts_at prefers start_time_utc. No fabricated events or clocks. Empty unverified ledgers are not verified zeros."
+    },
+    {
+      "id": "dig.games.batch",
+      "kind": "dig",
+      "status": "operational_limited",
+      "notes": "Bounded batch of up to 20 game summaries. Does not weaken rate limits."
+    },
+    {
+      "id": "dig.schedule.pressure",
+      "kind": "dig",
+      "status": "operational_limited",
+      "notes": "Delegates to Schedule Pressure. Travel figures are estimates. Failure is unavailable, not zero. Inspected window includes game_id rows."
+    },
+    {
+      "id": "dig.team.games",
+      "kind": "dig",
+      "status": "operational_limited",
+      "notes": "Compact team game log with game ids, SOG, and optional period splits. Shootout events stay separate. Missing SOG stays null."
+    },
+    {
+      "id": "dig.team.roster",
+      "kind": "dig",
+      "status": "operational_limited",
+      "notes": "Active roster player ids and optional season lines from team_rosters and player_stat_summaries."
+    },
+    {
+      "id": "dig.matchup.brief",
+      "kind": "dig",
+      "status": "operational_limited",
+      "notes": "Pregame matchup brief from Mammoth Central tables only. Compact slices stay under the MCP payload cap."
+    },
+    {
+      "id": "dig.matrix.board",
+      "kind": "dig",
+      "status": "operational_qualified",
+      "external_status": "beta_qualified",
+      "notes": "Plots profile values with Metric Authority direction. Missing values are omitted."
+    },
+    {
+      "id": "dig.intelligence.ask",
+      "kind": "dig",
+      "status": "operational_qualified",
+      "external_status": "beta_qualified",
+      "notes": "Natural-language adapter over the Command classifier. No model call."
+    },
+    {
+      "id": "mcp.public",
+      "kind": "transport",
+      "status": "beta_qualified",
+      "external_default": "disabled",
+      "notes": "Remote MCP over DIG. Operator agent MCP is a different private route."
+    },
+    {
+      "id": "dig.officiating.game_assignment",
+      "kind": "dig",
+      "status": "registered_not_executable",
+      "external_status": "registered_not_executable",
+      "external_default": "disabled",
+      "admission_flag": "DIG_OFFICIATING_MCP_ENABLED",
+      "mcp_tool": "mc_get_game_officials",
+      "notes": "Published crew assignment. Implemented; external MCP default off pending admission. Not individual call attribution."
+    },
+    {
+      "id": "dig.penalty.game",
+      "kind": "dig",
+      "status": "registered_not_executable",
+      "external_status": "registered_not_executable",
+      "external_default": "disabled",
+      "admission_flag": "DIG_OFFICIATING_MCP_ENABLED",
+      "mcp_tool": "mc_get_game_penalties",
+      "notes": "Game Penalty Intelligence via penalty_surface_service. External MCP default off pending admission."
+    },
+    {
+      "id": "dig.officiating.official_dossier",
+      "kind": "dig",
+      "status": "registered_not_executable",
+      "external_status": "registered_not_executable",
+      "external_default": "disabled",
+      "admission_flag": "DIG_OFFICIATING_MCP_ENABLED",
+      "mcp_tool": "mc_get_official_dossier",
+      "notes": "Official dossier. External MCP default off pending admission."
+    },
+    {
+      "id": "dig.officiating.official_compare",
+      "kind": "dig",
+      "status": "registered_not_executable",
+      "external_status": "registered_not_executable",
+      "external_default": "disabled",
+      "admission_flag": "DIG_OFFICIATING_MCP_ENABLED",
+      "mcp_tool": "mc_compare_officials",
+      "notes": "Official Compare. External MCP default off pending admission."
+    },
+    {
+      "id": "dig.officiating.official_team",
+      "kind": "dig",
+      "status": "registered_not_executable",
+      "external_status": "registered_not_executable",
+      "external_default": "disabled",
+      "admission_flag": "DIG_OFFICIATING_MCP_ENABLED",
+      "mcp_tool": "mc_get_official_team_relationship",
+      "notes": "Official×Team descriptive relationship. External MCP default off pending admission."
+    },
+    {
+      "id": "dig.officiating.game_briefing",
+      "kind": "dig",
+      "status": "registered_not_executable",
+      "external_status": "registered_not_executable",
+      "external_default": "disabled",
+      "admission_flag": "DIG_OFFICIATING_MCP_ENABLED",
+      "mcp_tool": "mc_get_game_officiating_briefing",
+      "notes": "Game-scoped composite officiating briefing for executive MCP acceptance. Reuses officiating_scouting. Context-adjusted/causal stay unpublished. External MCP default off pending admission."
+    },
+    {
+      "id": "dig.officiating.linesman_fighting_majors",
+      "kind": "dig",
+      "status": "registered_not_executable",
+      "external_status": "registered_not_executable",
+      "external_default": "disabled",
+      "admission_flag": "DIG_OFFICIATING_MCP_ENABLED",
+      "mcp_tool": "mc_get_linesman_fighting_majors",
+      "notes": "Descriptive linesman fighting majors and fight stoppages in games worked. External MCP default off pending admission."
+    },
+    {
+      "id": "dig.fighting.intelligence",
+      "kind": "dig",
+      "status": "registered_not_executable",
+      "external_status": "registered_not_executable",
+      "external_default": "disabled",
+      "admission_flag": "DIG_OFFICIATING_MCP_ENABLED",
+      "mcp_tool": "mc_get_fighting_intelligence",
+      "notes": "Descriptive player, team, and linesman/crew fighting intelligence. External MCP default off pending admission."
+    },
+    {
+      "id": "metric.goals_for_per_game",
+      "kind": "metric",
+      "status": "operational_qualified",
+      "key": "goals_for_per_game",
+      "direction": "high",
+      "unit": "goals / game",
+      "missing": "omit",
+      "notes": "Canonical Metric Authority projection. Missing values are omitted."
+    },
+    {
+      "id": "metric.goals_against_per_game",
+      "kind": "metric",
+      "status": "operational_qualified",
+      "key": "goals_against_per_game",
+      "direction": "low",
+      "unit": "goals against / game",
+      "missing": "omit",
+      "notes": "Canonical Metric Authority projection. Missing values are omitted."
+    },
+    {
+      "id": "metric.shots_for_per_game",
+      "kind": "metric",
+      "status": "operational_qualified",
+      "key": "shots_for_per_game",
+      "direction": "high",
+      "unit": "shots / game",
+      "missing": "omit",
+      "notes": "Canonical Metric Authority projection. Missing values are omitted."
+    },
+    {
+      "id": "metric.shots_against_per_game",
+      "kind": "metric",
+      "status": "operational_qualified",
+      "key": "shots_against_per_game",
+      "direction": "low",
+      "unit": "shots against / game",
+      "missing": "omit",
+      "notes": "Canonical Metric Authority projection. Missing values are omitted."
+    },
+    {
+      "id": "metric.shooting_pct",
+      "kind": "metric",
+      "status": "operational_qualified",
+      "key": "shooting_pct",
+      "direction": "high",
+      "unit": "shooting percent",
+      "missing": "omit",
+      "notes": "Canonical Metric Authority projection. Missing values are omitted."
+    },
+    {
+      "id": "metric.power_play_pct",
+      "kind": "metric",
+      "status": "operational_qualified",
+      "key": "power_play_pct",
+      "direction": "high",
+      "unit": "power-play percent",
+      "missing": "omit",
+      "notes": "Canonical Metric Authority projection. Missing values are omitted."
+    },
+    {
+      "id": "metric.penalty_kill_pct",
+      "kind": "metric",
+      "status": "operational_qualified",
+      "key": "penalty_kill_pct",
+      "direction": "high",
+      "unit": "penalty-kill percent",
+      "missing": "omit",
+      "notes": "Canonical Metric Authority projection. Missing values are omitted."
+    },
+    {
+      "id": "metric.shutouts",
+      "kind": "metric",
+      "status": "operational_qualified",
+      "key": "shutouts",
+      "direction": "high",
+      "unit": "games",
+      "missing": "omit",
+      "notes": "Canonical Metric Authority projection. Missing values are omitted."
+    },
+    {
+      "id": "metric.team_save_percentage",
+      "kind": "metric",
+      "status": "operational_qualified",
+      "key": "team_save_percentage",
+      "direction": "high",
+      "unit": "save percentage",
+      "missing": "omit",
+      "notes": "Canonical Metric Authority projection. Missing values are omitted."
+    },
+    {
+      "id": "metric.travel_miles",
+      "kind": "metric",
+      "status": "operational_qualified",
+      "key": "travel_miles",
+      "direction": "low",
+      "unit": "miles",
+      "missing": "omit",
+      "notes": "Canonical Metric Authority projection. Missing values are omitted."
+    },
+    {
+      "id": "metric.back_to_backs",
+      "kind": "metric",
+      "status": "operational_qualified",
+      "key": "back_to_backs",
+      "direction": "low",
+      "unit": "games",
+      "missing": "omit",
+      "notes": "Canonical Metric Authority projection. Missing values are omitted."
+    },
+    {
+      "id": "metric.median_recovery_hours",
+      "kind": "metric",
+      "status": "operational_qualified",
+      "key": "median_recovery_hours",
+      "direction": "high",
+      "unit": "hours",
+      "missing": "omit",
+      "notes": "Canonical Metric Authority projection. Missing values are omitted."
+    },
+    {
+      "id": "metric.rest_disadvantages",
+      "kind": "metric",
+      "status": "operational_qualified",
+      "key": "rest_disadvantages",
+      "direction": "low",
+      "unit": "games",
+      "missing": "omit",
+      "notes": "Canonical Metric Authority projection. Missing values are omitted."
+    }
+  ],
+  "rules": [
+    "Unknown is not zero.",
+    "A registry entry is not evidence that an operation executes.",
+    "External DIG, MCP, and credential issuance default off and are forced off in production.",
+    "Full product access does not grant mammoth.api.read or DIG scopes.",
+    "Franchise history is not silently merged into the current club."
+  ],
+  "cial_omitted": true
+}

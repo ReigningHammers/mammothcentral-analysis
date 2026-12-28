@@ -1,0 +1,1992 @@
+{
+ "20252026": {
+  "contract_version": "dig.v1",
+  "capability_id": "dig.player.profile.batch",
+  "request_id": "mcp-93a37382f87d48e7969c409647d81bf0",
+  "entities": [],
+  "arguments": {
+   "player_ids": [
+    "8485366",
+    "8483431",
+    "8477493",
+    "8479318",
+    "8478403",
+    "8471675"
+   ],
+   "season": "20252026"
+  },
+  "result": {
+   "players": [
+    {
+     "contract_version": "dig.v1",
+     "capability_id": "dig.player.profile",
+     "request_id": "mcp-93a37382f87d48e7969c409647d81bf0-8485366",
+     "entities": [
+      {
+       "canonical_id": "player:8485366",
+       "kind": "player",
+       "ref": "8485366",
+       "display": "Matthew Schaefer",
+       "position": "D",
+       "position_group": "skater",
+       "current_team": "NYI",
+       "historical_teams": [],
+       "operations": [
+        "profile"
+       ],
+       "coverage": {
+        "identity": "complete",
+        "statistics": "available"
+       },
+       "source": "db"
+      }
+     ],
+     "arguments": {
+      "player_id": 8485366,
+      "season": "20252026",
+      "position": "D"
+     },
+     "result": {
+      "identity": {
+       "canonical_id": "player:8485366",
+       "kind": "player",
+       "ref": "8485366",
+       "display": "Matthew Schaefer",
+       "position": "D",
+       "position_group": "skater",
+       "current_team": "NYI",
+       "historical_teams": [],
+       "operations": [
+        "profile"
+       ],
+       "coverage": {
+        "identity": "complete",
+        "statistics": "available"
+       },
+       "source": "db"
+      },
+      "statistics": {
+       "player_id": 8485366,
+       "team_id": 2,
+       "team_abbrev": null,
+       "season": "20252026",
+       "games_played": 82,
+       "goals": 23,
+       "assists": 36,
+       "points": 59,
+       "shots": 222,
+       "toi_seconds": 1481,
+       "player_name": "Matthew Schaefer",
+       "position_code": "D",
+       "game_type": "regular",
+       "save_percentage": null,
+       "saves": null,
+       "shots_against": null,
+       "goals_against": null,
+       "starts": null,
+       "shooting_pct": 10.4,
+       "updated_at": "2026-12-22T02:19:47.626584+00:00",
+       "source_table": "player_stats",
+       "population": "skater_season",
+       "goalie_population": "not_applicable",
+       "metric_units": {
+        "save_percentage": "ratio_0_1",
+        "shooting_pct": "percent_0_100",
+        "toi_seconds": "seconds"
+       }
+      },
+      "position": "D"
+     },
+     "coverage": {
+      "metrics": {
+       "saves": {
+        "status": "not_applicable"
+       },
+       "shots_against": {
+        "status": "not_applicable"
+       },
+       "goals_against": {
+        "status": "not_applicable"
+       },
+       "save_percentage": {
+        "status": "not_applicable"
+       },
+       "starts": {
+        "status": "not_applicable"
+       },
+       "games_started": {
+        "status": "not_applicable"
+       },
+       "goals": {
+        "status": "published",
+        "value": 23
+       },
+       "assists": {
+        "status": "published",
+        "value": 36
+       },
+       "points": {
+        "status": "published",
+        "value": 59
+       },
+       "shots": {
+        "status": "published",
+        "value": 222
+       }
+      },
+      "status": "complete",
+      "distinguish": {
+       "verified_zero": false,
+       "unavailable": false,
+       "partial_coverage": false,
+       "insufficient_comparison_cohort": false,
+       "small_sample_descriptive": false,
+       "unqualified_comparative_conclusion": false
+      }
+     },
+     "freshness": {
+      "as_of": "2026-12-22T02:19:47.626584+00:00",
+      "source": "player_stats",
+      "stale": null,
+      "known": true,
+      "partial": false,
+      "request_at": "2026-12-27T19:25:03.614505+00:00",
+      "computed_at": "2026-12-27T19:25:03.614505+00:00",
+      "source_as_of": "2026-12-22T02:19:47.626584+00:00",
+      "cache_hit": true,
+      "sources": [
+       {
+        "table": "player_stats",
+        "as_of": "2026-12-22T02:19:47.626584+00:00",
+        "known": true
+       }
+      ]
+     },
+     "computation_version": "dig-computation-v1",
+     "methodology": {
+      "ref": "player-season-v1",
+      "sources": [
+       "player_stats",
+       "player_stat_summaries"
+      ]
+     },
+     "evidence": [
+      {
+       "source": "player_season",
+       "player_id": 8485366,
+       "season": "20252026"
+      }
+     ],
+     "warnings": [],
+     "omissions": []
+    },
+    {
+     "contract_version": "dig.v1",
+     "capability_id": "dig.player.profile",
+     "request_id": "mcp-93a37382f87d48e7969c409647d81bf0-8483431",
+     "entities": [
+      {
+       "canonical_id": "player:8483431",
+       "kind": "player",
+       "ref": "8483431",
+       "display": "Logan Cooley",
+       "position": "C",
+       "position_group": "skater",
+       "current_team": "UTA",
+       "historical_teams": [],
+       "operations": [
+        "profile"
+       ],
+       "coverage": {
+        "identity": "complete",
+        "statistics": "available"
+       },
+       "source": "seed+db"
+      }
+     ],
+     "arguments": {
+      "player_id": 8483431,
+      "season": "20252026",
+      "position": "C"
+     },
+     "result": {
+      "identity": {
+       "canonical_id": "player:8483431",
+       "kind": "player",
+       "ref": "8483431",
+       "display": "Logan Cooley",
+       "position": "C",
+       "position_group": "skater",
+       "current_team": "UTA",
+       "historical_teams": [],
+       "operations": [
+        "profile"
+       ],
+       "coverage": {
+        "identity": "complete",
+        "statistics": "available"
+       },
+       "source": "seed+db"
+      },
+      "statistics": {
+       "player_id": 8483431,
+       "team_id": 68,
+       "team_abbrev": null,
+       "season": "20252026",
+       "games_played": 54,
+       "goals": 24,
+       "assists": 19,
+       "points": 43,
+       "shots": 102,
+       "toi_seconds": 1040,
+       "player_name": "Logan Cooley",
+       "position_code": "C",
+       "game_type": "regular",
+       "save_percentage": null,
+       "saves": null,
+       "shots_against": null,
+       "goals_against": null,
+       "starts": null,
+       "shooting_pct": 23.5,
+       "updated_at": "2026-12-22T02:19:47.626584+00:00",
+       "source_table": "player_stats",
+       "population": "skater_season",
+       "goalie_population": "not_applicable",
+       "metric_units": {
+        "save_percentage": "ratio_0_1",
+        "shooting_pct": "percent_0_100",
+        "toi_seconds": "seconds"
+       }
+      },
+      "position": "C"
+     },
+     "coverage": {
+      "metrics": {
+       "saves": {
+        "status": "not_applicable"
+       },
+       "shots_against": {
+        "status": "not_applicable"
+       },
+       "goals_against": {
+        "status": "not_applicable"
+       },
+       "save_percentage": {
+        "status": "not_applicable"
+       },
+       "starts": {
+        "status": "not_applicable"
+       },
+       "games_started": {
+        "status": "not_applicable"
+       },
+       "goals": {
+        "status": "published",
+        "value": 24
+       },
+       "assists": {
+        "status": "published",
+        "value": 19
+       },
+       "points": {
+        "status": "published",
+        "value": 43
+       },
+       "shots": {
+        "status": "published",
+        "value": 102
+       }
+      },
+      "status": "complete",
+      "distinguish": {
+       "verified_zero": false,
+       "unavailable": false,
+       "partial_coverage": false,
+       "insufficient_comparison_cohort": false,
+       "small_sample_descriptive": false,
+       "unqualified_comparative_conclusion": false
+      }
+     },
+     "freshness": {
+      "as_of": "2026-12-22T02:19:47.626584+00:00",
+      "source": "player_stats",
+      "stale": null,
+      "known": true,
+      "partial": false,
+      "request_at": "2026-12-27T19:25:03.615381+00:00",
+      "computed_at": "2026-12-27T19:25:03.615381+00:00",
+      "source_as_of": "2026-12-22T02:19:47.626584+00:00",
+      "cache_hit": true,
+      "sources": [
+       {
+        "table": "player_stats",
+        "as_of": "2026-12-22T02:19:47.626584+00:00",
+        "known": true
+       }
+      ]
+     },
+     "computation_version": "dig-computation-v1",
+     "methodology": {
+      "ref": "player-season-v1",
+      "sources": [
+       "player_stats",
+       "player_stat_summaries"
+      ]
+     },
+     "evidence": [
+      {
+       "source": "player_season",
+       "player_id": 8483431,
+       "season": "20252026"
+      }
+     ],
+     "warnings": [],
+     "omissions": []
+    },
+    {
+     "contract_version": "dig.v1",
+     "capability_id": "dig.player.profile",
+     "request_id": "mcp-93a37382f87d48e7969c409647d81bf0-8477493",
+     "entities": [
+      {
+       "canonical_id": "player:8477493",
+       "kind": "player",
+       "ref": "8477493",
+       "display": "Aleksander Barkov",
+       "position": "C",
+       "position_group": "skater",
+       "current_team": "FLA",
+       "historical_teams": [],
+       "operations": [
+        "profile"
+       ],
+       "coverage": {
+        "identity": "complete",
+        "statistics": "available"
+       },
+       "source": "seed+db"
+      }
+     ],
+     "arguments": {
+      "player_id": 8477493,
+      "season": "20252026",
+      "position": "C"
+     },
+     "result": {
+      "identity": {
+       "canonical_id": "player:8477493",
+       "kind": "player",
+       "ref": "8477493",
+       "display": "Aleksander Barkov",
+       "position": "C",
+       "position_group": "skater",
+       "current_team": "FLA",
+       "historical_teams": [],
+       "operations": [
+        "profile"
+       ],
+       "coverage": {
+        "identity": "complete",
+        "statistics": "available"
+       },
+       "source": "seed+db"
+      },
+      "statistics": null,
+      "position": "C"
+     },
+     "coverage": {
+      "metrics": {},
+      "status": "partial",
+      "distinguish": {
+       "verified_zero": false,
+       "unavailable": true,
+       "partial_coverage": true,
+       "insufficient_comparison_cohort": false,
+       "small_sample_descriptive": false,
+       "unqualified_comparative_conclusion": false
+      }
+     },
+     "freshness": {
+      "as_of": null,
+      "source": "player_season",
+      "stale": null,
+      "known": false,
+      "partial": true,
+      "request_at": "2026-12-27T19:25:03.615935+00:00",
+      "computed_at": "2026-12-27T19:25:03.615935+00:00",
+      "source_as_of": null,
+      "cache_hit": true,
+      "sources": [
+       {
+        "table": "player_season",
+        "as_of": null,
+        "known": false
+       }
+      ]
+     },
+     "computation_version": "dig-computation-v1",
+     "methodology": {
+      "ref": "player-season-v1",
+      "sources": [
+       "player_stats",
+       "player_stat_summaries"
+      ]
+     },
+     "evidence": [],
+     "warnings": [],
+     "omissions": [
+      "season_statistics_not_in_catalog"
+     ]
+    },
+    {
+     "contract_version": "dig.v1",
+     "capability_id": "dig.player.profile",
+     "request_id": "mcp-93a37382f87d48e7969c409647d81bf0-8479318",
+     "entities": [
+      {
+       "canonical_id": "player:8479318",
+       "kind": "player",
+       "ref": "8479318",
+       "display": "Auston Matthews",
+       "position": "C",
+       "position_group": "skater",
+       "current_team": "TOR",
+       "historical_teams": [],
+       "operations": [
+        "profile"
+       ],
+       "coverage": {
+        "identity": "complete",
+        "statistics": "available"
+       },
+       "source": "seed+db"
+      }
+     ],
+     "arguments": {
+      "player_id": 8479318,
+      "season": "20252026",
+      "position": "C"
+     },
+     "result": {
+      "identity": {
+       "canonical_id": "player:8479318",
+       "kind": "player",
+       "ref": "8479318",
+       "display": "Auston Matthews",
+       "position": "C",
+       "position_group": "skater",
+       "current_team": "TOR",
+       "historical_teams": [],
+       "operations": [
+        "profile"
+       ],
+       "coverage": {
+        "identity": "complete",
+        "statistics": "available"
+       },
+       "source": "seed+db"
+      },
+      "statistics": {
+       "player_id": 8479318,
+       "team_id": 10,
+       "team_abbrev": null,
+       "season": "20252026",
+       "games_played": 60,
+       "goals": 27,
+       "assists": 26,
+       "points": 53,
+       "shots": 227,
+       "toi_seconds": 1248,
+       "player_name": "Auston Matthews",
+       "position_code": "C",
+       "game_type": "regular",
+       "save_percentage": null,
+       "saves": null,
+       "shots_against": null,
+       "goals_against": null,
+       "starts": null,
+       "shooting_pct": 11.9,
+       "updated_at": "2026-12-22T02:19:47.626584+00:00",
+       "source_table": "player_stats",
+       "population": "skater_season",
+       "goalie_population": "not_applicable",
+       "metric_units": {
+        "save_percentage": "ratio_0_1",
+        "shooting_pct": "percent_0_100",
+        "toi_seconds": "seconds"
+       }
+      },
+      "position": "C"
+     },
+     "coverage": {
+      "metrics": {
+       "saves": {
+        "status": "not_applicable"
+       },
+       "shots_against": {
+        "status": "not_applicable"
+       },
+       "goals_against": {
+        "status": "not_applicable"
+       },
+       "save_percentage": {
+        "status": "not_applicable"
+       },
+       "starts": {
+        "status": "not_applicable"
+       },
+       "games_started": {
+        "status": "not_applicable"
+       },
+       "goals": {
+        "status": "published",
+        "value": 27
+       },
+       "assists": {
+        "status": "published",
+        "value": 26
+       },
+       "points": {
+        "status": "published",
+        "value": 53
+       },
+       "shots": {
+        "status": "published",
+        "value": 227
+       }
+      },
+      "status": "complete",
+      "distinguish": {
+       "verified_zero": false,
+       "unavailable": false,
+       "partial_coverage": false,
+       "insufficient_comparison_cohort": false,
+       "small_sample_descriptive": false,
+       "unqualified_comparative_conclusion": false
+      }
+     },
+     "freshness": {
+      "as_of": "2026-12-22T02:19:47.626584+00:00",
+      "source": "player_stats",
+      "stale": null,
+      "known": true,
+      "partial": false,
+      "request_at": "2026-12-27T19:25:03.616805+00:00",
+      "computed_at": "2026-12-27T19:25:03.616805+00:00",
+      "source_as_of": "2026-12-22T02:19:47.626584+00:00",
+      "cache_hit": true,
+      "sources": [
+       {
+        "table": "player_stats",
+        "as_of": "2026-12-22T02:19:47.626584+00:00",
+        "known": true
+       }
+      ]
+     },
+     "computation_version": "dig-computation-v1",
+     "methodology": {
+      "ref": "player-season-v1",
+      "sources": [
+       "player_stats",
+       "player_stat_summaries"
+      ]
+     },
+     "evidence": [
+      {
+       "source": "player_season",
+       "player_id": 8479318,
+       "season": "20252026"
+      }
+     ],
+     "warnings": [],
+     "omissions": []
+    },
+    {
+     "contract_version": "dig.v1",
+     "capability_id": "dig.player.profile",
+     "request_id": "mcp-93a37382f87d48e7969c409647d81bf0-8478403",
+     "entities": [
+      {
+       "canonical_id": "player:8478403",
+       "kind": "player",
+       "ref": "8478403",
+       "display": "Jack Eichel",
+       "position": "C",
+       "position_group": "skater",
+       "current_team": "VGK",
+       "historical_teams": [],
+       "operations": [
+        "profile"
+       ],
+       "coverage": {
+        "identity": "complete",
+        "statistics": "available"
+       },
+       "source": "db"
+      }
+     ],
+     "arguments": {
+      "player_id": 8478403,
+      "season": "20252026",
+      "position": "C"
+     },
+     "result": {
+      "identity": {
+       "canonical_id": "player:8478403",
+       "kind": "player",
+       "ref": "8478403",
+       "display": "Jack Eichel",
+       "position": "C",
+       "position_group": "skater",
+       "current_team": "VGK",
+       "historical_teams": [],
+       "operations": [
+        "profile"
+       ],
+       "coverage": {
+        "identity": "complete",
+        "statistics": "available"
+       },
+       "source": "db"
+      },
+      "statistics": {
+       "player_id": 8478403,
+       "team_id": 54,
+       "team_abbrev": null,
+       "season": "20252026",
+       "games_played": 74,
+       "goals": 27,
+       "assists": 63,
+       "points": 90,
+       "shots": 260,
+       "toi_seconds": 1272,
+       "player_name": "Jack Eichel",
+       "position_code": "C",
+       "game_type": "regular",
+       "save_percentage": null,
+       "saves": null,
+       "shots_against": null,
+       "goals_against": null,
+       "starts": null,
+       "shooting_pct": 10.4,
+       "updated_at": "2026-12-22T02:19:47.626584+00:00",
+       "source_table": "player_stats",
+       "population": "skater_season",
+       "goalie_population": "not_applicable",
+       "metric_units": {
+        "save_percentage": "ratio_0_1",
+        "shooting_pct": "percent_0_100",
+        "toi_seconds": "seconds"
+       }
+      },
+      "position": "C"
+     },
+     "coverage": {
+      "metrics": {
+       "saves": {
+        "status": "not_applicable"
+       },
+       "shots_against": {
+        "status": "not_applicable"
+       },
+       "goals_against": {
+        "status": "not_applicable"
+       },
+       "save_percentage": {
+        "status": "not_applicable"
+       },
+       "starts": {
+        "status": "not_applicable"
+       },
+       "games_started": {
+        "status": "not_applicable"
+       },
+       "goals": {
+        "status": "published",
+        "value": 27
+       },
+       "assists": {
+        "status": "published",
+        "value": 63
+       },
+       "points": {
+        "status": "published",
+        "value": 90
+       },
+       "shots": {
+        "status": "published",
+        "value": 260
+       }
+      },
+      "status": "complete",
+      "distinguish": {
+       "verified_zero": false,
+       "unavailable": false,
+       "partial_coverage": false,
+       "insufficient_comparison_cohort": false,
+       "small_sample_descriptive": false,
+       "unqualified_comparative_conclusion": false
+      }
+     },
+     "freshness": {
+      "as_of": "2026-12-22T02:19:47.626584+00:00",
+      "source": "player_stats",
+      "stale": null,
+      "known": true,
+      "partial": false,
+      "request_at": "2026-12-27T19:25:03.617711+00:00",
+      "computed_at": "2026-12-27T19:25:03.617711+00:00",
+      "source_as_of": "2026-12-22T02:19:47.626584+00:00",
+      "cache_hit": true,
+      "sources": [
+       {
+        "table": "player_stats",
+        "as_of": "2026-12-22T02:19:47.626584+00:00",
+        "known": true
+       }
+      ]
+     },
+     "computation_version": "dig-computation-v1",
+     "methodology": {
+      "ref": "player-season-v1",
+      "sources": [
+       "player_stats",
+       "player_stat_summaries"
+      ]
+     },
+     "evidence": [
+      {
+       "source": "player_season",
+       "player_id": 8478403,
+       "season": "20252026"
+      }
+     ],
+     "warnings": [],
+     "omissions": []
+    },
+    {
+     "contract_version": "dig.v1",
+     "capability_id": "dig.player.profile",
+     "request_id": "mcp-93a37382f87d48e7969c409647d81bf0-8471675",
+     "entities": [
+      {
+       "canonical_id": "player:8471675",
+       "kind": "player",
+       "ref": "8471675",
+       "display": "Sidney Crosby",
+       "position": "C",
+       "position_group": "skater",
+       "current_team": "PIT",
+       "historical_teams": [],
+       "operations": [
+        "profile"
+       ],
+       "coverage": {
+        "identity": "complete",
+        "statistics": "available"
+       },
+       "source": "seed+db"
+      }
+     ],
+     "arguments": {
+      "player_id": 8471675,
+      "season": "20252026",
+      "position": "C"
+     },
+     "result": {
+      "identity": {
+       "canonical_id": "player:8471675",
+       "kind": "player",
+       "ref": "8471675",
+       "display": "Sidney Crosby",
+       "position": "C",
+       "position_group": "skater",
+       "current_team": "PIT",
+       "historical_teams": [],
+       "operations": [
+        "profile"
+       ],
+       "coverage": {
+        "identity": "complete",
+        "statistics": "available"
+       },
+       "source": "seed+db"
+      },
+      "statistics": {
+       "player_id": 8471675,
+       "team_id": 5,
+       "team_abbrev": null,
+       "season": "20252026",
+       "games_played": 68,
+       "goals": 29,
+       "assists": 45,
+       "points": 74,
+       "shots": 160,
+       "toi_seconds": 1154,
+       "player_name": "Sidney Crosby",
+       "position_code": "C",
+       "game_type": "regular",
+       "save_percentage": null,
+       "saves": null,
+       "shots_against": null,
+       "goals_against": null,
+       "starts": null,
+       "shooting_pct": 18.1,
+       "updated_at": "2026-12-22T02:19:47.626584+00:00",
+       "source_table": "player_stats",
+       "population": "skater_season",
+       "goalie_population": "not_applicable",
+       "metric_units": {
+        "save_percentage": "ratio_0_1",
+        "shooting_pct": "percent_0_100",
+        "toi_seconds": "seconds"
+       }
+      },
+      "position": "C"
+     },
+     "coverage": {
+      "metrics": {
+       "saves": {
+        "status": "not_applicable"
+       },
+       "shots_against": {
+        "status": "not_applicable"
+       },
+       "goals_against": {
+        "status": "not_applicable"
+       },
+       "save_percentage": {
+        "status": "not_applicable"
+       },
+       "starts": {
+        "status": "not_applicable"
+       },
+       "games_started": {
+        "status": "not_applicable"
+       },
+       "goals": {
+        "status": "published",
+        "value": 29
+       },
+       "assists": {
+        "status": "published",
+        "value": 45
+       },
+       "points": {
+        "status": "published",
+        "value": 74
+       },
+       "shots": {
+        "status": "published",
+        "value": 160
+       }
+      },
+      "status": "complete",
+      "distinguish": {
+       "verified_zero": false,
+       "unavailable": false,
+       "partial_coverage": false,
+       "insufficient_comparison_cohort": false,
+       "small_sample_descriptive": false,
+       "unqualified_comparative_conclusion": false
+      }
+     },
+     "freshness": {
+      "as_of": "2026-12-22T02:19:47.626584+00:00",
+      "source": "player_stats",
+      "stale": null,
+      "known": true,
+      "partial": false,
+      "request_at": "2026-12-27T19:25:03.618695+00:00",
+      "computed_at": "2026-12-27T19:25:03.618695+00:00",
+      "source_as_of": "2026-12-22T02:19:47.626584+00:00",
+      "cache_hit": true,
+      "sources": [
+       {
+        "table": "player_stats",
+        "as_of": "2026-12-22T02:19:47.626584+00:00",
+        "known": true
+       }
+      ]
+     },
+     "computation_version": "dig-computation-v1",
+     "methodology": {
+      "ref": "player-season-v1",
+      "sources": [
+       "player_stats",
+       "player_stat_summaries"
+      ]
+     },
+     "evidence": [
+      {
+       "source": "player_season",
+       "player_id": 8471675,
+       "season": "20252026"
+      }
+     ],
+     "warnings": [],
+     "omissions": []
+    }
+   ],
+   "returned": 6
+  },
+  "coverage": {
+   "status": "partial"
+  },
+  "freshness": {
+   "as_of": null,
+   "source": "player_season",
+   "stale": null,
+   "known": false,
+   "partial": true,
+   "request_at": "2026-12-27T19:25:03.618736+00:00",
+   "computed_at": "2026-12-27T19:25:03.618736+00:00",
+   "source_as_of": null,
+   "cache_hit": false,
+   "sources": [
+    {
+     "table": "player_season",
+     "as_of": null,
+     "known": false
+    }
+   ]
+  },
+  "computation_version": "dig-computation-v1",
+  "methodology": {
+   "ref": "player-season-batch-v1",
+   "max_ids": 25
+  },
+  "evidence": [],
+  "warnings": [],
+  "omissions": []
+ },
+ "20262027": {
+  "contract_version": "dig.v1",
+  "capability_id": "dig.player.profile.batch",
+  "request_id": "mcp-3b65c3d55d704d94bc6027b469971379",
+  "entities": [],
+  "arguments": {
+   "player_ids": [
+    "8485366",
+    "8483431",
+    "8477493",
+    "8479318",
+    "8478403",
+    "8471675"
+   ],
+   "season": "20262027"
+  },
+  "result": {
+   "players": [
+    {
+     "contract_version": "dig.v1",
+     "capability_id": "dig.player.profile",
+     "request_id": "mcp-3b65c3d55d704d94bc6027b469971379-8485366",
+     "entities": [
+      {
+       "canonical_id": "player:8485366",
+       "kind": "player",
+       "ref": "8485366",
+       "display": "Matthew Schaefer",
+       "position": "D",
+       "position_group": "skater",
+       "current_team": "NYI",
+       "historical_teams": [],
+       "operations": [
+        "profile"
+       ],
+       "coverage": {
+        "identity": "complete",
+        "statistics": "available"
+       },
+       "source": "db"
+      }
+     ],
+     "arguments": {
+      "player_id": 8485366,
+      "season": "20262027",
+      "position": "D"
+     },
+     "result": {
+      "identity": {
+       "canonical_id": "player:8485366",
+       "kind": "player",
+       "ref": "8485366",
+       "display": "Matthew Schaefer",
+       "position": "D",
+       "position_group": "skater",
+       "current_team": "NYI",
+       "historical_teams": [],
+       "operations": [
+        "profile"
+       ],
+       "coverage": {
+        "identity": "complete",
+        "statistics": "available"
+       },
+       "source": "db"
+      },
+      "statistics": {
+       "player_id": 8485366,
+       "team_id": 2,
+       "team_abbrev": "NYI",
+       "season": "20262027",
+       "games_played": 38,
+       "goals": 13,
+       "assists": 23,
+       "points": 36,
+       "shots": 135,
+       "toi_seconds": null,
+       "player_name": "Matthew Schaefer",
+       "position_code": "D",
+       "game_type": "regular",
+       "save_percentage": null,
+       "saves": null,
+       "shots_against": null,
+       "goals_against": null,
+       "starts": null,
+       "shooting_pct": 9.6,
+       "updated_at": "2026-12-27T11:40:37.615865+00:00",
+       "source_table": "player_stat_summaries",
+       "population": "skater_season",
+       "goalie_population": "not_applicable",
+       "metric_units": {
+        "save_percentage": "ratio_0_1",
+        "shooting_pct": "percent_0_100",
+        "toi_seconds": "seconds"
+       }
+      },
+      "position": "D"
+     },
+     "coverage": {
+      "metrics": {
+       "saves": {
+        "status": "not_applicable"
+       },
+       "shots_against": {
+        "status": "not_applicable"
+       },
+       "goals_against": {
+        "status": "not_applicable"
+       },
+       "save_percentage": {
+        "status": "not_applicable"
+       },
+       "starts": {
+        "status": "not_applicable"
+       },
+       "games_started": {
+        "status": "not_applicable"
+       },
+       "goals": {
+        "status": "published",
+        "value": 13
+       },
+       "assists": {
+        "status": "published",
+        "value": 23
+       },
+       "points": {
+        "status": "published",
+        "value": 36
+       },
+       "shots": {
+        "status": "published",
+        "value": 135
+       }
+      },
+      "status": "complete",
+      "distinguish": {
+       "verified_zero": false,
+       "unavailable": false,
+       "partial_coverage": false,
+       "insufficient_comparison_cohort": false,
+       "small_sample_descriptive": false,
+       "unqualified_comparative_conclusion": false
+      }
+     },
+     "freshness": {
+      "as_of": "2026-12-27T11:40:37.615865+00:00",
+      "source": "player_stat_summaries",
+      "stale": null,
+      "known": true,
+      "partial": false,
+      "request_at": "2026-12-27T19:25:03.954315+00:00",
+      "computed_at": "2026-12-27T19:25:03.954315+00:00",
+      "source_as_of": "2026-12-27T11:40:37.615865+00:00",
+      "cache_hit": true,
+      "sources": [
+       {
+        "table": "player_stat_summaries",
+        "as_of": "2026-12-27T11:40:37.615865+00:00",
+        "known": true
+       }
+      ]
+     },
+     "computation_version": "dig-computation-v1",
+     "methodology": {
+      "ref": "player-season-v1",
+      "sources": [
+       "player_stats",
+       "player_stat_summaries"
+      ]
+     },
+     "evidence": [
+      {
+       "source": "player_season",
+       "player_id": 8485366,
+       "season": "20262027"
+      }
+     ],
+     "warnings": [],
+     "omissions": []
+    },
+    {
+     "contract_version": "dig.v1",
+     "capability_id": "dig.player.profile",
+     "request_id": "mcp-3b65c3d55d704d94bc6027b469971379-8483431",
+     "entities": [
+      {
+       "canonical_id": "player:8483431",
+       "kind": "player",
+       "ref": "8483431",
+       "display": "Logan Cooley",
+       "position": "C",
+       "position_group": "skater",
+       "current_team": "UTA",
+       "historical_teams": [],
+       "operations": [
+        "profile"
+       ],
+       "coverage": {
+        "identity": "complete",
+        "statistics": "available"
+       },
+       "source": "seed+db"
+      }
+     ],
+     "arguments": {
+      "player_id": 8483431,
+      "season": "20262027",
+      "position": "C"
+     },
+     "result": {
+      "identity": {
+       "canonical_id": "player:8483431",
+       "kind": "player",
+       "ref": "8483431",
+       "display": "Logan Cooley",
+       "position": "C",
+       "position_group": "skater",
+       "current_team": "UTA",
+       "historical_teams": [],
+       "operations": [
+        "profile"
+       ],
+       "coverage": {
+        "identity": "complete",
+        "statistics": "available"
+       },
+       "source": "seed+db"
+      },
+      "statistics": {
+       "player_id": 8483431,
+       "team_id": 68,
+       "team_abbrev": "UTA",
+       "season": "20262027",
+       "games_played": 35,
+       "goals": 18,
+       "assists": 21,
+       "points": 39,
+       "shots": 66,
+       "toi_seconds": null,
+       "player_name": "Logan Cooley",
+       "position_code": "C",
+       "game_type": "regular",
+       "save_percentage": null,
+       "saves": null,
+       "shots_against": null,
+       "goals_against": null,
+       "starts": null,
+       "shooting_pct": 27.3,
+       "updated_at": "2026-12-27T11:40:37.615865+00:00",
+       "source_table": "player_stat_summaries",
+       "population": "skater_season",
+       "goalie_population": "not_applicable",
+       "metric_units": {
+        "save_percentage": "ratio_0_1",
+        "shooting_pct": "percent_0_100",
+        "toi_seconds": "seconds"
+       }
+      },
+      "position": "C"
+     },
+     "coverage": {
+      "metrics": {
+       "saves": {
+        "status": "not_applicable"
+       },
+       "shots_against": {
+        "status": "not_applicable"
+       },
+       "goals_against": {
+        "status": "not_applicable"
+       },
+       "save_percentage": {
+        "status": "not_applicable"
+       },
+       "starts": {
+        "status": "not_applicable"
+       },
+       "games_started": {
+        "status": "not_applicable"
+       },
+       "goals": {
+        "status": "published",
+        "value": 18
+       },
+       "assists": {
+        "status": "published",
+        "value": 21
+       },
+       "points": {
+        "status": "published",
+        "value": 39
+       },
+       "shots": {
+        "status": "published",
+        "value": 66
+       }
+      },
+      "status": "complete",
+      "distinguish": {
+       "verified_zero": false,
+       "unavailable": false,
+       "partial_coverage": false,
+       "insufficient_comparison_cohort": false,
+       "small_sample_descriptive": false,
+       "unqualified_comparative_conclusion": false
+      }
+     },
+     "freshness": {
+      "as_of": "2026-12-27T11:40:37.615865+00:00",
+      "source": "player_stat_summaries",
+      "stale": null,
+      "known": true,
+      "partial": false,
+      "request_at": "2026-12-27T19:25:03.954722+00:00",
+      "computed_at": "2026-12-27T19:25:03.954722+00:00",
+      "source_as_of": "2026-12-27T11:40:37.615865+00:00",
+      "cache_hit": true,
+      "sources": [
+       {
+        "table": "player_stat_summaries",
+        "as_of": "2026-12-27T11:40:37.615865+00:00",
+        "known": true
+       }
+      ]
+     },
+     "computation_version": "dig-computation-v1",
+     "methodology": {
+      "ref": "player-season-v1",
+      "sources": [
+       "player_stats",
+       "player_stat_summaries"
+      ]
+     },
+     "evidence": [
+      {
+       "source": "player_season",
+       "player_id": 8483431,
+       "season": "20262027"
+      }
+     ],
+     "warnings": [],
+     "omissions": []
+    },
+    {
+     "contract_version": "dig.v1",
+     "capability_id": "dig.player.profile",
+     "request_id": "mcp-3b65c3d55d704d94bc6027b469971379-8477493",
+     "entities": [
+      {
+       "canonical_id": "player:8477493",
+       "kind": "player",
+       "ref": "8477493",
+       "display": "Aleksander Barkov",
+       "position": "C",
+       "position_group": "skater",
+       "current_team": "FLA",
+       "historical_teams": [],
+       "operations": [
+        "profile"
+       ],
+       "coverage": {
+        "identity": "complete",
+        "statistics": "available"
+       },
+       "source": "seed+db"
+      }
+     ],
+     "arguments": {
+      "player_id": 8477493,
+      "season": "20262027",
+      "position": "C"
+     },
+     "result": {
+      "identity": {
+       "canonical_id": "player:8477493",
+       "kind": "player",
+       "ref": "8477493",
+       "display": "Aleksander Barkov",
+       "position": "C",
+       "position_group": "skater",
+       "current_team": "FLA",
+       "historical_teams": [],
+       "operations": [
+        "profile"
+       ],
+       "coverage": {
+        "identity": "complete",
+        "statistics": "available"
+       },
+       "source": "seed+db"
+      },
+      "statistics": {
+       "player_id": 8477493,
+       "team_id": 13,
+       "team_abbrev": "FLA",
+       "season": "20262027",
+       "games_played": 16,
+       "goals": 4,
+       "assists": 10,
+       "points": 14,
+       "shots": 27,
+       "toi_seconds": null,
+       "player_name": "Aleksander Barkov",
+       "position_code": "C",
+       "game_type": "regular",
+       "save_percentage": null,
+       "saves": null,
+       "shots_against": null,
+       "goals_against": null,
+       "starts": null,
+       "shooting_pct": 14.8,
+       "updated_at": "2026-12-27T11:40:37.615865+00:00",
+       "source_table": "player_stat_summaries",
+       "population": "skater_season",
+       "goalie_population": "not_applicable",
+       "metric_units": {
+        "save_percentage": "ratio_0_1",
+        "shooting_pct": "percent_0_100",
+        "toi_seconds": "seconds"
+       }
+      },
+      "position": "C"
+     },
+     "coverage": {
+      "metrics": {
+       "saves": {
+        "status": "not_applicable"
+       },
+       "shots_against": {
+        "status": "not_applicable"
+       },
+       "goals_against": {
+        "status": "not_applicable"
+       },
+       "save_percentage": {
+        "status": "not_applicable"
+       },
+       "starts": {
+        "status": "not_applicable"
+       },
+       "games_started": {
+        "status": "not_applicable"
+       },
+       "goals": {
+        "status": "published",
+        "value": 4
+       },
+       "assists": {
+        "status": "published",
+        "value": 10
+       },
+       "points": {
+        "status": "published",
+        "value": 14
+       },
+       "shots": {
+        "status": "published",
+        "value": 27
+       }
+      },
+      "status": "complete",
+      "distinguish": {
+       "verified_zero": false,
+       "unavailable": false,
+       "partial_coverage": false,
+       "insufficient_comparison_cohort": false,
+       "small_sample_descriptive": false,
+       "unqualified_comparative_conclusion": false
+      }
+     },
+     "freshness": {
+      "as_of": "2026-12-27T11:40:37.615865+00:00",
+      "source": "player_stat_summaries",
+      "stale": null,
+      "known": true,
+      "partial": false,
+      "request_at": "2026-12-27T19:25:03.955121+00:00",
+      "computed_at": "2026-12-27T19:25:03.955121+00:00",
+      "source_as_of": "2026-12-27T11:40:37.615865+00:00",
+      "cache_hit": true,
+      "sources": [
+       {
+        "table": "player_stat_summaries",
+        "as_of": "2026-12-27T11:40:37.615865+00:00",
+        "known": true
+       }
+      ]
+     },
+     "computation_version": "dig-computation-v1",
+     "methodology": {
+      "ref": "player-season-v1",
+      "sources": [
+       "player_stats",
+       "player_stat_summaries"
+      ]
+     },
+     "evidence": [
+      {
+       "source": "player_season",
+       "player_id": 8477493,
+       "season": "20262027"
+      }
+     ],
+     "warnings": [],
+     "omissions": []
+    },
+    {
+     "contract_version": "dig.v1",
+     "capability_id": "dig.player.profile",
+     "request_id": "mcp-3b65c3d55d704d94bc6027b469971379-8479318",
+     "entities": [
+      {
+       "canonical_id": "player:8479318",
+       "kind": "player",
+       "ref": "8479318",
+       "display": "Auston Matthews",
+       "position": "C",
+       "position_group": "skater",
+       "current_team": "TOR",
+       "historical_teams": [],
+       "operations": [
+        "profile"
+       ],
+       "coverage": {
+        "identity": "complete",
+        "statistics": "available"
+       },
+       "source": "seed+db"
+      }
+     ],
+     "arguments": {
+      "player_id": 8479318,
+      "season": "20262027",
+      "position": "C"
+     },
+     "result": {
+      "identity": {
+       "canonical_id": "player:8479318",
+       "kind": "player",
+       "ref": "8479318",
+       "display": "Auston Matthews",
+       "position": "C",
+       "position_group": "skater",
+       "current_team": "TOR",
+       "historical_teams": [],
+       "operations": [
+        "profile"
+       ],
+       "coverage": {
+        "identity": "complete",
+        "statistics": "available"
+       },
+       "source": "seed+db"
+      },
+      "statistics": {
+       "player_id": 8479318,
+       "team_id": 10,
+       "team_abbrev": "TOR",
+       "season": "20262027",
+       "games_played": 40,
+       "goals": 18,
+       "assists": 23,
+       "points": 41,
+       "shots": 127,
+       "toi_seconds": null,
+       "player_name": "Auston Matthews",
+       "position_code": "C",
+       "game_type": "regular",
+       "save_percentage": null,
+       "saves": null,
+       "shots_against": null,
+       "goals_against": null,
+       "starts": null,
+       "shooting_pct": 14.2,
+       "updated_at": "2026-12-27T11:40:37.615865+00:00",
+       "source_table": "player_stat_summaries",
+       "population": "skater_season",
+       "goalie_population": "not_applicable",
+       "metric_units": {
+        "save_percentage": "ratio_0_1",
+        "shooting_pct": "percent_0_100",
+        "toi_seconds": "seconds"
+       }
+      },
+      "position": "C"
+     },
+     "coverage": {
+      "metrics": {
+       "saves": {
+        "status": "not_applicable"
+       },
+       "shots_against": {
+        "status": "not_applicable"
+       },
+       "goals_against": {
+        "status": "not_applicable"
+       },
+       "save_percentage": {
+        "status": "not_applicable"
+       },
+       "starts": {
+        "status": "not_applicable"
+       },
+       "games_started": {
+        "status": "not_applicable"
+       },
+       "goals": {
+        "status": "published",
+        "value": 18
+       },
+       "assists": {
+        "status": "published",
+        "value": 23
+       },
+       "points": {
+        "status": "published",
+        "value": 41
+       },
+       "shots": {
+        "status": "published",
+        "value": 127
+       }
+      },
+      "status": "complete",
+      "distinguish": {
+       "verified_zero": false,
+       "unavailable": false,
+       "partial_coverage": false,
+       "insufficient_comparison_cohort": false,
+       "small_sample_descriptive": false,
+       "unqualified_comparative_conclusion": false
+      }
+     },
+     "freshness": {
+      "as_of": "2026-12-27T11:40:37.615865+00:00",
+      "source": "player_stat_summaries",
+      "stale": null,
+      "known": true,
+      "partial": false,
+      "request_at": "2026-12-27T19:25:03.955513+00:00",
+      "computed_at": "2026-12-27T19:25:03.955513+00:00",
+      "source_as_of": "2026-12-27T11:40:37.615865+00:00",
+      "cache_hit": true,
+      "sources": [
+       {
+        "table": "player_stat_summaries",
+        "as_of": "2026-12-27T11:40:37.615865+00:00",
+        "known": true
+       }
+      ]
+     },
+     "computation_version": "dig-computation-v1",
+     "methodology": {
+      "ref": "player-season-v1",
+      "sources": [
+       "player_stats",
+       "player_stat_summaries"
+      ]
+     },
+     "evidence": [
+      {
+       "source": "player_season",
+       "player_id": 8479318,
+       "season": "20262027"
+      }
+     ],
+     "warnings": [],
+     "omissions": []
+    },
+    {
+     "contract_version": "dig.v1",
+     "capability_id": "dig.player.profile",
+     "request_id": "mcp-3b65c3d55d704d94bc6027b469971379-8478403",
+     "entities": [
+      {
+       "canonical_id": "player:8478403",
+       "kind": "player",
+       "ref": "8478403",
+       "display": "Jack Eichel",
+       "position": "C",
+       "position_group": "skater",
+       "current_team": "VGK",
+       "historical_teams": [],
+       "operations": [
+        "profile"
+       ],
+       "coverage": {
+        "identity": "complete",
+        "statistics": "available"
+       },
+       "source": "db"
+      }
+     ],
+     "arguments": {
+      "player_id": 8478403,
+      "season": "20262027",
+      "position": "C"
+     },
+     "result": {
+      "identity": {
+       "canonical_id": "player:8478403",
+       "kind": "player",
+       "ref": "8478403",
+       "display": "Jack Eichel",
+       "position": "C",
+       "position_group": "skater",
+       "current_team": "VGK",
+       "historical_teams": [],
+       "operations": [
+        "profile"
+       ],
+       "coverage": {
+        "identity": "complete",
+        "statistics": "available"
+       },
+       "source": "db"
+      },
+      "statistics": {
+       "player_id": 8478403,
+       "team_id": 54,
+       "team_abbrev": "VGK",
+       "season": "20262027",
+       "games_played": 39,
+       "goals": 14,
+       "assists": 31,
+       "points": 45,
+       "shots": 116,
+       "toi_seconds": null,
+       "player_name": "Jack Eichel",
+       "position_code": "C",
+       "game_type": "regular",
+       "save_percentage": null,
+       "saves": null,
+       "shots_against": null,
+       "goals_against": null,
+       "starts": null,
+       "shooting_pct": 12.1,
+       "updated_at": "2026-12-27T11:40:37.615865+00:00",
+       "source_table": "player_stat_summaries",
+       "population": "skater_season",
+       "goalie_population": "not_applicable",
+       "metric_units": {
+        "save_percentage": "ratio_0_1",
+        "shooting_pct": "percent_0_100",
+        "toi_seconds": "seconds"
+       }
+      },
+      "position": "C"
+     },
+     "coverage": {
+      "metrics": {
+       "saves": {
+        "status": "not_applicable"
+       },
+       "shots_against": {
+        "status": "not_applicable"
+       },
+       "goals_against": {
+        "status": "not_applicable"
+       },
+       "save_percentage": {
+        "status": "not_applicable"
+       },
+       "starts": {
+        "status": "not_applicable"
+       },
+       "games_started": {
+        "status": "not_applicable"
+       },
+       "goals": {
+        "status": "published",
+        "value": 14
+       },
+       "assists": {
+        "status": "published",
+        "value": 31
+       },
+       "points": {
+        "status": "published",
+        "value": 45
+       },
+       "shots": {
+        "status": "published",
+        "value": 116
+       }
+      },
+      "status": "complete",
+      "distinguish": {
+       "verified_zero": false,
+       "unavailable": false,
+       "partial_coverage": false,
+       "insufficient_comparison_cohort": false,
+       "small_sample_descriptive": false,
+       "unqualified_comparative_conclusion": false
+      }
+     },
+     "freshness": {
+      "as_of": "2026-12-27T11:40:37.615865+00:00",
+      "source": "player_stat_summaries",
+      "stale": null,
+      "known": true,
+      "partial": false,
+      "request_at": "2026-12-27T19:25:03.955905+00:00",
+      "computed_at": "2026-12-27T19:25:03.955905+00:00",
+      "source_as_of": "2026-12-27T11:40:37.615865+00:00",
+      "cache_hit": true,
+      "sources": [
+       {
+        "table": "player_stat_summaries",
+        "as_of": "2026-12-27T11:40:37.615865+00:00",
+        "known": true
+       }
+      ]
+     },
+     "computation_version": "dig-computation-v1",
+     "methodology": {
+      "ref": "player-season-v1",
+      "sources": [
+       "player_stats",
+       "player_stat_summaries"
+      ]
+     },
+     "evidence": [
+      {
+       "source": "player_season",
+       "player_id": 8478403,
+       "season": "20262027"
+      }
+     ],
+     "warnings": [],
+     "omissions": []
+    },
+    {
+     "contract_version": "dig.v1",
+     "capability_id": "dig.player.profile",
+     "request_id": "mcp-3b65c3d55d704d94bc6027b469971379-8471675",
+     "entities": [
+      {
+       "canonical_id": "player:8471675",
+       "kind": "player",
+       "ref": "8471675",
+       "display": "Sidney Crosby",
+       "position": "C",
+       "position_group": "skater",
+       "current_team": "PIT",
+       "historical_teams": [],
+       "operations": [
+        "profile"
+       ],
+       "coverage": {
+        "identity": "complete",
+        "statistics": "available"
+       },
+       "source": "seed+db"
+      }
+     ],
+     "arguments": {
+      "player_id": 8471675,
+      "season": "20262027",
+      "position": "C"
+     },
+     "result": {
+      "identity": {
+       "canonical_id": "player:8471675",
+       "kind": "player",
+       "ref": "8471675",
+       "display": "Sidney Crosby",
+       "position": "C",
+       "position_group": "skater",
+       "current_team": "PIT",
+       "historical_teams": [],
+       "operations": [
+        "profile"
+       ],
+       "coverage": {
+        "identity": "complete",
+        "statistics": "available"
+       },
+       "source": "seed+db"
+      },
+      "statistics": {
+       "player_id": 8471675,
+       "team_id": 5,
+       "team_abbrev": "PIT",
+       "season": "20262027",
+       "games_played": 38,
+       "goals": 11,
+       "assists": 14,
+       "points": 25,
+       "shots": 80,
+       "toi_seconds": null,
+       "player_name": "Sidney Crosby",
+       "position_code": "C",
+       "game_type": "regular",
+       "save_percentage": null,
+       "saves": null,
+       "shots_against": null,
+       "goals_against": null,
+       "starts": null,
+       "shooting_pct": 13.8,
+       "updated_at": "2026-12-27T11:40:37.615865+00:00",
+       "source_table": "player_stat_summaries",
+       "population": "skater_season",
+       "goalie_population": "not_applicable",
+       "metric_units": {
+        "save_percentage": "ratio_0_1",
+        "shooting_pct": "percent_0_100",
+        "toi_seconds": "seconds"
+       }
+      },
+      "position": "C"
+     },
+     "coverage": {
+      "metrics": {
+       "saves": {
+        "status": "not_applicable"
+       },
+       "shots_against": {
+        "status": "not_applicable"
+       },
+       "goals_against": {
+        "status": "not_applicable"
+       },
+       "save_percentage": {
+        "status": "not_applicable"
+       },
+       "starts": {
+        "status": "not_applicable"
+       },
+       "games_started": {
+        "status": "not_applicable"
+       },
+       "goals": {
+        "status": "published",
+        "value": 11
+       },
+       "assists": {
+        "status": "published",
+        "value": 14
+       },
+       "points": {
+        "status": "published",
+        "value": 25
+       },
+       "shots": {
+        "status": "published",
+        "value": 80
+       }
+      },
+      "status": "complete",
+      "distinguish": {
+       "verified_zero": false,
+       "unavailable": false,
+       "partial_coverage": false,
+       "insufficient_comparison_cohort": false,
+       "small_sample_descriptive": false,
+       "unqualified_comparative_conclusion": false
+      }
+     },
+     "freshness": {
+      "as_of": "2026-12-27T11:40:37.615865+00:00",
+      "source": "player_stat_summaries",
+      "stale": null,
+      "known": true,
+      "partial": false,
+      "request_at": "2026-12-27T19:25:03.959837+00:00",
+      "computed_at": "2026-12-27T19:25:03.959837+00:00",
+      "source_as_of": "2026-12-27T11:40:37.615865+00:00",
+      "cache_hit": false,
+      "sources": [
+       {
+        "table": "player_stat_summaries",
+        "as_of": "2026-12-27T11:40:37.615865+00:00",
+        "known": true
+       }
+      ]
+     },
+     "computation_version": "dig-computation-v1",
+     "methodology": {
+      "ref": "player-season-v1",
+      "sources": [
+       "player_stats",
+       "player_stat_summaries"
+      ]
+     },
+     "evidence": [
+      {
+       "source": "player_season",
+       "player_id": 8471675,
+       "season": "20262027"
+      }
+     ],
+     "warnings": [],
+     "omissions": []
+    }
+   ],
+   "returned": 6
+  },
+  "coverage": {
+   "status": "partial"
+  },
+  "freshness": {
+   "as_of": null,
+   "source": "player_season",
+   "stale": null,
+   "known": false,
+   "partial": true,
+   "request_at": "2026-12-27T19:25:03.960090+00:00",
+   "computed_at": "2026-12-27T19:25:03.960090+00:00",
+   "source_as_of": null,
+   "cache_hit": false,
+   "sources": [
+    {
+     "table": "player_season",
+     "as_of": null,
+     "known": false
+    }
+   ]
+  },
+  "computation_version": "dig-computation-v1",
+  "methodology": {
+   "ref": "player-season-batch-v1",
+   "max_ids": 25
+  },
+  "evidence": [],
+  "warnings": [],
+  "omissions": []
+ }
+}

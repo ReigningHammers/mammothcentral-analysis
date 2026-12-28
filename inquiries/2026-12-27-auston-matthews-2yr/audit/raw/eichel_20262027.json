@@ -1,0 +1,163 @@
+{
+  "contract_version": "dig.v1",
+  "capability_id": "dig.player.profile",
+  "request_id": "mcp-bbc0be4afa3e4af98cc7aed1e9d00bdf",
+  "entities": [
+    {
+      "canonical_id": "player:8478403",
+      "kind": "player",
+      "ref": "8478403",
+      "display": "Jack Eichel",
+      "position": "C",
+      "position_group": "skater",
+      "current_team": "VGK",
+      "historical_teams": [],
+      "operations": [
+        "profile"
+      ],
+      "coverage": {
+        "identity": "complete",
+        "statistics": "available"
+      },
+      "source": "db"
+    }
+  ],
+  "arguments": {
+    "player_id": 8478403,
+    "season": "20262027",
+    "position": "C"
+  },
+  "result": {
+    "identity": {
+      "canonical_id": "player:8478403",
+      "kind": "player",
+      "ref": "8478403",
+      "display": "Jack Eichel",
+      "position": "C",
+      "position_group": "skater",
+      "current_team": "VGK",
+      "historical_teams": [],
+      "operations": [
+        "profile"
+      ],
+      "coverage": {
+        "identity": "complete",
+        "statistics": "available"
+      },
+      "source": "db"
+    },
+    "statistics": {
+      "player_id": 8478403,
+      "team_id": 54,
+      "team_abbrev": "VGK",
+      "season": "20262027",
+      "games_played": 39,
+      "goals": 14,
+      "assists": 31,
+      "points": 45,
+      "shots": 116,
+      "toi_seconds": null,
+      "player_name": "Jack Eichel",
+      "position_code": "C",
+      "game_type": "regular",
+      "save_percentage": null,
+      "saves": null,
+      "shots_against": null,
+      "goals_against": null,
+      "starts": null,
+      "shooting_pct": 12.1,
+      "updated_at": "2026-12-27T11:40:37.615865+00:00",
+      "source_table": "player_stat_summaries",
+      "population": "skater_season",
+      "goalie_population": "not_applicable",
+      "metric_units": {
+        "save_percentage": "ratio_0_1",
+        "shooting_pct": "percent_0_100",
+        "toi_seconds": "seconds"
+      }
+    },
+    "position": "C"
+  },
+  "coverage": {
+    "metrics": {
+      "saves": {
+        "status": "not_applicable"
+      },
+      "shots_against": {
+        "status": "not_applicable"
+      },
+      "goals_against": {
+        "status": "not_applicable"
+      },
+      "save_percentage": {
+        "status": "not_applicable"
+      },
+      "starts": {
+        "status": "not_applicable"
+      },
+      "games_started": {
+        "status": "not_applicable"
+      },
+      "goals": {
+        "status": "published",
+        "value": 14
+      },
+      "assists": {
+        "status": "published",
+        "value": 31
+      },
+      "points": {
+        "status": "published",
+        "value": 45
+      },
+      "shots": {
+        "status": "published",
+        "value": 116
+      }
+    },
+    "status": "complete",
+    "distinguish": {
+      "verified_zero": false,
+      "unavailable": false,
+      "partial_coverage": false,
+      "insufficient_comparison_cohort": false,
+      "small_sample_descriptive": false,
+      "unqualified_comparative_conclusion": false
+    }
+  },
+  "freshness": {
+    "as_of": "2026-12-27T11:40:37.615865+00:00",
+    "source": "player_stat_summaries",
+    "stale": null,
+    "known": true,
+    "partial": false,
+    "request_at": "2026-12-27T16:59:13.443160+00:00",
+    "computed_at": "2026-12-27T16:59:13.443160+00:00",
+    "source_as_of": "2026-12-27T11:40:37.615865+00:00",
+    "cache_hit": true,
+    "sources": [
+      {
+        "table": "player_stat_summaries",
+        "as_of": "2026-12-27T11:40:37.615865+00:00",
+        "known": true
+      }
+    ]
+  },
+  "computation_version": "dig-computation-v1",
+  "methodology": {
+    "ref": "player-season-v1",
+    "sources": [
+      "player_stats",
+      "player_stat_summaries"
+    ]
+  },
+  "evidence": [
+    {
+      "source": "player_season",
+      "player_id": 8478403,
+      "season": "20262027"
+    }
+  ],
+  "warnings": [],
+  "omissions": []
+}
